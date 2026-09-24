@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Tech fund overlap: holdings network and k-means clusters</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,500;8..60,650&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#e9edf1; --panel:#f7f9fb; --ink:#17212c; --muted:#56657a; --rule:#c9d2dc; --edge:#6d7f95;
+  --accent:#2350c8;
+  --g1:#2350c8; --g2:#0f8a7e; --g3:#c27a0e; --g4:#b03a7a; --g5:#5b6b2a; --g6:#6b4fc4; --g7:#9a3b2c; --g8:#3e7fa6;
+  --serif:"Source Serif 4",Georgia,"Times New Roman",serif; --sans:"Public Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  box-sizing:border-box; padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme:dark){ :root:not([data-theme="light"]){
+  --bg:#141b23; --panel:#1c252f; --ink:#e4eaf0; --muted:#9aa9ba; --rule:#324050; --edge:#8193a8; --accent:#7b9cff;
+  --g1:#7b9cff; --g2:#3cc2b2; --g3:#e8a23a; --g4:#e071ae; --g5:#a8bb5c; --g6:#a48cf0; --g7:#e0806c; --g8:#6fb6de; }}
+:root[data-theme="dark"]{
+  --bg:#141b23; --panel:#1c252f; --ink:#e4eaf0; --muted:#9aa9ba; --rule:#324050; --edge:#8193a8; --accent:#7b9cff;
+  --g1:#7b9cff; --g2:#3cc2b2; --g3:#e8a23a; --g4:#e071ae; --g5:#a8bb5c; --g6:#a48cf0; --g7:#e0806c; --g8:#6fb6de; }
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 var(--sans)}
+main{max-width:1180px;margin:0 auto;padding:40px 20px 64px}
+h1{font:650 clamp(1.9rem,4vw,2.8rem)/1.1 var(--serif);margin:0 0 .5rem;max-width:22ch;letter-spacing:-.01em}
+h2{font:650 1.55rem/1.2 var(--serif);margin:0 0 .35rem}
+.lede{color:var(--muted);max-width:68ch;margin:0 0 2.2rem}
+section{margin-top:2.4rem}
+.sub{color:var(--muted);max-width:70ch;margin:0 0 1rem}
+.grid{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:18px;align-items:start}
+@media (max-width:860px){.grid{grid-template-columns:1fr}}
+.stage{background:var(--panel);border:1px solid var(--rule);border-radius:10px;position:relative;overflow:hidden}
+.stage svg{display:block;width:100%;height:auto;touch-action:none}
+aside{font-size:.92rem}
+aside h3{font:600 .95rem/1.3 var(--sans);margin:1.1rem 0 .4rem}
+aside h3:first-child{margin-top:0}
+label.ctl{display:block;margin:.2rem 0 .7rem}
+label.ctl span{display:flex;justify-content:space-between;color:var(--muted)}
+label.ctl b{color:var(--ink);font-weight:600}
+input[type=range]{width:100%;accent-color:var(--accent)}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.legend{list-style:none;margin:0;padding:0}
+.legend li{display:flex;gap:.55rem;align-items:flex-start;padding:.3rem 0;border-top:1px solid var(--rule)}
+.legend li:first-child{border-top:0}
+.sw{flex:0 0 12px;height:12px;border-radius:50%;margin-top:.3rem}
+.legend small{color:var(--muted);display:block}
+.detail{min-height:4.5em;color:var(--muted)}
+.detail strong{color:var(--ink)}
+.tip{position:absolute;pointer-events:none;background:var(--ink);color:var(--bg);font-size:.8rem;line-height:1.35;padding:.4rem .55rem;border-radius:6px;max-width:240px;opacity:0;transition:opacity .12s}
+.kbtns{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:.8rem}
+.kbtns button{font:600 .88rem var(--sans);min-width:34px;padding:.35rem .5rem;border:1px solid var(--rule);background:var(--panel);color:var(--ink);border-radius:6px;cursor:pointer}
+.kbtns button[aria-pressed=true]{background:var(--accent);border-color:var(--accent);color:var(--panel)}
+.axis text{fill:var(--muted);font:11px var(--sans)} .axis path,.axis line{stroke:var(--rule)}
+.note{font-size:.85rem;color:var(--muted);margin-top:.8rem;max-width:72ch}
+text.lab{font:600 11px var(--sans);fill:var(--ink);paint-order:stroke;stroke:var(--panel);stroke-width:3px;pointer-events:none}
+@media (prefers-reduced-motion:reduce){.tip{transition:none}}
+</style>
+</head>
+<body>
+<main>
+<h1>Where tech funds overlap</h1>
+<p class="lede" id="lede"></p>
+
+<section id="g">
+  <h2>Graph G: stocks linked by the funds that hold them</h2>
+  <p class="sub">Each circle is a stock; its size is the number of funds that hold it. A line joins two stocks when funds hold both, and its thickness is how many funds they share. Showing the most widely held stocks only; raise the threshold to thin out weak links.</p>
+  <div class="grid">
+    <div class="stage" id="netStage"><svg id="net" viewBox="0 0 800 620" role="img" aria-label="Network of the most widely held stocks"></svg><div class="tip" id="netTip"></div></div>
+    <aside>
+      <h3>Controls</h3>
+      <label class="ctl"><span>Stocks shown <b id="nOut"></b></span><input id="nIn" type="range" min="10" max="40" step="1" value="30"></label>
+      <label class="ctl"><span>Minimum funds in common <b id="tOut"></b></span><input id="tIn" type="range" min="7" max="95" step="1" value="45"></label>
+      <h3>Industry group</h3>
+      <ul class="legend" id="gLegend"></ul>
+      <h3>Selected stock</h3>
+      <p class="detail" id="netDetail">Hover or tap a stock to see its links.</p>
+    </aside>
+  </div>
+</section>
+
+<section id="k">
+  <h2>k-means: grouping funds by what they hold</h2>
+  <p class="sub">Each dot is a fund, placed by its first two principal components. Colours are k-means clusters, computed on each fund's normalized weight vector reduced to 10 components. The X marks each cluster's centroid. Choose k to re-cluster.</p>
+  <div class="grid">
+    <div class="stage" id="kStage"><svg id="km" viewBox="0 0 800 560" role="img" aria-label="Scatter plot of funds coloured by k-means cluster"></svg><div class="tip" id="kTip"></div></div>
+    <aside>
+      <h3>Number of clusters (k)</h3>
+      <div class="kbtns" id="kBtns"></div>
+      <h3>Choosing k</h3>
+      <svg id="scan" viewBox="0 0 300 150" role="img" aria-label="Within-cluster error and silhouette score for each k"></svg><p class="note" id="scanKey" style="margin-top:.3rem"></p>
+      <h3>Clusters</h3>
+      <ul class="legend" id="kLegend"></ul>
+    </aside>
+  </div>
+  <p class="note" id="kNote"></p>
+</section>
+</main>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
+<script>
+const DATA = __DATA__;
+const css = v => getComputedStyle(document.documentElement).getPropertyValue(v).trim();
+const S = DATA.stats;
+document.getElementById('lede').textContent =
+  `${S.funds} technology-related funds and ${S.assets.toLocaleString()} distinct stocks, after removing cash, bonds, fund-of-fund lines and duplicate snapshots from ${S.rows_raw.toLocaleString()} raw holdings rows. Two views of the same fund–stock data: which stocks travel together, and which funds are near-copies of each other.`;
+
+/* ---------------- Graph G ---------------- */
+const GROUPS = ['Semiconductors','Chip equipment','Software','Internet platforms','Hardware & networking'];
+const gcol = g => css('--g'+(GROUPS.indexOf(g)+1));
+d3.select('#gLegend').selectAll('li').data(GROUPS).join('li')
+  .html(g=>`<span class="sw" style="background:${gcol(g)}"></span><span>${g}<small>assigned by hand, not in the source file</small></span>`)
+  .select('small').filter((d,i)=>i>0).remove();
+
+const net = d3.select('#net'), W=800, H=620, tip=d3.select('#netTip');
+const gEdge = net.append('g'), gNode = net.append('g'), gLab = net.append('g');
+const rScale = d3.scaleSqrt().domain([0,d3.max(DATA.nodes,d=>d.etfs)]).range([0,30]);
+let sim, pinned=null;
+function drawNet(){
+  const N=+nIn.value, T=+tIn.value;
+  nOut.textContent=N; tOut.textContent=T;
+  const nodes = DATA.nodes.slice(0,N).map(d=>({...d}));
+  const ids = new Set(nodes.map(d=>d.id));
+  const links = DATA.links.filter(l=>ids.has(l.s)&&ids.has(l.t)&&l.w>=T).map(l=>({source:l.s,target:l.t,w:l.w}));
+  const wMax = d3.max(DATA.links,l=>l.w);
+  const wScale = d3.scaleLinear().domain([T,wMax]).range([.6,7]);
+  if(sim) sim.stop();
+  sim = d3.forceSimulation(nodes)
+    .force('link',d3.forceLink(links).id(d=>d.id).distance(l=>260-170*(l.w/wMax)).strength(l=>.15+.6*l.w/wMax))
+    .force('charge',d3.forceManyBody().strength(-900))
+    .force('collide',d3.forceCollide(d=>rScale(d.etfs)+4))
+    .force('x',d3.forceX(W/2).strength(.025)).force('y',d3.forceY(H/2).strength(.035));
+  const e = gEdge.selectAll('line').data(links).join('line')
+    .attr('stroke',css('--edge')).attr('stroke-opacity',.35).attr('stroke-width',l=>wScale(l.w));
+  const n = gNode.selectAll('circle').data(nodes,d=>d.id).join('circle')
+    .attr('r',d=>rScale(d.etfs)).attr('fill',d=>gcol(d.group)).attr('fill-opacity',.88)
+    .attr('stroke',css('--panel')).attr('stroke-width',1.5).attr('tabindex',0).style('cursor','pointer')
+    .call(d3.drag().on('start',(ev,d)=>{if(!ev.active)sim.alphaTarget(.2).restart();d.fx=d.x;d.fy=d.y})
+                   .on('drag',(ev,d)=>{d.fx=ev.x;d.fy=ev.y}).on('end',(ev,d)=>{if(!ev.active)sim.alphaTarget(0);d.fx=null;d.fy=null}));
+  const lab = gLab.selectAll('text').data(nodes,d=>d.id).join('text').attr('class','lab').attr('text-anchor','middle').text(d=>d.label);
+  const focus = d => {
+    const nb = new Map(); links.forEach(l=>{ if(l.source.id===d.id) nb.set(l.target.id,l.w); if(l.target.id===d.id) nb.set(l.source.id,l.w); });
+    n.attr('fill-opacity',x=>x.id===d.id||nb.has(x.id)?.95:.15);
+    lab.attr('opacity',x=>x.id===d.id||nb.has(x.id)?1:.25);
+    e.attr('stroke',l=>l.source.id===d.id||l.target.id===d.id?css('--accent'):css('--edge'))
+     .attr('stroke-opacity',l=>l.source.id===d.id||l.target.id===d.id?.85:.06);
+    const best=[...nb].sort((a,b)=>b[1]-a[1]).slice(0,3).map(([id,w])=>`${nodes.find(x=>x.id===id).label} (${w})`);
+    document.getElementById('netDetail').innerHTML =
+      `<strong>${d.label}</strong>, ${d.name}. Held by <strong>${d.etfs}</strong> funds, average weight ${d.avgw.toFixed(1)}%. `+
+      (best.length?`Most shared: ${best.join(', ')}.`:`No links at this threshold.`);
+  };
+  const clear = () => { n.attr('fill-opacity',.88); lab.attr('opacity',1); e.attr('stroke',css('--edge')).attr('stroke-opacity',.35);
+    document.getElementById('netDetail').textContent='Hover or tap a stock to see its links.'; };
+  n.on('mouseenter focus',(ev,d)=>{focus(d); tip.style('opacity',1).html(`<b>${d.label}</b>: ${d.etfs} funds`);})
+   .on('mousemove',ev=>{const [x,y]=d3.pointer(ev,netStage); tip.style('left',x+12+'px').style('top',y+12+'px');})
+   .on('mouseleave blur',()=>{tip.style('opacity',0); if(pinned==null) clear();})
+   .on('click',(ev,d)=>{pinned=pinned===d.id?null:d.id; pinned==null?clear():focus(d); ev.stopPropagation();});
+  net.on('click',()=>{pinned=null;clear();});
+  sim.on('tick',()=>{
+    nodes.forEach(d=>{const r=rScale(d.etfs)+22; d.x=Math.max(r,Math.min(W-r,d.x)); d.y=Math.max(r,Math.min(H-r,d.y));});
+    e.attr('x1',l=>l.source.x).attr('y1',l=>l.source.y).attr('x2',l=>l.target.x).attr('y2',l=>l.target.y);
+    n.attr('cx',d=>d.x).attr('cy',d=>d.y);
+    lab.attr('x',d=>d.x).attr('y',d=>d.y+ (rScale(d.etfs)>14?4:-rScale(d.etfs)-4));
+  });
+  if(matchMedia('(prefers-reduced-motion: reduce)').matches){ sim.stop(); for(let i=0;i<300;i++) sim.tick(); sim.on('tick')(); }
+}
+const nIn=document.getElementById('nIn'), tIn=document.getElementById('tIn'), nOut=document.getElementById('nOut'), tOut=document.getElementById('tOut'), netStage=document.getElementById('netStage');
+nIn.oninput=drawNet; tIn.oninput=drawNet; drawNet();
+
+/* ---------------- k-means ---------------- */
+const km=d3.select('#km'), KW=800, KH=560, m={t:24,r:24,b:70,l:92}, ktip=d3.select('#kTip'), kStage=document.getElementById('kStage');
+const P=DATA.points, A=DATA.axes;
+const x=d3.scaleLinear().domain(d3.extent(P,d=>d.x)).nice().range([m.l,KW-m.r]);
+const y=d3.scaleLinear().domain(d3.extent(P,d=>d.y)).nice().range([KH-m.b,m.t]);
+km.append('g').attr('class','axis').attr('transform',`translate(0,${KH-m.b})`).call(d3.axisBottom(x).ticks(8));
+km.append('g').attr('class','axis').attr('transform',`translate(${m.l},0)`).call(d3.axisLeft(y).ticks(7));
+km.append('text').attr('x',(m.l+KW-m.r)/2).attr('y',KH-30).attr('text-anchor','middle').attr('fill',css('--ink')).style('font','600 13px var(--sans)')
+  .text(`PC1, ${(A[0].var*100).toFixed(0)}% of variance`);
+km.append('text').attr('x',m.l).attr('y',KH-12).attr('fill',css('--muted')).style('font','11.5px var(--sans)').text(`← heavier in ${A[0].neg.join(', ')}`);
+km.append('text').attr('x',KW-m.r).attr('y',KH-12).attr('text-anchor','end').attr('fill',css('--muted')).style('font','11.5px var(--sans)').text(`heavier in ${A[0].pos.join(', ')} →`);
+km.append('text').attr('transform',`translate(22,${(m.t+KH-m.b)/2}) rotate(-90)`).attr('text-anchor','middle').attr('fill',css('--ink')).style('font','600 13px var(--sans)')
+  .text(`PC2, ${(A[1].var*100).toFixed(0)}% of variance`);
+km.append('text').attr('transform',`translate(40,${KH-m.b}) rotate(-90)`).attr('fill',css('--muted')).style('font','11.5px var(--sans)').text(`← heavier in ${A[1].neg.join(', ')}`);
+km.append('text').attr('transform',`translate(40,${m.t}) rotate(-90)`).attr('text-anchor','end').attr('fill',css('--muted')).style('font','11.5px var(--sans)').text(`heavier in ${A[1].pos.join(', ')} →`);
+const gPts=km.append('g'), gCen=km.append('g');
+const kcol = i => css('--g'+(i+1));
+const kb=d3.select('#kBtns').selectAll('button').data(Object.keys(DATA.runs).map(Number)).join('button')
+  .text(d=>d).attr('aria-label',d=>`k = ${d}`).on('click',(ev,d)=>drawK(d));
+
+const sc=d3.select('#scan'), sm={t:12,r:34,b:26,l:34};
+const sx=d3.scaleLinear().domain(d3.extent(DATA.scan,d=>d.k)).range([sm.l,300-sm.r]);
+const sy1=d3.scaleLinear().domain(d3.extent(DATA.scan,d=>d.sse)).nice().range([150-sm.b,sm.t]);
+const sy2=d3.scaleLinear().domain(d3.extent(DATA.scan,d=>d.sil)).nice().range([150-sm.b,sm.t]);
+sc.append('g').attr('class','axis').attr('transform',`translate(0,${150-sm.b})`).call(d3.axisBottom(sx).ticks(7).tickFormat(d3.format('d')));
+sc.append('g').attr('class','axis').attr('transform',`translate(${sm.l},0)`).call(d3.axisLeft(sy1).ticks(4));
+sc.append('g').attr('class','axis').attr('transform',`translate(${300-sm.r},0)`).call(d3.axisRight(sy2).ticks(4).tickFormat(d3.format('.2f')));
+const kLine=sc.append('line').attr('y1',sm.t).attr('y2',150-sm.b).attr('stroke',css('--rule')).attr('stroke-width',8).attr('stroke-opacity',.6);
+[['sse',sy1,'--g2','Within-cluster error (left)'],['sil',sy2,'--g3','Silhouette (right)']].forEach(([f,s,c,t],i)=>{
+  sc.append('path').datum(DATA.scan).attr('fill','none').attr('stroke',css(c)).attr('stroke-width',2).attr('d',d3.line().x(d=>sx(d.k)).y(d=>s(d[f])));
+  sc.append('g').selectAll('circle').data(DATA.scan).join('circle').attr('cx',d=>sx(d.k)).attr('cy',d=>s(d[f])).attr('r',2.5).attr('fill',css(c));
+});
+d3.select('#scanKey').html(`<span style="color:${css('--g2')}">━</span> Within-cluster error, left axis<br><span style="color:${css('--g3')}">━</span> Silhouette score, right axis<br>x-axis: k`);
+
+function drawK(k){
+  const R=DATA.runs[k], L=R.labels;
+  kb.attr('aria-pressed',d=>d===k);
+  kLine.attr('x1',sx(k)).attr('x2',sx(k));
+  gPts.selectAll('circle').data(P).join('circle').attr('cx',d=>x(d.x)).attr('cy',d=>y(d.y)).attr('r',6)
+    .attr('stroke',css('--panel')).attr('stroke-width',1).attr('tabindex',0)
+    .on('mouseenter focus',(ev,d)=>{const i=P.indexOf(d); ktip.style('opacity',1).html(`<b>${d.etf}</b><br>${d.n} stock holdings, cluster ${L[i]+1}`);})
+    .on('mousemove',ev=>{const [a,b]=d3.pointer(ev,kStage); ktip.style('left',a+12+'px').style('top',b+12+'px');})
+    .on('mouseleave blur',()=>ktip.style('opacity',0))
+    .transition().duration(matchMedia('(prefers-reduced-motion: reduce)').matches?0:350).attr('fill',(d,i)=>kcol(L[i])).attr('fill-opacity',.85);
+  const cen=gCen.selectAll('g').data(R.clusters).join(en=>{const g=en.append('g');g.append('path');g.append('text');return g;});
+  cen.attr('transform',c=>`translate(${x(c.x)},${y(c.y)})`);
+  cen.select('path').attr('d','M-7,-7L7,7M-7,7L7,-7').attr('stroke',c=>kcol(c.id)).attr('stroke-width',4)
+     .attr('paint-order','stroke').style('filter',`drop-shadow(0 0 1.5px ${css('--panel')})`);
+  cen.select('text').attr('class','lab').attr('text-anchor',c=>x(c.x)>KW*.62?'end':'start').attr('x',c=>x(c.x)>KW*.62?-10:10).attr('y',-10).text(c=>`Cluster ${c.id+1}: ${c.top.slice(0,3).join(', ')}`);
+  d3.select('#kLegend').selectAll('li').data(R.clusters).join('li')
+    .html(c=>`<span class="sw" style="background:${kcol(c.id)}"></span><span><b>Cluster ${c.id+1}</b>, ${c.size} funds<small>Largest average weights: ${c.top.join(', ')}</small></span>`);
+  const s=DATA.scan.find(d=>d.k===k);
+  document.getElementById('kNote').textContent =
+    `k = ${k}: silhouette ${s.sil.toFixed(2)}. Silhouette stays between 0.26 and 0.32 for every k from 2 to 8, so no single k is clearly best; the error curve bends gently rather than at a sharp elbow. k = 4 is the default because it gives four readable groups: mega-cap tech, broader growth and thematic funds, semiconductors, and biotech. ${DATA.stats.kfunds} funds with at least 10 stock holdings are clustered, over ${DATA.stats.kdims} stocks held by two or more of them. The k-means code is written from scratch (k-means++ seeding, 20 restarts) and matches scikit-learn's result.`;
+}
+drawK(DATA.K);
+</script>
+</body>
+</html>
