@@ -1,0 +1,193 @@
+ETF SELECTION ON SIMILARITY GRAPHS: ANALYSIS AND CONCLUSIONS
+=============================================================
+Data: SEC Form N-PORT 2026 Q2 holdings (graphs) + N-PORT 2024 Q1 to 2026 Q2 monthly returns (Sharpe
+weights) + Yahoo Finance daily prices Apr 2025 to Mar 2026 (correlation graphs only).
+Numbers below come from results/all_summary.csv, results/overview.csv and results/sanity_check.log.
+"Overlap 0.3" means the graph output_all/overlap_t0p3 (edge if weighted holdings overlap > 0.3).
+
+
+1. WHAT WAS RUN
+---------------
+Graphs (nodes = ETFs, edge = "too similar"):
+  - all ETFs:  4,237 ETFs for the holdings graphs (Jaccard 0.1/0.2/0.3, weighted overlap 0.2/0.3/0.5),
+               3,664 ETFs for the return-correlation graphs (rho 0.8/0.9/0.95; ETFs without prices are left out)
+  - tech list: 11 ETFs (XLK VGT QQQ SMH SOXX IYW FTEC IGV ARKK QQQM VOO; SPY cannot be included because it is
+               a unit investment trust and files no N-PORT)
+
+On each of the 18 graphs, 8 sets + 1 baseline:
+  Independent Set (IS) = ETFs to hold, no two of them similar:  min_degree, max_degree, volume, sharpe (GWMIN)
+  Vertex Cover (VC)    = ETFs that touch every similar pair:     min_degree, max_degree, volume, sharpe
+                                                                  (+ VC_matching, the classic 2-approximation)
+All 18 graphs run in about 76 seconds in total; the slowest single algorithm takes about 1 second.
+
+
+2. SANITY CHECKS (all passed)
+-----------------------------
+Correctness of the sets
+  - Every saved set re-read from disk and re-checked against its adjacency list, with our own code and
+    with networkx: every IS is independent and maximal, every VC covers every edge.
+  - GWMIN guarantee w(IS_sharpe) >= sum of w(v)/(deg(v)+1) holds on every graph. Example, overlap 0.3:
+    201.0 vs bound 155.6, so 1.29x the bound.
+  - Theory checks: VC_sharpe is exactly the complement of IS_sharpe, and VC_min_degree is exactly the
+    complement of IS_min_degree, on all 18 graphs. Every cover is at least as large as the matching lower bound.
+  - Refactor check: re-running the reorganized code reproduces all 217 saved result files byte for byte.
+  - 20 unit tests (hand-worked path, star, triangle, 8-node and weighted examples; hand-computed Sharpe) pass.
+
+Exact optimum on the 11-ETF tech graphs (brute force over all 2^11 subsets)
+  - IS_min_degree and IS_sharpe reach the maximum possible IS size on all 9 tech graphs.
+  - IS_sharpe reaches the maximum possible Sharpe weight on 8 of 9 graphs; the exception (Jaccard 0.2)
+    gets 3.69 of 4.00, which is 92%.
+  - The best greedy VC equals the minimum vertex cover on all 9 graphs.
+  - IS_max_degree is the weakest: for example on corr 0.8 it finds 1 ETF where 3 are possible.
+
+Input data
+  - Name matching: 4,237 of 4,237 ETFs matched to an N-PORT series by normalized name, none unmatched.
+  - Return history: 30 months for most funds (Oct 2023 to Mar 2026). 2,832 ETFs have >= 24 months;
+    1,401 are newer funds with < 24 months; 4 have no returns. Those 1,405 get weight 0.01.
+  - Share classes: the ETF class was identified (from SEC's ticker file) for every fund where it exists;
+    48 multi-class funds without an identifiable ETF class used the class with the most months.
+  - Month mapping, checked against an independent source: N-PORT monthly returns vs month-end returns from
+    Yahoo prices for 3,301 ETFs. Median correlation 0.997, median difference 0.12 percentage points
+    per month. Of the 393 ETFs below 0.95:
+      * 172 come from fund families that list the 3 monthly returns in the opposite order (Global X 91,
+        KraneShares 21, others). Reversing the order fixes them.
+      * the remaining 221 are mostly low-volatility bond and international funds, where small returns and
+        the timing gap between a fund's NAV and its market price make the correlation noisy.
+    Neither affects the Sharpe ratio, which uses only the mean and the standard deviation, so the order of
+    the months does not matter.
+
+
+3. WHAT THE GRAPHS LOOK LIKE
+----------------------------
+                  edges     density  ETFs with no edge
+  Jaccard 0.1    220,365     0.025        486
+  Jaccard 0.3     31,624     0.004      1,804
+  overlap 0.2    212,990     0.024        733
+  overlap 0.3    116,491     0.013      1,251
+  overlap 0.5     33,845     0.004      2,199
+  corr 0.8       794,998     0.119        472
+  corr 0.9       239,497     0.036        857
+  corr 0.95       64,874     0.010      1,616
+
+  - The return-correlation graph is much denser than the holdings graphs at "similar-looking"
+    thresholds: almost all US equity ETFs move together (the market factor), so rho > 0.8 links them all.
+    Compare graphs at similar density (e.g. overlap 0.3 with corr 0.95), not at equal threshold numbers.
+  - Many ETFs have no edge at all (bond, commodity, niche thematic and new ETFs). These are in every
+    independent set automatically, which is why the IS sizes below are large.
+
+
+4. INDEPENDENT SET RESULTS (all ETFs)
+-------------------------------------
+Set sizes (number of ETFs)
+                 min_degree  max_degree  volume  sharpe
+  overlap 0.3        2,056       1,824    1,932   2,044
+  overlap 0.5        2,811       2,646    2,728   2,801
+  Jaccard 0.2        2,074       1,788    1,938   2,051
+  corr 0.9           1,504       1,245    1,324   1,492
+
+Total Sharpe weight (higher = the portfolio's ETFs have better risk-adjusted returns)
+                 min_degree  max_degree  volume  sharpe   (GWMIN bound)
+  overlap 0.3        188.8       166.3    184.6   201.0      155.6
+  overlap 0.5        260.3       246.0    257.5   269.4      240.9
+  Jaccard 0.1        116.1        89.4    109.7   130.4       73.7
+  corr 0.9           139.2       116.6    125.9   143.0      103.9
+
+Findings
+  a) IS_sharpe has the highest total Sharpe weight on all 9 all-ETF graphs, by 2% (corr 0.95) to
+     12% (Jaccard 0.1) over the best unweighted rule. The weighting does change the outcome.
+  b) Among the unweighted rules, min_degree is consistently best on both size and weight, and max_degree
+     is consistently worst. That is what theory predicts: picking a hub deletes many neighbors.
+  c) IS_sharpe is close to IS_min_degree (Jaccard similarity of the two sets 0.84 at overlap 0.3; the
+     other pairs of rules are 0.67-0.74). Using the Sharpe weight mostly breaks ties among low-degree
+     ETFs in favor of better performers.
+  d) IS_volume is the only rule that keeps the big core funds: it holds 41% of all ETF net assets
+     (VTI, VXUS, BND, VO, VB, VWO, BNDX, IJR, SCHD, XLK, ...), vs about 11% for the other three rules.
+     Those rules prefer ETFs with few edges, so they pick bond, municipal, cash-like and niche funds
+     (BNDX, BIL, VTEB, MUB, MBB, JPST, JAAA, ...) and drop the S&P 500 / total-market cluster entirely.
+  e) About a third of every IS (up to 42% on corr 0.8) is ETFs with insufficient return history
+     (e.g. 653 of 2,044 in IS_sharpe at overlap 0.3). New ETFs tend to be small and niche, so they have few edges and get picked
+     even at weight 0.01.
+
+
+5. VERTEX COVER RESULTS (all ETFs)
+----------------------------------
+Cover sizes (smaller is better)
+                 min_degree  max_degree  volume  sharpe  matching   lower bound*
+  overlap 0.3        2,181       2,184    2,503   2,193    2,722       1,361
+  overlap 0.5        1,426       1,434    1,597   1,436    1,868         934
+  corr 0.9           2,160       2,158    2,528   2,172    2,650       1,325
+  (* = number of edges in the maximal matching; no cover can be smaller)
+
+Findings
+  a) min_degree and max_degree give the smallest covers and are nearly identical in size.
+     The best greedy cover is 1.5-1.8x the lower bound; the true optimum lies somewhere in between.
+  b) VC_volume is 10-23% larger: it picks big ETFs whether or not they cover many edges.
+  c) VC_matching, the textbook 2-approximation, is 12-33% larger than the best greedy cover. Its
+     guarantee is a worst case; in practice the greedy rules beat it.
+  d) VC_sharpe, the complement of IS_sharpe, has the lowest total Sharpe weight of all covers by
+     construction (e.g. 184.8 vs 196 to 235 at overlap 0.3). The cover collects the "redundant" ETFs
+     with the weaker risk-adjusted returns.
+
+
+6. TECH ETF CASE STUDY (11 ETFs)
+--------------------------------
+Sharpe (Oct 2023 to Mar 2026): SMH 1.70, VOO 1.59, IYW 1.51, FTEC 1.51, QQQM 1.42, SOXX 1.28, XLK 1.23,
+VGT 1.19, ARKK 0.95, IGV 0.38; QQQ has only 6 months of history (it became a new fund series recently).
+
+  overlap 0.3:  IS_min_degree {ARKK, IGV, QQQ, SOXX}   IS_max_degree {ARKK, FTEC, IGV}
+                IS_volume     {ARKK, IGV, SMH, VOO}    IS_sharpe     {ARKK, IGV, SMH, VOO}
+  overlap 0.5:  IS_sharpe     {ARKK, IGV, IYW, SMH, VOO}
+
+  - ARKK is in every IS above and IGV in most: their holdings (innovation stocks, software) overlap little with
+    the mega-cap-heavy tech funds.
+  - IS_sharpe picks SMH and VOO, the two highest-Sharpe funds, plus the two "different" funds.
+  - XLK, VGT, FTEC, IYW and QQQ/QQQM are near-duplicates of each other; any IS keeps at most one of that
+    group. The cover always contains most of them.
+  - On these small graphs every reasonable rule reaches the true optimum (section 2), so the choice
+    between rules matters little here. It matters on the large graphs.
+
+
+7. CAVEATS
+----------
+  - Sharpe outliers squash the weights. With risk-free rate 0, T-bill and ultra-short ETFs (OPER, TBIL,
+    BIL, SHV ...) have Sharpe 20+ because their volatility is tiny; the median ETF is 1.3. Min-max scaling
+    then puts most ETFs at 0.05 to 0.20 (median weight 0.11).
+    Experiment: with --risk-free 0.04 the weights spread out (median 0.70) but IS_sharpe changes by only
+    3% (97% of ETFs identical), because GWMIN's choice is driven mostly by degree. The conclusions above
+    therefore hold either way. A risk-free rate is still the more defensible setting for a write-up.
+  - Min-max scaling also sends the lowest-Sharpe ETF to 0.01, the same weight as "no data" (IGV in the
+    tech graphs has data but weight 0.01).
+  - N-PORT reports one series per fund. For Vanguard ETFs (VOO, VTI, VGT ...) the net assets include the
+    mutual fund share classes (VOO = $1.4T), which inflates them in the volume rule. The holdings, and
+    therefore the edges, are correct.
+  - The Sharpe window (Oct 2023 to Mar 2026) was a strong period for equities, which favors equity and
+    semiconductor funds in the weights.
+  - Greedy heuristics have no optimality guarantee except GWMIN's weight bound and the matching's factor 2.
+    The exact checks were only possible on the 11-ETF graphs.
+  - 573 of 4,237 ETFs are missing from the correlation graphs (443 have no ticker in SEC's file, 130 have
+    no Yahoo price history).
+
+
+8. CONCLUSIONS
+--------------
+  1. For a diversified set of ETFs with good risk-adjusted returns, use IS_sharpe (GWMIN). It beat every
+     unweighted rule on total Sharpe weight on all 9 all-ETF graphs, met its theoretical guarantee with
+     room to spare (about 1.3x), and was optimal or within 8% of optimal on every graph small enough to
+     solve exactly.
+  2. Among unweighted rules, min_degree is the best default for IS (largest, and close to IS_sharpe);
+     max_degree is the worst and should not be used for IS.
+  3. If the goal is a portfolio of large, liquid core funds, IS_volume is the only rule that keeps them;
+     the degree-based rules systematically avoid the big index funds because those funds overlap with
+     everything.
+  4. For vertex cover, min_degree and max_degree are equally good and clearly beat volume and the
+     2-approximation in practice. VC_sharpe identifies the redundant, lower-Sharpe ETFs, which makes it a
+     natural "candidates to drop" list.
+  5. The graph definition matters more than the algorithm: moving the overlap threshold from 0.2 to 0.5
+     grows IS_sharpe from 1,540 to 2,801 ETFs (+82%), while on any one graph the four rules' set sizes
+     differ by 6-29%; and the correlation graph links most equity ETFs together. Compare methods at matched graph
+     density, and report which similarity measure was used.
+
+Suggested next steps: rerun with --risk-free set to the T-bill rate; restrict to --equity-only graphs
+to study equity diversification separately from bonds and cash; compare against an exact
+(integer-programming) solution on a mid-size graph (e.g. the 100 largest ETFs) to measure the greedy gap
+where brute force is no longer possible.

@@ -1,0 +1,14 @@
+# environment / caches
+.venv/
+__pycache__/
+.pytest_cache/
+.DS_Store
+
+# full N-PORT 2026q2 data set (1.4 GB, a link to ~/Desktop/2026q2_nport): download from SEC, see README
+data/2026q2_nport
+
+# large graph outputs that nport_to_graphs.py regenerates in ~3 minutes (some exceed GitHub's 100 MB limit);
+# nodes.csv, adjacency_lists/, figures/ and graph_summary.csv are kept
+output_all/graphs/
+output_all/pairwise_similarity.csv.gz
+output_all/holdings_weights.csv

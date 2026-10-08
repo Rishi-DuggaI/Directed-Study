@@ -1,0 +1,126 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "debugpy",
+      "request": "launch",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "name": "All ETF graphs (holdings + correlation)",
+      "program": "${workspaceFolder}/graph_building/nport_to_graphs.py",
+      "args": [
+        "--nport-dir",
+        "data/2026q2_nport",
+        "--tickers-json",
+        "data/company_tickers_mf.json",
+        "--all-etfs",
+        "--top-n",
+        "0",
+        "--returns-csv",
+        "data/etf_prices_all.csv",
+        "--out-dir",
+        "output_all"
+      ]
+    },
+    {
+      "type": "debugpy",
+      "request": "launch",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "name": "Fetch all ETF prices",
+      "program": "${workspaceFolder}/graph_building/fetch_prices.py",
+      "args": [
+        "--nodes",
+        "output_all/nodes.csv",
+        "--start",
+        "2025-04-01",
+        "--end",
+        "2026-03-31",
+        "--out",
+        "data/etf_prices_all.csv"
+      ]
+    },
+    {
+      "name": "Tech ETF graphs (holdings + correlation)",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/graph_building/nport_to_graphs.py",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "args": [
+        "--nport-dir",
+        "data/2026q2_nport",
+        "--tickers-json",
+        "data/company_tickers_mf.json",
+        "--etf-list",
+        "graph_building/etfs_tech.txt",
+        "--equity-only",
+        "--returns-csv",
+        "data/etf_prices_tech.csv",
+        "--out-dir",
+        "output_tech"
+      ]
+    },
+    {
+      "name": "Fetch tech ETF prices",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/graph_building/fetch_prices.py",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "args": [
+        "--nodes",
+        "output_tech/nodes.csv",
+        "--start",
+        "2025-04-01",
+        "--end",
+        "2026-03-31",
+        "--out",
+        "data/etf_prices_tech.csv"
+      ]
+    },
+    {
+      "type": "debugpy",
+      "request": "launch",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "name": "IS / VC on every graph",
+      "program": "${workspaceFolder}/scripts/run_all.py",
+      "args": [
+        "--nport",
+        "data/nport_history",
+        "--out",
+        "results"
+      ]
+    },
+    {
+      "type": "debugpy",
+      "request": "launch",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "name": "Sanity check",
+      "program": "${workspaceFolder}/scripts/sanity_check.py",
+      "args": [
+        "--graphs",
+        "output_all",
+        "output_tech",
+        "--results",
+        "results",
+        "--prices",
+        "data/etf_prices_all.csv"
+      ]
+    },
+    {
+      "type": "debugpy",
+      "request": "launch",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "name": "Unit tests",
+      "module": "pytest",
+      "args": [
+        "tests",
+        "-q"
+      ]
+    }
+  ]
+}

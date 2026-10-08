@@ -1,0 +1,13 @@
+# Tech ETF scope, one ticker per line (lines starting with # are ignored)
+XLK
+VGT
+QQQ
+SMH
+SOXX
+IYW
+FTEC
+IGV
+ARKK
+QQQM
+SPY
+VOO

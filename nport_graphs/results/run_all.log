@@ -1,0 +1,273 @@
+
+=== output_all/adjacency_lists/corr_t0p8.json  (3,664 ETFs, 794,998 edges)
+  IS_min_degree  size   892
+  IS_max_degree  size   712
+  IS_volume      size   771
+  IS_sharpe      size   878
+  VC_min_degree  size  2772
+  VC_max_degree  size  2775
+  VC_volume      size  3063
+  VC_sharpe      size  2786
+  VC_matching    size  3110
+  matched to N-PORT: 3,664/3,664;  with 24+ months of returns: 2,584
+  total Sharpe weight: IS_min_degree 85.08, IS_max_degree 68.69, IS_volume 76.22, IS_sharpe 89.30;  GWMIN bound 59.31
+  IS_sharpe has a higher total weight than all three unweighted sets: YES
+
+=== output_all/adjacency_lists/corr_t0p9.json  (3,664 ETFs, 239,497 edges)
+  IS_min_degree  size  1504
+  IS_max_degree  size  1245
+  IS_volume      size  1324
+  IS_sharpe      size  1492
+  VC_min_degree  size  2160
+  VC_max_degree  size  2158
+  VC_volume      size  2528
+  VC_sharpe      size  2172
+  VC_matching    size  2650
+  matched to N-PORT: 3,664/3,664;  with 24+ months of returns: 2,584
+  total Sharpe weight: IS_min_degree 139.18, IS_max_degree 116.55, IS_volume 125.86, IS_sharpe 142.99;  GWMIN bound 103.95
+  IS_sharpe has a higher total weight than all three unweighted sets: YES
+
+=== output_all/adjacency_lists/corr_t0p95.json  (3,664 ETFs, 64,874 edges)
+  IS_min_degree  size  2249
+  IS_max_degree  size  2009
+  IS_volume      size  2080
+  IS_sharpe      size  2237
+  VC_min_degree  size  1415
+  VC_max_degree  size  1416
+  VC_volume      size  1739
+  VC_sharpe      size  1427
+  VC_matching    size  1872
+  matched to N-PORT: 3,664/3,664;  with 24+ months of returns: 2,584
+  total Sharpe weight: IS_min_degree 208.60, IS_max_degree 187.03, IS_volume 195.33, IS_sharpe 213.33;  GWMIN bound 174.74
+  IS_sharpe has a higher total weight than all three unweighted sets: YES
+
+=== output_all/adjacency_lists/jaccard_t0p1.json  (4,237 ETFs, 220,365 edges)
+  IS_min_degree  size  1308
+  IS_max_degree  size  1011
+  IS_volume      size  1157
+  IS_sharpe      size  1292
+  VC_min_degree  size  2929
+  VC_max_degree  size  2930
+  VC_volume      size  3355
+  VC_sharpe      size  2945
+  VC_matching    size  3532
+  matched to N-PORT: 4,237/4,237;  with 24+ months of returns: 2,832
+  total Sharpe weight: IS_min_degree 116.08, IS_max_degree 89.37, IS_volume 109.69, IS_sharpe 130.35;  GWMIN bound 73.74
+  IS_sharpe has a higher total weight than all three unweighted sets: YES
+
+=== output_all/adjacency_lists/jaccard_t0p2.json  (4,237 ETFs, 66,890 edges)
+  IS_min_degree  size  2074
+  IS_max_degree  size  1788
+  IS_volume      size  1938
+  IS_sharpe      size  2051
+  VC_min_degree  size  2163
+  VC_max_degree  size  2168
+  VC_volume      size  2558
+  VC_sharpe      size  2186
+  VC_matching    size  2782
+  matched to N-PORT: 4,237/4,237;  with 24+ months of returns: 2,832
+  total Sharpe weight: IS_min_degree 190.02, IS_max_degree 162.20, IS_volume 183.75, IS_sharpe 199.39;  GWMIN bound 149.44
+  IS_sharpe has a higher total weight than all three unweighted sets: YES
+
+=== output_all/adjacency_lists/jaccard_t0p3.json  (4,237 ETFs, 31,624 edges)
+  IS_min_degree  size  2588
+  IS_max_degree  size  2393
+  IS_volume      size  2472
+  IS_sharpe      size  2569
+  VC_min_degree  size  1649
+  VC_max_degree  size  1658
+  VC_volume      size  1933
+  VC_sharpe      size  1668
+  VC_matching    size  2202
+  matched to N-PORT: 4,237/4,237;  with 24+ months of returns: 2,832
+  total Sharpe weight: IS_min_degree 236.30, IS_max_degree 220.53, IS_volume 233.46, IS_sharpe 246.58;  GWMIN bound 208.50
+  IS_sharpe has a higher total weight than all three unweighted sets: YES
+
+=== output_all/adjacency_lists/overlap_t0p2.json  (4,237 ETFs, 212,990 edges)
+  IS_min_degree  size  1560
+  IS_max_degree  size  1273
+  IS_volume      size  1403
+  IS_sharpe      size  1540
+  VC_min_degree  size  2677
+  VC_max_degree  size  2682
+  VC_volume      size  3052
+  VC_sharpe      size  2697
+  VC_matching    size  3262
+  matched to N-PORT: 4,237/4,237;  with 24+ months of returns: 2,832
+  total Sharpe weight: IS_min_degree 139.96, IS_max_degree 117.77, IS_volume 136.83, IS_sharpe 155.24;  GWMIN bound 105.32
+  IS_sharpe has a higher total weight than all three unweighted sets: YES
+
+=== output_all/adjacency_lists/overlap_t0p3.json  (4,237 ETFs, 116,491 edges)
+  IS_min_degree  size  2056
+  IS_max_degree  size  1824
+  IS_volume      size  1932
+  IS_sharpe      size  2044
+  VC_min_degree  size  2181
+  VC_max_degree  size  2184
+  VC_volume      size  2503
+  VC_sharpe      size  2193
+  VC_matching    size  2722
+  matched to N-PORT: 4,237/4,237;  with 24+ months of returns: 2,832
+  total Sharpe weight: IS_min_degree 188.84, IS_max_degree 166.27, IS_volume 184.61, IS_sharpe 200.99;  GWMIN bound 155.58
+  IS_sharpe has a higher total weight than all three unweighted sets: YES
+
+=== output_all/adjacency_lists/overlap_t0p5.json  (4,237 ETFs, 33,845 edges)
+  IS_min_degree  size  2811
+  IS_max_degree  size  2646
+  IS_volume      size  2728
+  IS_sharpe      size  2801
+  VC_min_degree  size  1426
+  VC_max_degree  size  1434
+  VC_volume      size  1597
+  VC_sharpe      size  1436
+  VC_matching    size  1868
+  matched to N-PORT: 4,237/4,237;  with 24+ months of returns: 2,832
+  total Sharpe weight: IS_min_degree 260.34, IS_max_degree 246.04, IS_volume 257.53, IS_sharpe 269.40;  GWMIN bound 240.94
+  IS_sharpe has a higher total weight than all three unweighted sets: YES
+
+=== output_tech/adjacency_lists/corr_t0p8.json  (11 ETFs, 49 edges)
+  IS_min_degree  size     3: ARKK, IGV, SMH
+  IS_max_degree  size     1: FTEC
+  IS_volume      size     2: IGV, VOO
+  IS_sharpe      size     3: ARKK, IGV, SMH
+  VC_min_degree  size     8: FTEC, IYW, QQQ, QQQM, SOXX, VGT, VOO, XLK
+  VC_max_degree  size     8: FTEC, IYW, QQQ, QQQM, SMH, VGT, VOO, XLK
+  VC_volume      size     9: FTEC, IYW, QQQ, QQQM, SMH, SOXX, VGT, VOO, XLK
+  VC_sharpe      size     8: FTEC, IYW, QQQ, QQQM, SOXX, VGT, VOO, XLK
+  VC_matching    size    10: ARKK, FTEC, IGV, IYW, QQQ, QQQM, SMH, SOXX, VGT, VOO
+  matched to N-PORT: 11/11;  with 24+ months of returns: 10
+  total Sharpe weight: IS_min_degree 1.45, IS_max_degree 0.86, IS_volume 0.93, IS_sharpe 1.45;  GWMIN bound 0.68
+  IS_sharpe has a higher total weight than all three unweighted sets: NO
+
+=== output_tech/adjacency_lists/corr_t0p9.json  (11 ETFs, 32 edges)
+  IS_min_degree  size     4: ARKK, IGV, QQQ, SOXX
+  IS_max_degree  size     3: ARKK, FTEC, IGV
+  IS_volume      size     4: ARKK, IGV, SMH, VOO
+  IS_sharpe      size     4: ARKK, IGV, SMH, VOO
+  VC_min_degree  size     7: FTEC, IYW, QQQM, SMH, VGT, VOO, XLK
+  VC_max_degree  size     7: FTEC, IYW, QQQ, QQQM, SMH, VGT, XLK
+  VC_volume      size     8: IYW, QQQ, QQQM, SMH, SOXX, VGT, VOO, XLK
+  VC_sharpe      size     7: FTEC, IYW, QQQ, QQQM, SOXX, VGT, XLK
+  VC_matching    size     8: FTEC, IYW, QQQ, QQQM, SMH, SOXX, VGT, VOO
+  matched to N-PORT: 11/11;  with 24+ months of returns: 10
+  total Sharpe weight: IS_min_degree 1.14, IS_max_degree 1.30, IS_volume 2.36, IS_sharpe 2.36;  GWMIN bound 1.25
+  IS_sharpe has a higher total weight than all three unweighted sets: NO
+
+=== output_tech/adjacency_lists/corr_t0p95.json  (11 ETFs, 18 edges)
+  IS_min_degree  size     5: ARKK, FTEC, IGV, SMH, VOO
+  IS_max_degree  size     4: ARKK, IGV, QQQ, SMH
+  IS_volume      size     5: ARKK, IGV, SMH, VGT, VOO
+  IS_sharpe      size     5: ARKK, IGV, IYW, SMH, VOO
+  VC_min_degree  size     6: IYW, QQQ, QQQM, SOXX, VGT, XLK
+  VC_max_degree  size     6: FTEC, IYW, QQQ, QQQM, SMH, VGT
+  VC_volume      size     7: IYW, QQQ, QQQM, SMH, VGT, VOO, XLK
+  VC_sharpe      size     6: FTEC, QQQ, QQQM, SOXX, VGT, XLK
+  VC_matching    size     8: FTEC, IYW, QQQ, QQQM, SMH, SOXX, VGT, XLK
+  matched to N-PORT: 11/11;  with 24+ months of returns: 10
+  total Sharpe weight: IS_min_degree 3.22, IS_max_degree 1.46, IS_volume 2.98, IS_sharpe 3.22;  GWMIN bound 2.21
+  IS_sharpe has a higher total weight than all three unweighted sets: YES
+
+=== output_tech/adjacency_lists/jaccard_t0p1.json  (11 ETFs, 30 edges)
+  IS_min_degree  size     4: ARKK, IGV, SMH, VOO
+  IS_max_degree  size     2: ARKK, IYW
+  IS_volume      size     4: ARKK, SMH, VGT, VOO
+  IS_sharpe      size     4: ARKK, FTEC, SMH, VOO
+  VC_min_degree  size     7: FTEC, IYW, QQQ, QQQM, SOXX, VGT, XLK
+  VC_max_degree  size     7: FTEC, IGV, IYW, QQQ, QQQM, SMH, XLK
+  VC_volume      size     8: FTEC, IYW, QQQ, QQQM, SMH, VGT, VOO, XLK
+  VC_sharpe      size     7: IGV, IYW, QQQ, QQQM, SOXX, VGT, XLK
+  VC_matching    size     8: FTEC, IGV, IYW, QQQ, QQQM, SMH, SOXX, XLK
+  matched to N-PORT: 11/11;  with 24+ months of returns: 10
+  total Sharpe weight: IS_min_degree 2.36, IS_max_degree 1.30, IS_volume 2.97, IS_sharpe 3.21;  GWMIN bound 1.40
+  IS_sharpe has a higher total weight than all three unweighted sets: YES
+
+=== output_tech/adjacency_lists/jaccard_t0p2.json  (11 ETFs, 14 edges)
+  IS_min_degree  size     5: ARKK, FTEC, QQQ, SOXX, VOO
+  IS_max_degree  size     5: ARKK, IGV, SOXX, VOO, XLK
+  IS_volume      size     5: ARKK, QQQ, SMH, VGT, VOO
+  IS_sharpe      size     5: ARKK, IYW, QQQM, SOXX, VOO
+  VC_min_degree  size     6: IGV, IYW, QQQM, SMH, VGT, XLK
+  VC_max_degree  size     6: FTEC, IGV, IYW, QQQ, SMH, XLK
+  VC_volume      size     6: FTEC, IYW, QQQ, SMH, VGT, XLK
+  VC_sharpe      size     6: FTEC, IGV, QQQ, SMH, VGT, XLK
+  VC_matching    size     8: FTEC, IGV, IYW, QQQ, QQQM, SMH, SOXX, VGT
+  matched to N-PORT: 11/11;  with 24+ months of returns: 10
+  total Sharpe weight: IS_min_degree 2.90, IS_max_degree 2.70, IS_volume 2.98, IS_sharpe 3.69;  GWMIN bound 2.86
+  IS_sharpe has a higher total weight than all three unweighted sets: YES
+
+=== output_tech/adjacency_lists/jaccard_t0p3.json  (11 ETFs, 8 edges)
+  IS_min_degree  size     6: ARKK, FTEC, QQQ, SMH, VOO, XLK
+  IS_max_degree  size     6: ARKK, FTEC, QQQ, SMH, VOO, XLK
+  IS_volume      size     6: ARKK, QQQ, SMH, VGT, VOO, XLK
+  IS_sharpe      size     6: ARKK, FTEC, QQQM, SMH, VOO, XLK
+  VC_min_degree  size     5: IGV, IYW, QQQM, SOXX, VGT
+  VC_max_degree  size     5: FTEC, IGV, IYW, QQQ, SMH
+  VC_volume      size     6: FTEC, IYW, QQQ, SMH, VGT, XLK
+  VC_sharpe      size     5: IGV, IYW, QQQ, SOXX, VGT
+  VC_matching    size     8: FTEC, IGV, IYW, QQQ, QQQM, SMH, SOXX, VGT
+  matched to N-PORT: 11/11;  with 24+ months of returns: 10
+  total Sharpe weight: IS_min_degree 3.87, IS_max_degree 3.87, IS_volume 3.63, IS_sharpe 4.65;  GWMIN bound 3.51
+  IS_sharpe has a higher total weight than all three unweighted sets: YES
+
+=== output_tech/adjacency_lists/overlap_t0p2.json  (11 ETFs, 37 edges)
+  IS_min_degree  size     4: ARKK, IGV, SMH, VOO
+  IS_max_degree  size     2: ARKK, FTEC
+  IS_volume      size     4: ARKK, IGV, SMH, VOO
+  IS_sharpe      size     4: ARKK, IGV, SMH, VOO
+  VC_min_degree  size     7: FTEC, IYW, QQQ, QQQM, SOXX, VGT, XLK
+  VC_max_degree  size     7: FTEC, IYW, QQQ, QQQM, SMH, VGT, XLK
+  VC_volume      size     9: FTEC, IYW, QQQ, QQQM, SMH, SOXX, VGT, VOO, XLK
+  VC_sharpe      size     7: FTEC, IYW, QQQ, QQQM, SOXX, VGT, XLK
+  VC_matching    size    10: FTEC, IGV, IYW, QQQ, QQQM, SMH, SOXX, VGT, VOO, XLK
+  matched to N-PORT: 11/11;  with 24+ months of returns: 10
+  total Sharpe weight: IS_min_degree 2.36, IS_max_degree 1.29, IS_volume 2.36, IS_sharpe 2.36;  GWMIN bound 1.18
+  IS_sharpe has a higher total weight than all three unweighted sets: NO
+
+=== output_tech/adjacency_lists/overlap_t0p3.json  (11 ETFs, 29 edges)
+  IS_min_degree  size     4: ARKK, IGV, QQQ, SOXX
+  IS_max_degree  size     3: ARKK, FTEC, IGV
+  IS_volume      size     4: ARKK, IGV, SMH, VOO
+  IS_sharpe      size     4: ARKK, IGV, SMH, VOO
+  VC_min_degree  size     7: FTEC, IYW, QQQM, SMH, VGT, VOO, XLK
+  VC_max_degree  size     7: FTEC, IYW, QQQ, QQQM, SMH, VGT, XLK
+  VC_volume      size     8: IYW, QQQ, QQQM, SMH, SOXX, VGT, VOO, XLK
+  VC_sharpe      size     7: FTEC, IYW, QQQ, QQQM, SOXX, VGT, XLK
+  VC_matching    size     8: FTEC, IYW, QQQ, QQQM, SMH, SOXX, VGT, VOO
+  matched to N-PORT: 11/11;  with 24+ months of returns: 10
+  total Sharpe weight: IS_min_degree 1.14, IS_max_degree 1.30, IS_volume 2.36, IS_sharpe 2.36;  GWMIN bound 1.34
+  IS_sharpe has a higher total weight than all three unweighted sets: NO
+
+=== output_tech/adjacency_lists/overlap_t0p5.json  (11 ETFs, 12 edges)
+  IS_min_degree  size     5: ARKK, FTEC, IGV, SMH, VOO
+  IS_max_degree  size     5: ARKK, IGV, IYW, SMH, VOO
+  IS_volume      size     5: ARKK, IGV, SMH, VGT, VOO
+  IS_sharpe      size     5: ARKK, IGV, IYW, SMH, VOO
+  VC_min_degree  size     6: IYW, QQQ, QQQM, SOXX, VGT, XLK
+  VC_max_degree  size     6: FTEC, IYW, QQQ, QQQM, SMH, VGT
+  VC_volume      size     7: IYW, QQQ, QQQM, SMH, VGT, VOO, XLK
+  VC_sharpe      size     6: FTEC, QQQ, QQQM, SOXX, VGT, XLK
+  VC_matching    size     8: FTEC, IYW, QQQ, QQQM, SMH, SOXX, VGT, XLK
+  matched to N-PORT: 11/11;  with 24+ months of returns: 10
+  total Sharpe weight: IS_min_degree 3.22, IS_max_degree 3.22, IS_volume 2.98, IS_sharpe 3.22;  GWMIN bound 2.47
+  IS_sharpe has a higher total weight than all three unweighted sets: NO
+
+=== overview
+     output        graph  nodes  matched  with_data  w_IS_min_degree  w_IS_max_degree  w_IS_volume  w_IS_sharpe  gwmin_bound  is_sharpe_beats_all
+ output_all    corr_t0p8   3664     3664       2584          85.0795          68.6877      76.2206      89.3028      59.3063                 True
+ output_all    corr_t0p9   3664     3664       2584         139.1842         116.5545     125.8590     142.9863     103.9464                 True
+ output_all   corr_t0p95   3664     3664       2584         208.5973         187.0270     195.3265     213.3280     174.7433                 True
+ output_all jaccard_t0p1   4237     4237       2832         116.0829          89.3722     109.6861     130.3502      73.7445                 True
+ output_all jaccard_t0p2   4237     4237       2832         190.0152         162.2034     183.7499     199.3866     149.4362                 True
+ output_all jaccard_t0p3   4237     4237       2832         236.3046         220.5276     233.4566     246.5814     208.4991                 True
+ output_all overlap_t0p2   4237     4237       2832         139.9577         117.7733     136.8258     155.2407     105.3240                 True
+ output_all overlap_t0p3   4237     4237       2832         188.8421         166.2685     184.6144     200.9926     155.5840                 True
+ output_all overlap_t0p5   4237     4237       2832         260.3430         246.0389     257.5254     269.3982     240.9384                 True
+output_tech    corr_t0p8     11       11         10           1.4487           0.8553       0.9260       1.4487       0.6784                False
+output_tech    corr_t0p9     11       11         10           1.1414           1.3040       2.3647       2.3647       1.2494                False
+output_tech   corr_t0p95     11       11         10           3.2200           1.4587       2.9818       3.2229       2.2062                 True
+output_tech jaccard_t0p1     11       11         10           2.3647           1.2969       2.9718       3.2100       1.4006                 True
+output_tech jaccard_t0p2     11       11         10           2.9027           2.6961       2.9818       3.6854       2.8573                 True
+output_tech jaccard_t0p3     11       11         10           3.8687           3.8687       3.6305       4.6485       3.5063                 True
+output_tech overlap_t0p2     11       11         10           2.3647           1.2940       2.3647       2.3647       1.1787                False
+output_tech overlap_t0p3     11       11         10           1.1414           1.3040       2.3647       2.3647       1.3366                False
+output_tech overlap_t0p5     11       11         10           3.2200           3.2229       2.9818       3.2229       2.4686                False

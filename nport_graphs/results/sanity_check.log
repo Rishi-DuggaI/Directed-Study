@@ -1,0 +1,71 @@
+[sets] all saved sets re-validated against their adjacency lists (own checks + networkx): OK
+                   graph  nodes  edges  VC_lower_bound  VC_min_deg_is_complement_of_IS_min_deg       best_VC  best_VC_size
+    output_all/corr_t0p8   3664 794998            1555                                    True VC_min_degree          2772
+    output_all/corr_t0p9   3664 239497            1325                                    True VC_max_degree          2158
+   output_all/corr_t0p95   3664  64874             936                                    True VC_min_degree          1415
+ output_all/jaccard_t0p1   4237 220365            1766                                    True VC_min_degree          2929
+ output_all/jaccard_t0p2   4237  66890            1391                                    True VC_min_degree          2163
+ output_all/jaccard_t0p3   4237  31624            1101                                    True VC_min_degree          1649
+ output_all/overlap_t0p2   4237 212990            1631                                    True VC_min_degree          2677
+ output_all/overlap_t0p3   4237 116491            1361                                    True VC_min_degree          2181
+ output_all/overlap_t0p5   4237  33845             934                                    True VC_min_degree          1426
+   output_tech/corr_t0p8     11     49               5                                    True VC_max_degree             8
+   output_tech/corr_t0p9     11     32               4                                    True VC_max_degree             7
+  output_tech/corr_t0p95     11     18               4                                    True VC_max_degree             6
+output_tech/jaccard_t0p1     11     30               4                                    True VC_max_degree             7
+output_tech/jaccard_t0p2     11     14               4                                    True VC_max_degree             6
+output_tech/jaccard_t0p3     11      8               4                                    True VC_max_degree             5
+output_tech/overlap_t0p2     11     37               5                                    True VC_max_degree             7
+output_tech/overlap_t0p3     11     29               4                                    True VC_max_degree             7
+output_tech/overlap_t0p5     11     12               4                                    True VC_max_degree             6
+
+[weights] 4,237 distinct ETFs; 2,832 with 24+ months; months: median 30, max 42
+data_flag
+ok                                  2832
+insufficient: n < 24 months         1401
+insufficient: no monthly returns       4
+sharpe_raw quantiles: {0.0: -1.97, 0.01: -0.71, 0.25: 0.9, 0.5: 1.28, 0.75: 1.67, 0.99: 11.97, 1.0: 26.74}
+highest sharpe_raw:
+       node                                                   name  sharpe_raw
+      OPER                   ClearShares Ultra-Short Maturity ETF   26.737625
+      TBIL                      F/m US Treasury 3 Month Bill Fund   23.844561
+      CLIP                          Global X 1-3 Month T-Bill ETF   23.757709
+       BIL State Street(R) SPDR(R) Bloomberg 1-3 Month T-Bill ETF   22.299505
+S000082999                               Amplify Samsung SOFR ETF   21.205037
+      USFR                 WisdomTree Floating Rate Treasury Fund   20.584227
+       SHV                     iShares 0-1 Year Treasury Bond ETF   20.537848
+      TFLO                iShares Treasury Floating Rate Bond ETF   20.349492
+lowest sharpe_raw:
+ node                                       name  sharpe_raw
+ SSG        ProShares UltraShort Semiconductors   -1.973855
+ QIS         Simplify Multi-QIS Alternative ETF   -1.787258
+ EEV ProShares UltraShort MSCI Emerging Markets   -1.583281
+ EWV            ProShares UltraShort MSCI Japan   -1.537449
+ EUM      ProShares Short MSCI Emerging Markets   -1.374413
+
+[share classes] reasons: {'ETF class ': 3773, 'only class': 412, 'most months (no ETF class identified)': 48}
+funds with several classes: 118; ETF class identified for 70 of them
+
+[exact optimum on small graphs]
+                   graph  max_IS  IS_min_degree  IS_max_degree  IS_volume  IS_sharpe  max_IS_weight  IS_sharpe_weight  min_VC  best_greedy_VC
+   output_tech/corr_t0p8       3              3              1          2          3          1.449             1.449       8               8
+   output_tech/corr_t0p9       4              4              3          4          4          2.365             2.365       7               7
+  output_tech/corr_t0p95       5              5              4          5          5          3.223             3.223       6               6
+output_tech/jaccard_t0p1       4              4              2          4          4          3.210             3.210       7               7
+output_tech/jaccard_t0p2       5              5              5          5          5          4.003             3.685       6               6
+output_tech/jaccard_t0p3       6              6              6          6          6          4.648             4.648       5               5
+output_tech/overlap_t0p2       4              4              2          4          4          2.365             2.365       7               7
+output_tech/overlap_t0p3       4              4              3          4          4          2.365             2.365       7               7
+output_tech/overlap_t0p5       5              5              5          5          5          3.223             3.223       6               6
+
+[N-PORT vs Yahoo monthly returns] 3,301 ETFs with >= 6 overlapping months
+correlation: median 0.9973; share with corr > 0.95: 88.1%
+mean |difference| per month: median 0.122 pct-points
+worst agreement:
+ node  months    corr  mean_abs_diff
+ URA      10 -0.6224         0.1923
+SPFF      10 -0.6208         0.0175
+NUKZ      10 -0.5997         0.1220
+PAVE      10 -0.5888         0.0439
+ AIQ      10 -0.5597         0.0719
+OBOR      10 -0.5341         0.0376
