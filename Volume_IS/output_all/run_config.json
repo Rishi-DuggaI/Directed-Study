@@ -1,0 +1,43 @@
+{
+  "nport_dir": "data/2019q4_nport",
+  "out_dir": "output_all",
+  "tickers_json": "data/company_tickers_mf.json",
+  "etf_tickers": null,
+  "etf_list": null,
+  "all_etfs": true,
+  "etf_name_heuristic": false,
+  "all_funds": false,
+  "report_date": null,
+  "min_net_assets": 0,
+  "top_n": 0,
+  "security_key": "security",
+  "equity_only": false,
+  "keep_derivatives": false,
+  "keep_cash_like": false,
+  "no_renormalize": false,
+  "jaccard_thresholds": [
+    0.1,
+    0.2,
+    0.3
+  ],
+  "overlap_thresholds": [
+    0.2,
+    0.3,
+    0.5
+  ],
+  "corr_thresholds": [
+    0.8,
+    0.9,
+    0.95
+  ],
+  "returns_csv": "data/etf_prices_all.csv",
+  "returns_are_returns": false,
+  "log_returns": false,
+  "corr_start": null,
+  "corr_end": null,
+  "min_obs": 60,
+  "no_plots": false,
+  "chunksize": 1000000,
+  "quoted": false,
+  "etf_universe_source": "exchange-style ticker in company_tickers_mf.json or 'ETF' in series name"
+}

@@ -1,0 +1,11 @@
+.DS_Store
+__pycache__/
+
+# 2019q4 N-PORT (840 MB, a link to ~/Desktop/2019q4_nport): download from SEC, see README
+data/2019q4_nport
+
+# large graph outputs that nport_to_graphs.py regenerates in ~1 minute;
+# nodes.csv, adjacency_lists/, figures/ and graph_summary.csv are kept
+output_all/graphs/
+output_all/pairwise_similarity.csv
+output_all/holdings_weights.csv

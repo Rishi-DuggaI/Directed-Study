@@ -1,0 +1,10 @@
+graph,metric,threshold,nodes,edges,density,isolated_nodes,components,mean_degree,max_degree
+jaccard_t0p1,jaccard,0.1,1240,23568,0.0307,147,178,38.01,223
+jaccard_t0p2,jaccard,0.2,1240,8062,0.0105,344,418,13.0,106
+jaccard_t0p3,jaccard,0.3,1240,3431,0.0045,489,599,5.53,68
+overlap_t0p2,overlap,0.2,1240,15757,0.0205,232,284,25.41,168
+overlap_t0p3,overlap,0.3,1240,7586,0.0099,373,456,12.24,112
+overlap_t0p5,overlap,0.5,1240,2192,0.0029,683,788,3.54,54
+corr_t0p8,corr,0.8,962,76002,0.1644,165,177,158.01,521
+corr_t0p9,corr,0.9,962,19537,0.0423,290,310,40.62,249
+corr_t0p95,corr,0.95,962,4990,0.0108,481,516,10.37,101
