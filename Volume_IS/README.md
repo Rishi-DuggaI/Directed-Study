@@ -164,7 +164,7 @@ Four larger runs (correlation 0.9, k = 3, 50 chromosomes, seed 1, one per rankin
 
 ### Tests
 ```bash
-python -m pytest tests -q        # 16 tests
+python -m pytest tests -q        # 34 tests (16 for chromosomes.py, 18 for ga.py)
 ```
 The tests check the generator on tiny hand-worked graphs:
 - with k = 1, each ranking reproduces the matching rule from the 2026 project;
@@ -252,6 +252,20 @@ Before anything is saved, every chromosome is checked:
 
 The run stops with an error if a check fails, or if an ETF has no AUM when `--rank aum` is used. All 112
 saved files passed.
+
+### Genetic-algorithm operators (`ga.py`)
+These work on the `bits` strings above. `etf_universe` is always the file's `canonical_order`.
+
+| Function | What it does |
+|---|---|
+| `fitness(bit_string, etf_universe, start_date, end_date, weights=None, prices=None)` | Builds an equal-weight portfolio of the selected ETFs that have prices, rebalanced daily, and returns Σ weight × metric. The metrics are `ann_return`, `ann_volatility`, `sharpe` and `max_drawdown` (negative). The default `weights` is `{"sharpe": 1}`. Higher is better. Returns −∞ if no selected ETF has prices. |
+| `fitness_report(...)` | Same arguments. Returns the fitness together with every metric, the number of trading days, and the selected ETFs that have no prices. |
+| `mutate(bit_string, num_flips, rng)` | Flips `num_flips` distinct random bits. |
+| `crossover(parent1, parent2, num_slices, rng)` | Cuts both parents at the same `num_slices − 1` random points and alternates the segments. Returns two complementary children. |
+
+All three check that every chromosome is made of 0s and 1s and has the right length. Pass `rng=random.Random(seed)`
+to make a run repeatable. On `overlap_t0p3` with `--rank aum`, about 457 of the ~600 selected ETFs have prices,
+and the Oct 2018 – Sep 2019 Sharpe is about 0.22.
 
 ---
 
@@ -366,7 +380,10 @@ baskets have in common (the rest of the table is in `chromosomes/summary.csv`):
 Volume_IS/
 ├── README.md                  this file
 ├── chromosomes.py             step 5: the chromosome generator
+├── ga.py                      genetic-algorithm operators: fitness, mutate, crossover
+├── GA_FINDINGS.md             results of the first trial GA run, and open questions
 ├── tests/test_chromosomes.py  16 tests for chromosomes.py
+├── tests/test_ga.py           18 tests for ga.py
 ├── chromosomes/
 │   ├── aum/, min_degree/, max_degree/, sharpe/
 │   │       <graph>_k<k>_seed42.json   full set: 9 graphs × k = 1, 2, 3
@@ -404,5 +421,16 @@ The files marked "not in git" are large. Steps 2 and 4 recreate them.
   - 318 ETFs without enough prices are all tied at the minimum weight.
 - **Reruns may not match exactly.** Yahoo data and the SEC ticker file change over time. The copies in `data/`
   are the ones used here.
-- **Only chromosome generation is done here.** There is no fitness scoring, crossover, mutation, portfolio
-  weighting or backtest yet.
+- **Genetic algorithm: first trial run only.** `ga.py` has the three operators. A trial GA loop (kept outside
+  the repo) was run on all 9 graphs; [GA_FINDINGS.md](GA_FINDINGS.md) has the setup, results and open
+  questions. The concerns it raised:
+  - **Linked pairs are not discouraged.** Mutation and crossover ignore the graph, and the fitness doesn't
+    penalize similar ETFs. After 60 generations every best basket contained 96–970 linked pairs. A penalty
+    term in the fitness is proposed but not implemented.
+  - **No true out-of-sample test.** Prices only cover Oct 2018 – Sep 2019, the same year the Sharpe ranking was
+    built from. The trial trained on Oct 2018 – Mar 2019 and tested on Apr – Sep 2019. A clean test needs later
+    prices, passed to `fitness(..., prices=...)`.
+  - **ETFs without prices count for nothing.** On the holdings graphs about a quarter of the ETFs have no prices,
+    so the fitness ignores them whether or not they are selected.
+  - **The fitness is not final.** The default is the Sharpe ratio of an equal-weight portfolio, rebalanced
+    daily, with no trading costs. The metrics, the weights and the GA settings are all untuned.
