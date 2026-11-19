@@ -1,0 +1,26 @@
+{
+ "chromosome_files": [
+  "chromosomes/aum/overlap_t0p3_k2_seed42.json"
+ ],
+ "historical_prices": "data/etf_prices_2019_2022.csv",
+ "evaluation_prices": "data/etf_prices_2022_2026.csv",
+ "benchmark": "VTI",
+ "cutoff": "2022-12-30",
+ "first_evaluation_return": "2022-12-30 close -> 2023-01-03 close",
+ "final_data_date": "2026-11-18",
+ "return_measure": "Yahoo Finance adjusted close (auto_adjust=True: split- and dividend-adjusted)",
+ "num_chromosomes": 5,
+ "num_selected_etfs": 609,
+ "data_status_counts": {
+  "full": 463,
+  "no_ticker": 119,
+  "no_data": 17,
+  "partial_started_late": 10
+ },
+ "input_sha256": {
+  "chromosomes/aum/overlap_t0p3_k2_seed42.json": "830580a3f9c91b5632ef38ba6e7cb058ef37479db6d9f3cec7094e4e6b670c09",
+  "output_all/nodes.csv": "b505db6e4eb5143556b486becc714fcc562a1413debd076683ddeb77ae342e7b",
+  "data/etf_prices_2019_2022.csv": "4d8d7e5b22d131e42960e5f383b683111e86104d50d8058cb05240fb32563214",
+  "data/etf_prices_2022_2026.csv": "c551f75e786e0ffe4a4b87972c5b17bbecb280f02462db6822d722902ed33d25"
+ }
+}

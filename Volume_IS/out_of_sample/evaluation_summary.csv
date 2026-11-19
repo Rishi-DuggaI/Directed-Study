@@ -1,0 +1,5 @@
+portfolio,description,start_date,end_date,etfs_included,etfs_excluded_no_price_at_cutoff,cumulative_return,annualized_return,ann_volatility,sharpe_rf0,max_drawdown,cumulative_minus_benchmark
+selected_priced_at_cutoff,Selected ETFs with a price at the cutoff; ones that stop trading are held as cash,2022-12-30,2026-11-18,463,146,0.529010585910638,0.11549385633861631,0.12930066640674093,0.9144439255175073,-0.13281533478121,-0.4471404340866778
+selected_full_coverage_only,Subset: selected ETFs priced on every endpoint (cutoff and final date),2022-12-30,2026-11-18,463,146,0.529010585910638,0.11549385633861631,0.12930066640674093,0.9144439255175073,-0.13281533478121,-0.4471404340866778
+benchmark_VTI,"VTI: Vanguard Total Stock Market ETF, whole US stock market",2022-12-30,2026-11-18,1,0,0.9761510199973158,0.19163699211169316,0.15244288605092995,1.2323536504668702,-0.19303588689971152,
+not_selected_priced_at_cutoff,"ETFs in the same 2019 universe that no chromosome selected, same rules",2022-12-30,2026-11-18,499,132,0.6579126548826661,0.1389773167175523,0.14037727753228552,1.002109757936449,-0.1611554454379729,-0.31823836511464965

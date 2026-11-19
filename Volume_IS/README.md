@@ -21,7 +21,8 @@ ranking ETFs. Throughout this project, **"volume" means AUM (money invested in t
 [5. Output files](#5-output-files) ·
 [6. Results](#6-results) ·
 [7. Folder contents](#7-folder-contents) ·
-[8. Limitations](#8-limitations)
+[8. Limitations](#8-limitations) ·
+[9. Out-of-sample evaluation, 2023–2026](#9-out-of-sample-evaluation-20232026)
 
 ---
 
@@ -62,6 +63,8 @@ commands below write `python`; replace it with that environment's `bin/python` i
 | N-PORT Q4 2019 data set, `2019q4_nport.zip` (240 MB zipped, 840 MB unzipped) | sec.gov, *Form N-PORT Data Sets* page | unzip to `~/Desktop/2019q4_nport/`, then link it (below) |
 | Ticker ↔ fund lookup, `company_tickers_mf.json` | `https://www.sec.gov/files/company_tickers_mf.json` | `data/company_tickers_mf.json` (already here) |
 | Daily ETF prices, 1 Oct 2018 – 30 Sep 2019 | Yahoo Finance, downloaded by a script in step 3 | `data/etf_prices_all.csv` (already here) |
+| Daily ETF prices, 1 Oct 2019 – 30 Dec 2022 (historical period) | Yahoo Finance, same script | `data/etf_prices_2019_2022.csv` (already here) |
+| Daily ETF prices, 30 Dec 2022 – 18 Nov 2026 (evaluation period) | Yahoo Finance, same script, see section 9 | `data/etf_prices_2022_2026.csv` (already here) |
 
 ```bash
 mkdir -p ~/Desktop/2019q4_nport && unzip ~/Desktop/2019q4_nport.zip -d ~/Desktop/2019q4_nport
@@ -164,7 +167,7 @@ Four larger runs (correlation 0.9, k = 3, 50 chromosomes, seed 1, one per rankin
 
 ### Tests
 ```bash
-python -m pytest tests -q        # 34 tests (16 for chromosomes.py, 18 for ga.py)
+python -m pytest tests -q        # 46 tests (16 chromosomes.py, 18 ga.py, 12 evaluate_out_of_sample.py)
 ```
 The tests check the generator on tiny hand-worked graphs:
 - with k = 1, each ranking reproduces the matching rule from the 2026 project;
@@ -382,8 +385,11 @@ Volume_IS/
 ├── chromosomes.py             step 5: the chromosome generator
 ├── ga.py                      genetic-algorithm operators: fitness, mutate, crossover
 ├── GA_FINDINGS.md             results of the first trial GA run, and open questions
+├── evaluate_out_of_sample.py  section 9: freeze the selection, evaluate it on 2023–2026 prices
 ├── tests/test_chromosomes.py  16 tests for chromosomes.py
 ├── tests/test_ga.py           18 tests for ga.py
+├── tests/test_evaluate_out_of_sample.py  12 tests for evaluate_out_of_sample.py
+├── out_of_sample/             section 9 outputs (4 files)
 ├── chromosomes/
 │   ├── aum/, min_degree/, max_degree/, sharpe/
 │   │       <graph>_k<k>_seed42.json   full set: 9 graphs × k = 1, 2, 3
@@ -392,7 +398,9 @@ Volume_IS/
 ├── data/
 │   ├── 2019q4_nport           link to ~/Desktop/2019q4_nport (raw SEC data, not in git)
 │   ├── company_tickers_mf.json
-│   └── etf_prices_all.csv     daily prices, 962 ETFs, Oct 2018 – Sep 2019
+│   ├── etf_prices_all.csv     daily prices, 962 ETFs, Oct 2018 – Sep 2019
+│   ├── etf_prices_2019_2022.csv  daily prices, 962 ETFs, Oct 2019 – Dec 2022
+│   └── etf_prices_2022_2026.csv  daily prices, 974 ETFs, 30 Dec 2022 – 18 Nov 2026
 └── output_all/                steps 1–4
     ├── nodes.csv, graph_summary.csv, run_config.json (the exact settings used)
     ├── adjacency_lists/       the 9 graphs, read by chromosomes.py
@@ -427,10 +435,175 @@ The files marked "not in git" are large. Steps 2 and 4 recreate them.
   - **Linked pairs are not discouraged.** Mutation and crossover ignore the graph, and the fitness doesn't
     penalize similar ETFs. After 60 generations every best basket contained 96–970 linked pairs. A penalty
     term in the fitness is proposed but not implemented.
-  - **No true out-of-sample test.** Prices only cover Oct 2018 – Sep 2019, the same year the Sharpe ranking was
-    built from. The trial trained on Oct 2018 – Mar 2019 and tested on Apr – Sep 2019. A clean test needs later
-    prices, passed to `fitness(..., prices=...)`.
+  - **No true out-of-sample test in the GA trial.** Its prices only cover Oct 2018 – Sep 2019, the same year the
+    Sharpe ranking was built from. The trial trained on Oct 2018 – Mar 2019 and tested on Apr – Sep 2019.
+    Section 9 now evaluates a frozen chromosome set on 2023–2026 prices; the GA itself has not been rerun.
   - **ETFs without prices count for nothing.** On the holdings graphs about a quarter of the ETFs have no prices,
     so the fitness ignores them whether or not they are selected.
   - **The fitness is not final.** The default is the Sharpe ratio of an equal-weight portfolio, rebalanced
     daily, with no trading costs. The metrics, the weights and the GA settings are all untuned.
+
+---
+
+## 9. Out-of-sample evaluation, 2023–2026
+
+**Research question.** If we freeze the ETFs that the historical chromosomes selected, and use nothing after
+30 Dec 2022, how did that fixed list perform from 2023 through the latest data in 2026?
+
+### Run it
+From the `Volume_IS` folder:
+```bash
+python evaluate_out_of_sample.py
+```
+It takes a few seconds, writes the four files in `out_of_sample/`, and prints a short summary. Running it again
+with the same inputs gives byte-identical files; `out_of_sample/run_info.json` stores a SHA-256 hash of every
+input so you can tell whether an input has changed.
+
+| Option | Default | Meaning |
+|---|---|---|
+| `--chromosomes` | `chromosomes/aum/overlap_t0p3_k2_seed42.json` | one or more chromosome files; their union is evaluated |
+| `--historical-prices` | `data/etf_prices_2019_2022.csv` | prices up to the cutoff |
+| `--evaluation-prices` | `data/etf_prices_2022_2026.csv` | prices from the cutoff on |
+| `--cutoff` | `2022-12-30` | last day of the historical period |
+| `--benchmark` | `VTI` | ticker of the benchmark ETF |
+| `--out-dir` | `out_of_sample` | where the outputs go |
+
+**Required inputs (all in the repo):** the chromosome file(s), `output_all/nodes.csv` (ETF ID → ticker, name,
+AUM) and the two price files. No chromosomes are regenerated; the saved ones are reused as they are.
+
+**Evaluation prices** were downloaded once, with the project's own downloader, and saved:
+```bash
+python ../nport_graphs/graph_building/fetch_prices.py --nodes output_all/nodes.csv \
+    --start 2022-12-30 --end 2026-11-19 --out data/etf_prices_2022_2026.csv
+```
+Yahoo revises adjusted prices whenever a fund pays a dividend or splits, so **rerunning this download gives
+slightly different numbers.** To reproduce the results, keep the saved file. Only re-download it on purpose
+to extend the period, and then delete `out_of_sample/` first. `--end` is exclusive, so the last day downloaded
+was 18 Nov 2026.
+
+### Which chromosomes, and the union rule
+The repository had no saved union and no saved GA output. So the union is the rule below, and it is an
+**assumption**:
+
+> **Union** = every ETF that has a 1 in at least one of the historical chromosomes being evaluated, listed once.
+> `chromosomes_selecting` counts how many of those chromosomes selected it.
+
+The default chromosome file is `chromosomes/aum/overlap_t0p3_k2_seed42.json`. Every other script uses this same
+file as its default: `ga.py`, `run_ga.py`, `all_ones.py` and `tests/test_ga_operators.py`. It contains 5
+chromosomes: AUM ranking on the weighted-overlap 0.3 graph, window k = 2, seed 42. Together they select
+**609 unique ETFs**. 594 of them are in all 5 chromosomes. The other 15 are large funds that the random window
+swapped between chromosomes: IMCB, IOO, ISHP, IWR, REVS, SHYG, SJNK, VO, VOO, VOT, VTI and 4 SEC series IDs.
+
+Pooling all 112 chromosome files (`--chromosomes chromosomes/*/*.json`) is not a useful selection: the union
+then holds 1,220 of the 1,240 ETFs, almost the whole universe.
+
+### How a chromosome maps to ETFs (checked on every run)
+- **What decides the selection:** `window_random_independent_set` in `chromosomes.py`, with the ranking from
+  `rank_key` (`--rank aum` → largest 2019 AUM first).
+- **What turns a basket into bits:** `encode` in `chromosomes.py`.
+- **What turns bits back into ETFs:** `decode` in `chromosomes.py`, or `ga.selected_etfs`; the evaluation
+  uses `ga.selected_etfs`.
+- Bit i always means `canonical_order[i]`, the graph's ETF IDs sorted alphabetically.
+
+For every chromosome, the script checks that:
+- the bit string is exactly as long as `canonical_order` (1,240);
+- it contains only 0s and 1s;
+- `canonical_order` is sorted and has no repeats;
+- decoding the bits gives exactly the saved `etfs` list and `num_selected`.
+
+Each file is decoded with its own `canonical_order`, so files from graphs with different universes (1,240 vs
+962 ETFs) can be combined safely. Example from chromosome 0:
+`bit 0=1 → AADR, bit 1=0 → AAXJ, bit 2=0 → ACWI, bit 3=0 → ACWX, bit 4=1 → AFDM`.
+The union is checked for duplicate ETF IDs and duplicate tickers.
+
+### Dates
+| | Date | Why |
+|---|---|---|
+| Holdings used for selection | report dates 30 Sep / 31 Oct 2019 | 2019q4 N-PORT |
+| Holdings became public | filed 7 Nov – 30 Dec 2019 (SEC `FILING_DATE`) | Public disclosure is up to 60 days after quarter end, so all of it was public by early 2020. That is long before the cutoff. |
+| Prices used for selection | AUM ranking: none; Sharpe ranking: Oct 2018 – Sep 2019 | `chromosomes.py` |
+| **Cutoff** | **30 Dec 2022** (Friday) | the last trading day in the historical price file, i.e. the end of the 2019–2022 data. A selection that used any of that data could not have been made earlier. |
+| Last historical daily return | 29 Dec → 30 Dec 2022 | |
+| First evaluation daily return | 30 Dec 2022 close → 3 Jan 2023 close | The 30 Dec close is only the starting price, so no daily return is counted in both periods. |
+| **Final data date** | **18 Nov 2026** | the last day with a benchmark price |
+
+The saved chromosomes themselves only used information up to the end of 2019. So the 2022 cutoff is
+conservative: the list could have been frozen three years earlier.
+
+### Return measure, portfolio and benchmark
+- **Return:** Yahoo Finance adjusted close (`auto_adjust=True`), which adjusts for splits and dividends. A
+  cumulative return is last price ÷ first price − 1, which approximates total return with dividends
+  reinvested.
+- **Portfolio:** equal-weight buy-and-hold. $1 is split equally across the ETFs at the 30 Dec 2022 close and
+  never rebalanced; there are no trading costs. An ETF whose prices stop early would be held at its last price
+  as cash at 0%; this is the same rule as `buy_and_hold` in `all_ones.py`. In this run no ETF stopped early.
+  An ETF can only enter the portfolio if it has a price on the cutoff day.
+- **Benchmark: VTI** (Vanguard Total Stock Market ETF), over exactly the same dates. It is in the price data
+  and measures the whole US stock market. It is a stock-only benchmark, while the selected list also holds
+  bond, international and sector funds. VTI is itself in the union (2 of the 5 chromosomes).
+- **Like-for-like comparison:** `not_selected_priced_at_cutoff` is the same kind of portfolio, built from the
+  ETFs in the same 2019 universe that no chromosome selected.
+- `ann_volatility`, `sharpe_rf0` (0% risk-free rate) and `max_drawdown` come from `ga.portfolio_metrics`, the
+  same code the GA uses. `annualized_return` is compound: (1 + cumulative)^(1/years) − 1.
+
+### Missing data: every selected ETF stays in the output
+| `data_status` | Meaning | In portfolio? | ETFs |
+|---|---|---|---|
+| `full` | priced on the cutoff day and on the final date | yes | **463** |
+| `partial_ended_early` | priced on the cutoff day, stops before the final date | yes (held as cash) | 0 |
+| `partial_started_late` | no price on the cutoff day, prices only later | no | 10 |
+| `no_data` | has a ticker, but Yahoo has no prices (closed, liquidated or matured) | no | 17 |
+| `no_ticker` | no ticker in the SEC ticker file; listed by SEC series ID (fund closed or merged) | no | 119 |
+
+So the portfolio covers **463 of the 609 selected ETFs (76%)**. The other 146 are listed by name in
+`evaluation_by_etf.csv` with `in_portfolio = False`. They are left out, not counted as a 0% return.
+`selected_full_coverage_only` is the subset of fully covered ETFs; in this run it is the same 463 funds.
+
+**Flags in `match_note`.** The ETFs are matched across files by ETF ID. This is the ticker from the SEC file,
+which is tied to the fund's SEC series ID. Doubtful cases are flagged:
+- **10 × `UNCERTAIN MATCH`:** FIMU, FREI, HWIV, HWMV, HWO, KHYB, NUDG, PSET, TAOZ, TFGZ. Their ticker only
+  starts trading in 2026. Most are mutual funds that later converted to ETFs, so they were never exchange-traded
+  in the historical period. They are not in the portfolio.
+- **3 × `CHECK`:** ITA, QUAL, SOXX. The cutoff-day price is about 3–4 times higher in the 2019–2022 file than
+  in the 2022–2026 file, consistent with a split between the two downloads. Each file is adjusted consistently
+  on its own, with no daily move larger than 19%, so the returns are not affected.
+- Any daily move above +100% is flagged as a possible unadjusted split. No selected ETF has one. One
+  not-selected fund, DFEN, has a +184% day, which slightly affects the not-selected comparison.
+
+### Output files (`out_of_sample/`)
+| File | One row per | Read it for |
+|---|---|---|
+| `historical_selection.csv` | selected ETF (609) | **The frozen list.** It is written before any evaluation price is read; a rerun stops with an error if the list would change. Columns: `etf_id`, `ticker`, `series_id`, `fund_name`, `holdings_report_date`, `chromosomes_selecting` / `chromosomes_total`. Two different measures, kept apart: **`score_aum_usd_2019`** is the **selection score** (2019 AUM, what `--rank aum` ranked by). **`hist_cumulative_return`** (with `hist_return_first_date` / `_last_date`) is the ETF's **return** over 1 Oct 2019 – 30 Dec 2022, which the saved chromosomes did *not* use. |
+| `evaluation_by_etf.csv` | selected ETF (609) | `data_status`, `eval_first_date` / `eval_last_date` / `eval_trading_days`, `eval_cumulative_return`, `benchmark_return_same_dates` (VTI over that ETF's own dates), `excess_vs_benchmark`, `in_portfolio`, `match_note` |
+| `evaluation_summary.csv` | portfolio (4) | start/end date, ETFs included and excluded, cumulative and annualized return, volatility, Sharpe, max drawdown, `cumulative_minus_benchmark` |
+| `run_info.json` | – | cutoff, first evaluation return, final data date, status counts, input files and their SHA-256 hashes |
+
+### Results (30 Dec 2022 → 18 Nov 2026)
+| Portfolio | ETFs | Cumulative | Annualized | Volatility | Sharpe (rf 0) | Max drawdown |
+|---|---|---|---|---|---|---|
+| Selected (equal weight, buy and hold) | 463 | **+52.9%** | 11.5% | 12.9% | 0.91 | −13.3% |
+| Benchmark VTI | 1 | **+97.6%** | 19.2% | 15.2% | 1.23 | −19.3% |
+| Not selected, same universe | 499 | +65.8% | 13.9% | 14.0% | 1.00 | −16.1% |
+
+- Of the 463 fully covered selected ETFs, 46 beat VTI over the same dates and 25 lost money. The median ETF
+  returned +49%.
+- **In this window, the frozen list did not hold up on returns.** It earned about 45 percentage points less
+  than VTI, and 13 less than the ETFs it left out. It was less volatile and fell less at its worst point. That
+  is what an equal-weight mix of mostly non-overlapping funds (bonds, international, sectors) would be
+  expected to do in a strong US-stock market.
+- **Diversification and return are separate questions.** The selection criterion was diversification: no two
+  ETFs share more than 30% of their holdings, with ties broken by AUM. It was never a return forecast, so these
+  return figures do not test whether the list stayed diversified. That would need 2026 holdings for the same
+  funds, e.g. the `../nport_graphs` 2026 data.
+- **One window, one result.** This is evidence for 2023–2026 only, a period led by large US stocks. Another
+  period could rank the portfolios differently.
+
+### Limitations specific to this evaluation
+- **Survivorship.** 136 of the 609 selected ETFs (22%) have no usable prices: Yahoo drops delisted funds, and
+  the 2026 SEC ticker file has no ticker for closed ones. Some of these are not failures. The six iBonds funds
+  matured as designed in 2024–25. The Russia funds (RSX, RSXJ, FLRU) were frozen after 2022. We cannot tell
+  whether including them would raise or lower the result. The not-selected group has the same problem
+  (132 excluded).
+- **The universe uses a 2026 ticker file**, so 2019 mutual funds that later became ETFs appear as ETFs. These
+  are the 10 `UNCERTAIN MATCH` rows.
+- **Equal weight, no costs, cash at 0%**: a simplification, not a realistic portfolio.
