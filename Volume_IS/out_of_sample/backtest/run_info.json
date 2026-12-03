@@ -1,0 +1,63 @@
+{
+ "command": "python backtest_vs_sp500.py",
+ "checks": {
+  "mapping": "bit i = canonical_order[i] = sorted(nodes.csv node_id) = overlap_t0p3 graph nodes; decoded bits equal each chromosome's saved ETF list",
+  "selection": {
+   "rule": "max ga.fitness (Sharpe, rf 0, EW daily-rebalanced) on 2019-10-01..2022-12-30",
+   "chosen_index": 1,
+   "exact_ties_at_max": 1,
+   "same_choice_on_2018_10_to_2019_09": false
+  },
+  "holdout_data": {
+   "base_date": "2022-12-30",
+   "first_return": "2022-12-30 -> 2023-01-03",
+   "final_date": "2026-11-18",
+   "trading_days_incl_base": 975,
+   "eligible_ended_early": [],
+   "eligible_interior_missing_prices": 1,
+   "eligible_daily_moves_over_100pct": [
+    "DFEN"
+   ],
+   "selected_status_counts": {
+    "full": 459,
+    "no_ticker": 116,
+    "no_data": 17,
+    "partial_started_late": 10
+   },
+   "universe_status_counts": {
+    "full": 962,
+    "no_ticker": 233,
+    "no_data": 33,
+    "partial_started_late": 12
+   }
+  },
+  "cross_checks": {
+   "cumulative == end_value/start - 1": true,
+   "calendar years compound to full period": true,
+   "daily returns chain to full period": true,
+   "drawdown min == reported max_drawdown": true,
+   "all series start at 10,000 on the cutoff": true,
+   "union_of_5 and VTI reproduce out_of_sample/evaluation_summary.csv": true,
+   "sp500tr_minus_spy_cum_pp": 0.9334127653375379
+  }
+ },
+ "conventions": {
+  "start_value": 10000.0,
+  "annualization_days": 252,
+  "cagr_years": "calendar days / 365.25",
+  "volatility": "sample std of daily returns x sqrt(252)",
+  "sharpe_tbill": "mean(daily r - rf) / std(daily r - rf) x sqrt(252); rf from prior day's ^IRX",
+  "rolling_window_trading_days": 252,
+  "trading_costs": 0,
+  "weights": "equal at the cutoff close, buy-and-hold"
+ },
+ "inputs_sha256": {
+  "chromosomes/aum/overlap_t0p3_k2_seed42.json": "830580a3f9c91b5632ef38ba6e7cb058ef37479db6d9f3cec7094e4e6b670c09",
+  "output_all/nodes.csv": "b505db6e4eb5143556b486becc714fcc562a1413debd076683ddeb77ae342e7b",
+  "output_all/adjacency_lists/overlap_t0p3.json": "73fbf8f7b9e5d451cbc2eaa31df2221640fa97001b9e70910d6b70b06471a732",
+  "data/etf_prices_2019_2022.csv": "4d8d7e5b22d131e42960e5f383b683111e86104d50d8058cb05240fb32563214",
+  "data/etf_prices_2022_2026.csv": "c551f75e786e0ffe4a4b87972c5b17bbecb280f02462db6822d722902ed33d25",
+  "data/benchmarks_2022_2026.csv": "18a1b6a4e2f17963955bc9c6121a3f076ce88cfb7ebd35c1219776854499bc0e",
+  "data/etf_prices_all.csv": "9551bce2ced7ac17f2985837aa76d0e69e76398cf80425cfd428e706185d0e20"
+ }
+}
