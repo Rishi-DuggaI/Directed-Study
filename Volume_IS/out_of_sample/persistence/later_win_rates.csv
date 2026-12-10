@@ -1,0 +1,41 @@
+series,benchmark,frequency,periods,periods_beaten,share_beaten,first,last
+A1 min_degree/overlap_t0p5_k3_seed42#3,S&P 500 TR,month,46,18,0.391304347826087,2023-01,2026-10
+A1 min_degree/overlap_t0p5_k3_seed42#3,Fidelity Contrafund (FCNTX),month,46,16,0.34782608695652173,2023-01,2026-10
+A1 min_degree/overlap_t0p5_k3_seed42#3,S&P 500 TR,quarter,15,4,0.26666666666666666,2023Q1,2026Q3
+A1 min_degree/overlap_t0p5_k3_seed42#3,Fidelity Contrafund (FCNTX),quarter,15,5,0.3333333333333333,2023Q1,2026Q3
+A2 min_degree/overlap_t0p5_k2_seed42#1,S&P 500 TR,month,46,18,0.391304347826087,2023-01,2026-10
+A2 min_degree/overlap_t0p5_k2_seed42#1,Fidelity Contrafund (FCNTX),month,46,16,0.34782608695652173,2023-01,2026-10
+A2 min_degree/overlap_t0p5_k2_seed42#1,S&P 500 TR,quarter,15,4,0.26666666666666666,2023Q1,2026Q3
+A2 min_degree/overlap_t0p5_k2_seed42#1,Fidelity Contrafund (FCNTX),quarter,15,5,0.3333333333333333,2023Q1,2026Q3
+A3 min_degree/overlap_t0p5_k3_seed42#0,S&P 500 TR,month,46,18,0.391304347826087,2023-01,2026-10
+A3 min_degree/overlap_t0p5_k3_seed42#0,Fidelity Contrafund (FCNTX),month,46,16,0.34782608695652173,2023-01,2026-10
+A3 min_degree/overlap_t0p5_k3_seed42#0,S&P 500 TR,quarter,15,4,0.26666666666666666,2023Q1,2026Q3
+A3 min_degree/overlap_t0p5_k3_seed42#0,Fidelity Contrafund (FCNTX),quarter,15,5,0.3333333333333333,2023Q1,2026Q3
+A4 max_degree/jaccard_t0p1_k2_seed42#1,S&P 500 TR,month,46,18,0.391304347826087,2023-01,2026-10
+A4 max_degree/jaccard_t0p1_k2_seed42#1,Fidelity Contrafund (FCNTX),month,46,13,0.2826086956521739,2023-01,2026-10
+A4 max_degree/jaccard_t0p1_k2_seed42#1,S&P 500 TR,quarter,15,5,0.3333333333333333,2023Q1,2026Q3
+A4 max_degree/jaccard_t0p1_k2_seed42#1,Fidelity Contrafund (FCNTX),quarter,15,5,0.3333333333333333,2023Q1,2026Q3
+B1 sharpe/corr_t0p95_k2_seed42#3,S&P 500 TR,month,46,18,0.391304347826087,2023-01,2026-10
+B1 sharpe/corr_t0p95_k2_seed42#3,Fidelity Contrafund (FCNTX),month,46,14,0.30434782608695654,2023-01,2026-10
+B1 sharpe/corr_t0p95_k2_seed42#3,S&P 500 TR,quarter,15,5,0.3333333333333333,2023Q1,2026Q3
+B1 sharpe/corr_t0p95_k2_seed42#3,Fidelity Contrafund (FCNTX),quarter,15,5,0.3333333333333333,2023Q1,2026Q3
+B2 sharpe/corr_t0p95_k3_seed42#3,S&P 500 TR,month,46,18,0.391304347826087,2023-01,2026-10
+B2 sharpe/corr_t0p95_k3_seed42#3,Fidelity Contrafund (FCNTX),month,46,14,0.30434782608695654,2023-01,2026-10
+B2 sharpe/corr_t0p95_k3_seed42#3,S&P 500 TR,quarter,15,5,0.3333333333333333,2023Q1,2026Q3
+B2 sharpe/corr_t0p95_k3_seed42#3,Fidelity Contrafund (FCNTX),quarter,15,5,0.3333333333333333,2023Q1,2026Q3
+B3 sharpe/corr_t0p95_k2_seed42#1,S&P 500 TR,month,46,18,0.391304347826087,2023-01,2026-10
+B3 sharpe/corr_t0p95_k2_seed42#1,Fidelity Contrafund (FCNTX),month,46,14,0.30434782608695654,2023-01,2026-10
+B3 sharpe/corr_t0p95_k2_seed42#1,S&P 500 TR,quarter,15,5,0.3333333333333333,2023Q1,2026Q3
+B3 sharpe/corr_t0p95_k2_seed42#1,Fidelity Contrafund (FCNTX),quarter,15,5,0.3333333333333333,2023Q1,2026Q3
+B4 max_degree/corr_t0p8_k2_seed42#3,S&P 500 TR,month,46,10,0.21739130434782608,2023-01,2026-10
+B4 max_degree/corr_t0p8_k2_seed42#3,Fidelity Contrafund (FCNTX),month,46,15,0.32608695652173914,2023-01,2026-10
+B4 max_degree/corr_t0p8_k2_seed42#3,S&P 500 TR,quarter,15,3,0.2,2023Q1,2026Q3
+B4 max_degree/corr_t0p8_k2_seed42#3,Fidelity Contrafund (FCNTX),quarter,15,3,0.2,2023Q1,2026Q3
+Prior primary aum/overlap_t0p3_k2_seed42#1,S&P 500 TR,month,46,17,0.3695652173913043,2023-01,2026-10
+Prior primary aum/overlap_t0p3_k2_seed42#1,Fidelity Contrafund (FCNTX),month,46,18,0.391304347826087,2023-01,2026-10
+Prior primary aum/overlap_t0p3_k2_seed42#1,S&P 500 TR,quarter,15,4,0.26666666666666666,2023Q1,2026Q3
+Prior primary aum/overlap_t0p3_k2_seed42#1,Fidelity Contrafund (FCNTX),quarter,15,5,0.3333333333333333,2023Q1,2026Q3
+Equal-weight universe,S&P 500 TR,month,46,19,0.41304347826086957,2023-01,2026-10
+Equal-weight universe,Fidelity Contrafund (FCNTX),month,46,17,0.3695652173913043,2023-01,2026-10
+Equal-weight universe,S&P 500 TR,quarter,15,4,0.26666666666666666,2023Q1,2026Q3
+Equal-weight universe,Fidelity Contrafund (FCNTX),quarter,15,5,0.3333333333333333,2023Q1,2026Q3

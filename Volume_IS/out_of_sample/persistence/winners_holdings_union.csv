@@ -1,0 +1,1065 @@
+etf_id,ticker,fund_name,in_winners,early_status,later_status,held_from_cutoff,later_last_price_date,later_cumulative_return,flag
+AADR,AADR,AdvisorShares Dorsey Wright ADR ETF,"A1,A2,A3,A4,B1,B2,B3",full,full,True,2026-11-18,0.639694614935828,
+AAXJ,AAXJ,iShares MSCI All Country Asia ex Japan ETF,A4,full,full,True,2026-11-18,0.6454304917871063,
+AFDM,AFDM,First Trust RiverFront Dynamic Developed International ETF,"A1,A2,A3",full,full,True,2026-11-18,0.8497586058720596,
+AFEM,AFEM,First Trust RiverFront Dynamic Emerging Markets ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.893077682202962,
+AFK,AFK,VanEck Vectors Africa Index ETF,"A1,A2,A3,A4,B1,B2,B3,B4",full,full,True,2026-11-18,0.5701813463203256,
+AGTFX,AGTFX,Morningstar Aggressive Growth ETF Asset Allocation Portfolio,"A1,A2,A3",full,full,True,2026-11-18,0.7284154961402969,
+AIA,AIA,iShares Asia 50 ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,1.231946132651573,
+AIRR,AIRR,First Trust RBA American Industrial Renaissance ETF,"A1,A2,A3,A4,B1,B2,B3",full,full,True,2026-11-18,1.1348843338777432,
+AIVI,AIVI,WisdomTree International Dividend ex-Financials Fund,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.8794540166176479,
+AIVL,AIVL,WisdomTree U.S. Dividend ex-Financials Fund,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.5637469632129006,
+AMZA,AMZA,InfraCap MLP ETF,"A1,A2,A3,A4,B1,B2,B3",full,full,True,2026-11-18,1.0356061344743823,
+ANGL,ANGL,VanEck Vectors Fallen Angel High Yield Bond ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.2741818421688187,
+AOA,AOA,iShares Core Aggressive Allocation ETF,"A1,A2,A3",full,full,True,2026-11-18,0.6999540185652993,
+AOK,AOK,iShares Core Conservative Allocation ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.3416043778141651,
+AOM,AOM,iShares Core Moderate Allocation ETF,"B1,B2,B3",full,full,True,2026-11-18,0.4082533459017854,
+AOR,AOR,iShares Core Growth Allocation ETF,"B1,B2,B3",full,full,True,2026-11-18,0.5541552820872417,
+ARGT,ARGT,Global X MSCI Argentina ETF,"A1,A2,A3,B1,B2,B3,B4",full,full,True,2026-11-18,1.126786876308679,
+ARTY,ARTY,iShares Robotics and Artificial Intelligence Multisector ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,1.4620496436828736,
+ASEA,ASEA,Global X FTSE Southeast Asia ETF,"A1,A2,A3,A4,B1,B2,B3,B4",full,full,True,2026-11-18,0.4470208265848592,
+ASET,ASET,FlexShares Real Assets Allocation Index Fund,"A1,A2,A3,A4",no_data,no_data,False,,,no usable prices (no ticker / no Yahoo data)
+BBAX,BBAX,JPMorgan BetaBuilders Developed Asia ex-Japan ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.4219908429590722,
+BBC,BBC,Virtus LifeSci Biotech Clinical Trials ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.6402890114841835,
+BBCA,BBCA,JPMorgan BetaBuilders Canada ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.8727527975187932,
+BBEU,BBEU,JPMorgan BetaBuilders Europe ETF,"A1,B1",full,full,True,2026-11-18,0.7449003425550749,
+BBH,BBH,VanEck Vectors Biotech ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.5599760518384391,
+BBP,BBP,Virtus LifeSci Biotech Products ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.98861613183495,
+BGRN,BGRN,iShares Global Green Bond ETF,"A1,A2,A3,A4,B1,B2,B3,B4",full,full,True,2026-11-18,0.1643936551894971,
+BIL,BIL,SPDR(R) Bloomberg Barclays 1-3 Month T-Bill ETF,"A3,B1,B2,B3,B4",full,full,True,2026-11-18,0.18664200229161954,
+BIV,BIV,VANGUARD INTERMEDIATE-TERM BOND INDEX FUND,"A1,A2,A3,A4,B2,B3,B4",full,full,True,2026-11-18,0.14615459740289372,
+BIZD,BIZD,VanEck Vectors BDC Income ETF,"A1,A2,A3,A4,B1,B2,B3,B4",full,full,True,2026-11-18,0.3102721269088409,
+BLV,BLV,VANGUARD LONG-TERM BOND INDEX FUND,"A1,A2,A3,A4,B1,B2,B3",full,full,True,2026-11-18,0.05765558595375442,
+BMVP,BMVP,Invesco Dynamic Market ETF,"A1,A2,A3,A4,B1,B2,B3",full,full,True,2026-11-18,0.6629280203746253,
+BND,BND,VANGUARD TOTAL BOND MARKET INDEX FUND,"A1,A2,A3,B1",full,full,True,2026-11-18,0.1352992551498109,
+BNDC,BNDC,FlexShares Core Select Bond Fund,"A1,A2,A3,B1,B2,B3,B4",full,full,True,2026-11-18,0.12262324041072259,
+BNDX,BNDX,VANGUARD TOTAL INTERNATIONAL BOND INDEX FUND,"A1,A2,A3,B1,B2,B3,B4",full,full,True,2026-11-18,0.16059460950237558,
+BOND,BOND,PIMCO Active Bond Exchange-Traded Fund,"A1,A2,A3,A4,B1,B2,B3",full,full,True,2026-11-18,0.17035248807408965,
+BRF,BRF,VanEck Vectors Brazil Small-Cap ETF,"A1,A2,A3,A4,B1,B2,B3,B4",full,full,True,2026-11-18,0.07662107103160087,
+BRZU,BRZU,Direxion Daily MSCI Brazil Bull 3X Shares,"A1,A2,A3,A4",full,full,True,2026-11-18,-0.0016122168693741834,
+BSV,BSV,VANGUARD SHORT-TERM BOND INDEX FUND,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.16004281114171293,
+BUL,BUL,Pacer US Cash Cows Growth ETF,"A1,A2,A3,A4,B1,B2,B3",full,full,True,2026-11-18,0.7249714419006179,
+BWX,BWX,SPDR(R) Bloomberg Barclays International Treasury Bond ETF,"A1,A2,A3,A4,B1,B2,B3,B4",full,full,True,2026-11-18,0.013424050070374172,
+BWZ,BWZ,SPDR(R) Bloomberg Barclays Short Term International Treasury Bond ETF,"A1,A2,A3,B1,B2,B3,B4",full,full,True,2026-11-18,0.051707717266584075,
+BYLD,BYLD,iShares Yield Optimized Bond ETF,"A1,A2,A3,A4,B1,B2,B3,B4",full,full,True,2026-11-18,0.21752791855926823,
+CALF,CALF,Pacer US Small Cap Cash Cows 100 ETF,"A1,A2,A3,A4,B1,B2,B3",full,full,True,2026-11-18,0.6424445223323638,
+CARZ,CARZ,First Trust NASDAQ Global Auto Index Fund,"A1,A2,A3,A4,B1,B2,B3,B4",full,full,True,2026-11-18,1.27784975819384,
+CATH,CATH,Global X S&P 500 Catholic Values ETF,"B1,B2,B3",full,full,True,2026-11-18,0.9298522518024628,
+CBON,CBON,VanEck Vectors ChinaAMC China Bond ETF,"A1,A2,A3,A4,B1,B2,B3,B4",full,full,True,2026-11-18,0.17803738959257664,
+CDC,CDC,VictoryShares US Eq Income Enhanced Vol Wtd ETF,"A1,A3,B1,B2,B3",full,full,True,2026-11-18,0.42133697507970425,
+CDL,CDL,VictoryShares US Large Cap High Div Vol Wtd ETF,A2,full,full,True,2026-11-18,0.5552716394062354,
+CEMB,CEMB,iShares J.P. Morgan EM Corporate Bond ETF,"A1,A2,A3,B1,B2,B3,B4",full,full,True,2026-11-18,0.24254968135490995,
+CETFX,CETFX,Morningstar Conservative ETF Asset Allocation Portfolio,"A3,B1,B2,B3,B4",full,full,True,2026-11-18,0.24274527792009448,
+CFO,CFO,VictoryShares US 500 Enhanced Vol Wtd ETF,"B1,B2,B3",full,full,True,2026-11-18,0.3421444032459897,
+CGW,CGW,Invesco S&P Global Water Index ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.45146747521255315,
+CHAU,CHAU,Direxion Daily CSI 300 China A Share Bull 2X Shares,"A1,A2,A3,A4,B2",full,full,True,2026-11-18,-0.12484478487589656,
+CHIQ,CHIQ,Global X MSCI China Consumer Discretionary ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,-0.16332604439549536,
+CIBR,CIBR,First Trust Nasdaq Cybersecurity ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,1.517043673513777,
+CID,CID,VictoryShares Int'l High Div Vol Wtd ETF,"A1,A2,A3",no_data,no_data,False,,,no usable prices (no ticker / no Yahoo data)
+CIL,CIL,VictoryShares International Volatility WTD ETF,"A2,A3",no_data,no_data,False,,,no usable prices (no ticker / no Yahoo data)
+CIZ,CIZ,VictoryShares Developed Enhanced Vol Wtd ETF,A1,no_data,no_data,False,,,no usable prices (no ticker / no Yahoo data)
+CMBS,CMBS,iShares CMBS ETF,"A1,A2,A3,A4,B1,B2,B3,B4",full,full,True,2026-11-18,0.17624916612319175,
+CMDY,CMDY,iShares Bloomberg Roll Select Commodity Strategy ETF,"A1,A2,A3,B1,B2,B3,B4",full,full,True,2026-11-18,0.30713789209348796,
+CNRG,CNRG,SPDR S&P Kensho Clean Power ETF,"A1,A2,A3,B1,B2,B3,B4",full,full,True,2026-11-18,-0.07876691193611163,
+CNXT,CNXT,VanEck Vectors ChinaAMC SME-ChiNext ETF,"A1,A2,A3,B1,B2,B3,B4",full,full,True,2026-11-18,0.06416933678835246,
+CNYA,CNYA,iShares MSCI China A ETF,"A1,A2,A3,B1,B3",full,full,True,2026-11-18,0.06413539129361401,
+COLO,COLO,Global X MSCI Colombia ETF,"A1,A2,A3,A4,B1,B2,B3,B4",full,full,True,2026-11-18,1.7083484837121166,
+COMT,COMT,iShares Commodities Select Strategy ETF,"A1,A2,A3,A4,B1,B2,B3",full,full,True,2026-11-18,0.4241271308950241,
+COPX,COPX,Global X Copper Miners ETF,"A1,A2,A3,A4,B1,B2,B3",full,full,True,2026-11-18,0.8575386365960307,
+CORP,CORP,PIMCO Investment Grade Corporate Bond Index Exchange-Traded Fund,"A1,A2,A3,A4,B1,B2,B3,B4",full,full,True,2026-11-18,0.1891564555574876,
+COWZ,COWZ,Pacer US Cash Cows 100 ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.5844003071210593,
+CQQQ,CQQQ,Invesco China Technology ETF,"A1,A2,A3,A4,B1,B2,B3",full,full,True,2026-11-18,-0.13408466221583903,
+CRAK,CRAK,VanEck Vectors Oil Refiners ETF,"A1,A2,A3,A4,B1,B2,B3,B4",full,full,True,2026-11-18,0.9493195352432857,
+CSA,CSA,VictoryShares US Small Cap Volatility WTD ETF,"A1,A2,A3",no_data,no_data,False,,,no usable prices (no ticker / no Yahoo data)
+CSB,CSB,VictoryShares US Small Cap High Div Vol Wtd ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.44744718032537767,
+CSD,CSD,Invesco S&P Spin-Off ETF,"A1,A2,A3,A4,B1,B2,B3",full,full,True,2026-11-18,1.445100982802372,
+CURE,CURE,Direxion Daily Healthcare Bull 3X Shares,"A1,A2,A3,A4",full,full,True,2026-11-18,0.4291451340842196,
+CUT,CUT,Invesco MSCI Global Timber ETF,"A1,A2,A3,A4,B1,B2,B3",full,full,True,2026-11-18,-0.01518749416421239,
+CVY,CVY,Invesco Zacks Multi-Asset Income ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.5602868235027572,
+CWB,CWB,SPDR(R) Bloomberg Barclays Convertible Securities ETF,"A4,B1,B2,B3",full,full,True,2026-11-18,0.5034350678783637,
+CWEB,CWEB,Direxion Daily CSI China Internet Index Bull 2X Shares,"A1,A2,A3,A4",full,full,True,2026-11-18,-0.6894617107255574,
+CWI,CWI,SPDR(R) MSCI ACWI EX-US ETF,A1,full,full,True,2026-11-18,0.7324782432834644,
+CWS,CWS,AdvisorShares Focused Equity ETF,"A1,A2,A3,A4,B1,B2,B3",full,full,True,2026-11-18,0.43145665062516425,
+CXSE,CXSE,WisdomTree China ex-State-Owned Enterprises Fund,"A1,A2,A3",full,full,True,2026-11-18,-0.07466522723463787,
+CZA,CZA,Invesco Zacks Mid-Cap ETF,"A1,A2,A3,A4,B1,B2,B3",full,full,True,2026-11-18,0.4936051979193503,
+DALI,DALI,First Trust Dorsey Wright DALI 1 ETF,"A2,A4,B1,B2,B3",full,full,True,2026-11-18,0.12770736563392626,
+DAX,DAX,Global X DAX Germany ETF,"A2,A3,B1,B2,B3,B4",full,full,True,2026-11-18,0.8572506846991981,
+DDIV,DDIV,First Trust Dorsey Wright Momentum & Dividend ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.6840980539104728,
+DDLS,DDLS,WisdomTree Dynamic Currency Hedged International SmallCap Equity Fund,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.6960927188564252,
+DDWM,DDWM,WisdomTree Dynamic Currency Hedged International Equity Fund,"B1,B2,B3",full,full,True,2026-11-18,0.753345596789647,
+DEM,DEM,WisdomTree Emerging Markets High Dividend Fund,"A1,A2,A3,B3",full,full,True,2026-11-18,0.7513854818603989,
+DES,DES,WisdomTree U.S. SmallCap Dividend Fund,"A1,A2,A3",full,full,True,2026-11-18,0.49979831123342056,
+DEW,DEW,WisdomTree Global High Dividend Fund,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.7675784372546977,
+DFE,DFE,WisdomTree Europe SmallCap Dividend Fund,"A1,A2,A3",full,full,True,2026-11-18,0.5833100409241201,
+DFEN,DFEN,Direxion Daily Aerospace & Defense Bull 3X Shares,B4,full,full,True,2026-11-18,1.9236939717425146,
+DFJ,DFJ,WisdomTree Japan SmallCap Dividend Fund,"A1,A2,A3,B1,B2,B3,B4",full,full,True,2026-11-18,0.8620747325678788,
+DFNL,DFNL,Davis Select Financial ETF,"A1,A2,A3,A4,B1,B2,B3",full,full,True,2026-11-18,0.9359277108793602,
+DGRE,DGRE,WisdomTree Emerging Markets Quality Dividend Growth Fund,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.7648638450672822,
+DGRS,DGRS,WisdomTree U.S. SmallCap Quality Dividend Growth Fund,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.5572377765175478,
+DGRW,DGRW,WisdomTree U.S. Quality Dividend Growth Fund,"A1,A2,A3",full,full,True,2026-11-18,0.6651780610298583,
+DGS,DGS,WisdomTree Emerging Markets SmallCap Dividend Fund,"A1,A2,A3,A4",full,full,True,2026-11-18,0.4810605689144243,
+DGT,DGT,SPDR(R) Global Dow ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,1.0088181677923425,
+DIAL,DIAL,Columbia Diversified Fixed Income Allocation ETF,"A1,A2,A3,A4,B1,B2,B3,B4",full,full,True,2026-11-18,0.19313486843577343,
+DIEM,DIEM,Franklin LibertyQ Emerging Markets ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.9391903496650476,
+DIM,DIM,WisdomTree International MidCap Dividend Fund,"A1,A2,A3",full,full,True,2026-11-18,0.7542614312922198,
+DINT,DINT,Davis Select International ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.5800906785652105,
+DIV,DIV,Global X SuperDividend U.S. ETF,"A1,A2,A3,B1,B2,B3,B4",full,full,True,2026-11-18,0.29042934969473233,
+DIVB,DIVB,iShares U.S. Dividend and Buyback ETF,"B1,B2,B3",full,full,True,2026-11-18,1.038940072255992,
+DIVI,DIVI,Franklin LibertyQ International Equity Hedged ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.763417831609045,
+DJD,DJD,Invesco Dow Jones Industrial Average Dividend ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.6945358320569104,
+DLS,DLS,WisdomTree International SmallCap Dividend Fund,"B1,B2,B3",full,full,True,2026-11-18,0.6651821579476911,
+DNL,DNL,WisdomTree Global ex-U.S. Quality Dividend Growth Fund,"A1,A2,A3,A4,B1,B2,B3",full,full,True,2026-11-18,0.3432813239777188,
+DOL,DOL,WisdomTree International LargeCap Dividend Fund,A2,full,full,True,2026-11-18,0.8382920537282401,
+DON,DON,WisdomTree U.S. MidCap Dividend Fund,"A1,A2,A3",full,full,True,2026-11-18,0.5185712956231918,
+DPST,DPST,Direxion Daily Regional Banks Bull 3X Shares,"A1,A2,A3",full,full,True,2026-11-18,-0.46263763248207046,
+DSI,DSI,iShares MSCI KLD 400 Social ETF,"A1,A2",full,full,True,2026-11-18,0.9586771746818263,
+DTH,DTH,WisdomTree International High Dividend Fund,A3,full,full,True,2026-11-18,0.828394044911295,
+DTRE,DTRE,First Trust FTSE EPRA/NAREIT Developed Markets Real Estate Index Fund,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.17984402000317767,
+DURA,DURA,VanEck Vectors Morningstar Durable Dividend ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.41377225041411414,
+DUSA,DUSA,Davis Select U.S. Equity ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,1.1679624961785602,
+DVLU,DVLU,First Trust Dorsey Wright Momentum & Value ETF,"A1,A2,A3,A4,B1,B2,B3",full,full,True,2026-11-18,0.757518666902486,
+DVOL,DVOL,First Trust Dorsey Wright Momentum & Low Volatility ETF,"A1,A2,A3,B1,B2,B3,B4",full,full,True,2026-11-18,0.4281600061782045,
+DVY,DVY,iShares Select Dividend ETF,"A1,A2,A3",full,full,True,2026-11-18,0.5163676594911673,
+DVYA,DVYA,iShares Asia/Pacific Dividend ETF,"A1,A2,A3,B1,B2,B3,B4",full,full,True,2026-11-18,0.7794543940326815,
+DVYE,DVYE,iShares Emerging Markets Dividend ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.7679303278138196,
+DWLD,DWLD,Davis Select Worldwide ETF,"B1,B2,B3",full,full,True,2026-11-18,0.8581600342223361,
+DWMF,DWMF,WisdomTree International Multifactor Fund,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.5602787734740318,
+DWSH,DWSH,AdvisorShares Dorsey Wright Short ETF,"A1,A2,A3,A4,B1,B2,B3,B4",full,full,True,2026-11-18,-0.3100716385367911,
+DWX,DWX,SPDR (R) S&P (R) International Dividend ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.6982670762451353,
+DXJ,DXJ,WisdomTree Japan Hedged Equity Fund,"A2,B1,B2,B3",full,full,True,2026-11-18,1.9164614869297392,
+DYNF,DYNF,BlackRock U.S. Equity Factor Rotation ETF,A1,full,full,True,2026-11-18,1.277020914414226,
+EBIZ,EBIZ,Global X E-commerce ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.7676993021402698,
+EBND,EBND,SPDR(R) Bloomberg Barclays Emerging Markets Local Bond ETF,"A1,A2,A3,B1,B2,B3,B4",full,full,True,2026-11-18,0.22449619659379705,
+ECON,ECON,Columbia Emerging Markets Consumer ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.6263135484265361,
+ECOW,ECOW,Pacer Emerging Markets Cash Cows 100 ETF,"A1,A2,A3,B1,B2,B3,B4",full,full,True,2026-11-18,0.6717005508490117,
+EDC,EDC,Direxion Daily MSCI Emerging Markets Bull 3X Shares,"A1,A2,A3,A4",full,full,True,2026-11-18,0.8027506340525794,
+EDIV,EDIV,SPDR(R) S&P(R) Emerging Markets Dividend ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.9655457267363075,
+EDOW,EDOW,First Trust Dow 30 Equal Weight ETF,"B1,B2,B3",full,full,True,2026-11-18,0.6636984754264874,
+EELV,EELV,Invesco S&P Emerging Markets Low Volatility ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.42427960966748546,
+EEMO,EEMO,Invesco S&P Emerging Markets Momentum ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.36141940782053705,
+EEMX,EEMX,SPDR MSCI Emerging Markets Fossil Fuel Reserves Free ETF,"B1,B2,B3",full,full,True,2026-11-18,0.7002890548617577,
+EES,EES,WisdomTree U.S. SmallCap Fund,"A1,A2,A3",full,full,True,2026-11-18,0.5953791331362728,
+EFAS,EFAS,Global X MSCI SuperDividend EAFE ETF,"A1,A2,A3,B1,B2,B3,B4",full,full,True,2026-11-18,1.0236314300330145,
+EFAV,EFAV,iShares Edge MSCI Min Vol EAFE ETF,"A1,A2,A3,B1,B2,B3,B4",full,full,True,2026-11-18,0.6679333916347452,
+EFAX,EFAX,SPDR MSCI EAFE Fossil Fuel Reserves Free ETF,"B1,B2,B3",full,full,True,2026-11-18,0.6879650053326767,
+EMB,EMB,iShares J.P. Morgan USD Emerging Markets Bond ETF,"A1,A2,A3,B1,B2,B3,B4",full,full,True,2026-11-18,0.3097804163617399,
+EMHY,EMHY,iShares Emerging Markets High Yield Bond ETF,"A1,A2,A3,A4,B1,B2,B3",full,full,True,2026-11-18,0.4233800423544296,
+EMIF,EMIF,iShares Emerging Markets Infrastructure ETF,"A1,A2,A3,A4,B1,B2,B3,B4",full,full,True,2026-11-18,0.4282672074776992,
+EMLC,EMLC,VanEck Vectors J.P. Morgan EM Local Currency Bond ETF,"A1,A2,A3,A4,B1,B2,B3",full,full,True,2026-11-18,0.2623121790834826,
+EMLP,EMLP,First Trust North American Energy Infrastructure Fund,"A1,A2,A3,B1,B2,B3,B4",full,full,True,2026-11-18,0.852686623379487,
+EMMF,EMMF,WisdomTree Emerging Markets Multifactor Fund,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.6642420225034715,
+EMTL,EMTL,SPDR DoubleLine Emerging Markets Fixed Income ETF,"A1,A2,A3,A4",no_data,no_data,False,,,no usable prices (no ticker / no Yahoo data)
+EPI,EPI,WisdomTree India Earnings Fund,"A1,A2,A3,A4,B4",full,full,True,2026-11-18,0.35975641513544376,
+EQIN,EQIN,Columbia Sustainable U.S. Equity Income ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.5896466045177045,
+EQWL,EQWL,Invesco S&P 100 Equal Weight ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.8447907429114692,
+ERTH,ERTH,Invesco CleantechTM ETF,"A1,A2,A3,A4,B1,B2,B3",full,full,True,2026-11-18,-0.1369335882073337,
+ESG,ESG,FlexShares STOXX US ESG Impact Index Fund,"B1,B2,B3",full,full,True,2026-11-18,1.0069214001965947,
+ESGG,ESGG,FlexShares STOXX Global ESG Impact Index Fund,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,1.0002137345586646,
+ESPO,ESPO,VanEck Vectors Video Gaming and eSports ETF,"A1,A2,A3,A4,B1,B2,B3",full,full,True,2026-11-18,1.4477110241353834,
+EUDG,EUDG,WisdomTree Europe Quality Dividend Growth Fund,"A1,A2,A3",full,full,True,2026-11-18,0.5120827581936007,
+EUFN,EUFN,iShares MSCI Europe Financials ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,1.5879394379241578,
+EUHY,EUHY,iShares International High Yield Bond ETF,"A1,A2,A3,B1,B2,B3,B4",full,full,True,2026-11-18,0.3659375001891567,
+EURL,EURL,Direxion Daily FTSE Europe Bull 3X Shares,"A1,A2,A3,A4",full,full,True,2026-11-18,1.5698113079294789,
+EVX,EVX,VanEck Vectors Environmental Services ETF,"A1,A2,A3,A4,B1,B2,B3",full,full,True,2026-11-18,0.49354957800316,
+EWX,EWX,SPDR(R) S&P(R) EMERGING MARKETS SMALL CAP ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.41999144871450533,
+EXI,EXI,iShares Global Industrials ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.8120357708332027,
+FAAR,FAAR,First Trust Alternative Absolute Return Strategy ETF,"A1,A2,B1,B2,B3,B4",full,full,True,2026-11-18,0.2728723412035756,
+FAB,FAB,First Trust Multi Cap Value AlphaDEX Fund,"B1,B2,B3",full,full,True,2026-11-18,0.6325854283064245,
+FAD,FAD,First Trust Multi Cap Growth AlphaDEX Fund,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.8162822792768432,
+FALN,FALN,iShares Fallen Angels USD Bond ETF,"B1,B2,B3,B4",full,full,True,2026-11-18,0.3087076782544653,
+FAN,FAN,First Trust Global Wind Energy ETF,"A1,A2,A3,B1,B2,B3,B4",full,full,True,2026-11-18,0.3084881018847907,
+FAS,FAS,Direxion Daily Financial Bull 3X Shares,"A2,B1,B2,B3",full,full,True,2026-11-18,1.505335354206609,
+FBZ,FBZ,First Trust Brazil AlphaDEX Fund,"A1,A2,A3",no_data,no_data,False,,,no usable prices (no ticker / no Yahoo data)
+FCA,FCA,First Trust China AlphaDEX Fund,"A1,A2,A3,B1,B2,B3,B4",full,full,True,2026-11-18,0.3032758172824257,
+FCAL,FCAL,First Trust California Municipal High Income ETF,"A1,A2,A3,A4,B1,B2,B3,B4",full,full,True,2026-11-18,0.10703619571278611,
+FCG,FCG,First Trust Natural Gas ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.2713449613707004,
+FCOM,FCOM,Fidelity MSCI Communication Services Index ETF,"A4,B1,B2,B3",full,full,True,2026-11-18,1.2449791481174524,
+FCTR,FCTR,First Trust Lunt U.S. Factor Rotation ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.16347610457083972,
+FCVT,FCVT,First Trust SSI Strategic Convertible Securities ETF,"A1,A2,A3,B1,B2,B3,B4",full,full,True,2026-11-18,0.41012010917698216,
+FDD,FDD,First Trust STOXX European Select Dividend Index Fund,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,1.0926312096137538,
+FDEM,FDEM,Fidelity Targeted Emerging Markets Factor ETF,"A1,A2,A3",full,full,True,2026-11-18,0.7284879599932645,
+FDEV,FDEV,Fidelity Targeted International Factor ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.668383656643537,
+FDL,FDL,First Trust Morningstar Dividend Leaders Index Fund,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.7098171338159696,
+FDLO,FDLO,Fidelity Low Volatility Factor ETF,"A1,A2,A3",full,full,True,2026-11-18,0.6954177580018472,
+FDM,FDM,First Trust Dow Jones Select MicroCap Index Fund,"A1,A2,A3,A4,B1,B2,B3,B4",full,full,True,2026-11-18,0.7017502581061899,
+FDMO,FDMO,Fidelity Momentum Factor ETF,"A1,A2,A3",full,full,True,2026-11-18,1.0351915548645563,
+FDN,FDN,First Trust Dow Jones Internet Index Fund,"A1,A2,A3",full,full,True,2026-11-18,1.110921544734612,
+FDNI,FDNI,First Trust Dow Jones International Internet ETF,"A1,A2,A3,B1,B2,B3,B4",full,full,True,2026-11-18,0.10588049827028634,
+FDT,FDT,First Trust Developed Markets ex-US AlphaDEX Fund,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,1.0409258483290977,
+FDTS,FDTS,First Trust Developed Markets ex-US Small Cap AlphaDEX Fund,"A1,A2,A3,A4,B1,B2,B3,B4",full,full,True,2026-11-18,0.9195117057659121,
+FDVV,FDVV,Fidelity High Dividend ETF,"A1,A2,A3",full,full,True,2026-11-18,0.841903948267491,
+FEM,FEM,First Trust Emerging Markets AlphaDEX Fund,"A1,A2,A3,A4,B1,B2,B3",full,full,True,2026-11-18,0.5904102979610244,
+FEMB,FEMB,First Trust Emerging Markets Local Currency Bond ETF,"A1,A2,A3,A4,B1,B2,B3,B4",full,full,True,2026-11-18,0.3267160615184175,
+FEMS,FEMS,First Trust Emerging Markets Small Cap AlphaDEX Fund,"A1,A2,A3,A4,B1,B2,B3",full,full,True,2026-11-18,0.10865000576185091,
+FEP,FEP,First Trust Europe AlphaDEX Fund,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.9621648388475128,
+FEUZ,FEUZ,First Trust Eurozone AlphaDEX Fund,"B1,B2,B3",full,full,True,2026-11-18,0.9269651595468567,
+FEZ,FEZ,SPDR(R) EURO STOXX 50(R) ETF,"A1,A2,A3,A4,B2,B3",full,full,True,2026-11-18,0.8473877365791418,
+FGD,FGD,First Trust Dow Jones Global Select Dividend Index Fund,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.8600260735660485,
+FGM,FGM,First Trust Germany AlphaDEX Fund,"A1,A2,A3,A4,B1,B2,B3,B4",full,full,True,2026-11-18,0.7444615470915426,
+FHLC,FHLC,Fidelity MSCI Health Care Index ETF,A4,full,full,True,2026-11-18,0.42637800841110773,
+FID,FID,First Trust S&P International Dividend Aristocrats ETF,"A1,A2,A3,B1,B2,B3,B4",full,full,True,2026-11-18,0.677356382913122,
+FIDI,FIDI,Fidelity International High Dividend ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.816888369820552,
+FIMU,FIMU,Fidelity Intermediate Municipal Income Fund,"A1,A2,A3,A4",no_data,partial_started_late,False,,,"first priced after the cutoff, not held"
+FISR,FISR,SPDR SSGA Fixed Income Sector Rotation ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.11366517261091968,
+FITE,FITE,SPDR S&P Kensho Future Security ETF,"A1,A2,A3,A4,B1,B2,B3",full,full,True,2026-11-18,1.4289392484761883,
+FIVA,FIVA,Fidelity International Value Factor ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.9962030354735101,
+FIW,FIW,First Trust Water ETF,"A1,A2,A3,A4",full,full,True,2026-11-18,0.509872300282985,
+FJP,FJP,First Trust Japan AlphaDEX Fund,"A1,A2,A3,A4,B1,B2,B3",full,full,True,2026-11-18,0.7848795233897152,
+FKU,FKU,First Trust United Kingdom AlphaDEX Fund,"A1,A2,A3,A4,B1,B2,B3,B4",full,full,True,2026-11-18,0.9612396703400521,
+FLAU,FLAU,Franklin FTSE Australia ETF,"B1,B2,B3,B4",full,full,True,2026-11-18,0.3951800235138363,
+FLAX,FLAX,Franklin FTSE Asia ex Japan ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.6677839054397703,
+FLBL,FLBL,Franklin Liberty Senior Loan ETF,"A1,A2,A3,B1,B2,B3,B4",full,full,True,2026-11-18,0.3341329169771319,
+FLBR,FLBR,Franklin FTSE Brazil ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.386116369634409,
+FLCA,FLCA,Franklin FTSE Canada ETF,"A4,B1,B2,B3",full,full,True,2026-11-18,0.8599465517592229,
+FLCB,FLCB,Franklin Liberty U.S. Core Bond ETF,"A1,A2,A3,A4,B1,B2,B3,B4",full,full,True,2026-11-18,0.1353560120647077,
+FLCH,FLCH,Franklin FTSE China ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.11642802994812729,
+FLCO,FLCO,Franklin Liberty Investment Grade Corporate ETF,"A1,A2,A3,A4,B1,B2,B3",full,full,True,2026-11-18,0.1628128172964569,
+FLEE,FLEE,Franklin FTSE Europe ETF,"B1,B2,B3",full,full,True,2026-11-18,0.7482663840944075,
+FLEU,FLEU,Franklin FTSE Europe Hedged ETF,"A3,B1,B2,B3",full,full,True,2026-11-18,0.7199517017447421,
+FLGR,FLGR,Franklin FTSE Germany ETF,"A1,B1,B2,B3",full,full,True,2026-11-18,0.8456555887750681,
+FLHK,FLHK,Franklin FTSE Hong Kong ETF,"A1,A2,A3",no_data,no_data,False,,,no usable prices (no ticker / no Yahoo data)
+FLHY,FLHY,Franklin Liberty High Yield Corporate ETF,"A1,A2,A3,A4,B1,B2,B3",full,full,True,2026-11-18,0.3559068879337821,
+FLIA,FLIA,Franklin Liberty International Aggregate Bond ETF,"A1,A2,A3,A4,B1,B2,B3,B4",full,full,True,2026-11-18,0.13530963624945813,
+FLIN,FLIN,Franklin FTSE India ETF,"B1,B2,B3",full,full,True,2026-11-18,0.29767505810065464,
+FLJH,FLJH,Franklin FTSE Japan Hedged ETF,"B1,B2,B3",full,full,True,2026-11-18,1.4089512306806524,
+FLKR,FLKR,Franklin FTSE South Korea ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,1.6427495490825428,
+FLLA,FLLA,Franklin FTSE Latin America ETF,"A4,B1,B2,B3,B4",full,full,True,2026-11-18,0.4889130098973411,
+FLMB,FLMB,Franklin Liberty Municipal Bond ETF,"A1,A2,A3,A4,B1,B2,B3,B4",full,full,True,2026-11-18,0.1306034698903793,
+FLMI,FLMI,Franklin Liberty Intermediate Municipal Opportunities ETF,"A1,A2,A3,A4,B1,B2,B3,B4",full,full,True,2026-11-18,0.1922660974457755,
+FLMX,FLMX,Franklin FTSE Mexico ETF,"A1,A2,A3,B1,B2,B3,B4",full,full,True,2026-11-18,0.6615003457676829,
+FLN,FLN,First Trust Latin America AlphaDEX Fund,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.6186223222538538,
+FLOT,FLOT,iShares Floating Rate Bond ETF,"A1,A2,A3,A4,B1,B2,B3,B4",full,full,True,2026-11-18,0.23328007190431443,
+FLQL,FLQL,Franklin LibertyQ U.S. Equity ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.9682804737412585,
+FLQM,FLQM,Franklin LibertyQ U.S. Mid Cap Equity ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.5678616650800541,
+FLQS,FLQS,Franklin LibertyQ U.S. Small Cap Equity ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.5720692888982271,
+FLRN,FLRN,SPDR Bloomberg Barclays Investment Grade Floating Rate ETF,"B1,B2,B3,B4",full,full,True,2026-11-18,0.23314000382806488,
+FLRU,FLRU,Franklin FTSE Russia ETF,"A1,A2,A3,A4",no_data,no_data,False,,,no usable prices (no ticker / no Yahoo data)
+FLSA,FLSA,Franklin FTSE Saudi Arabia ETF,"A1,A2,A3,A4,B1,B2,B3,B4",full,full,True,2026-11-18,0.04709589116298751,
+FLSW,FLSW,Franklin FTSE Switzerland ETF,"A1,A2,A3,A4,B1,B2,B3,B4",full,full,True,2026-11-18,0.6363514976589297,
+FLTR,FLTR,VanEck Vectors Investment Grade Floating Rate ETF,"A1,A2,A3,B1,B2,B3,B4",full,full,True,2026-11-18,0.25951381359693504,
+FLTW,FLTW,Franklin FTSE Taiwan ETF,"A1,A2,A3,A4,B1,B2,B3,B4",full,full,True,2026-11-18,1.8034020670243915,
+FLUK,FLUK,Franklin FTSE United Kingdom ETF,"A1,A2,A3",no_data,no_data,False,,,no usable prices (no ticker / no Yahoo data)
+FMB,FMB,First Trust Managed Municipal ETF,"A1,A2,A3,A4,B1,B2,B3,B4",full,full,True,2026-11-18,0.11845909573703306,
+FMF,FMF,First Trust Managed Futures Strategy Fund,"A4,B1,B2,B3,B4",full,full,True,2026-11-18,0.23723655696709378,
+FMHI,FMHI,First Trust Municipal High Income ETF,"A1,A2,A3,A4,B1,B2,B3,B4",full,full,True,2026-11-18,0.16198181013605928,
+FNCL,FNCL,Fidelity MSCI Financials Index ETF,"A1,A3",full,full,True,2026-11-18,0.7733532178400244,
+FNK,FNK,First Trust Mid Cap Value AlphaDEX Fund,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.5633706112482895,
+FNY,FNY,First Trust Mid Cap Growth AlphaDEX Fund,"A1,A2,A3",full,full,True,2026-11-18,0.7028863717206908,
+FOVL,FOVL,iShares Focused Value Factor ETF,"A1,A2,A3,A4",no_data,no_data,False,,,no usable prices (no ticker / no Yahoo data)
+FPA,FPA,First Trust Asia Pacific ex-Japan AlphaDEX Fund,"A1,A2,A3,A4,B1,B2,B3,B4",full,full,True,2026-11-18,0.8893598196241215,
+FPE,FPE,First Trust Preferred Securities and Income ETF,"A1,A2,B1,B2,B3,B4",full,full,True,2026-11-18,0.2610757657286953,
+FPEI,FPEI,First Trust Institutional Preferred Securities and Income ETF,"A3,A4,B1,B2,B3,B4",full,full,True,2026-11-18,0.29576173750721035,
+FPWR,FPWR,First Trust EIP Carbon Impact ETF,"A1,A2,A3,B1,B2,B3,B4",full,full,True,2026-11-18,0.5700052440087342,
+FPX,FPX,First Trust US Equity Opportunities ETF,"A1,A2,A3,A4,B1,B2,B3",full,full,True,2026-11-18,1.0841541566098982,
+FPXE,FPXE,First Trust IPOX Europe Equity Opportunities ETF,"A1,A2,A3,A4,B1,B2,B3,B4",full,full,True,2026-11-18,0.6271237262942126,
+FPXI,FPXI,First Trust International Equity Opportunities ETF,"A1,A2,A3,B1,B2,B3,B4",full,full,True,2026-11-18,0.5229381049140347,
+FQAL,FQAL,Fidelity Quality Factor ETF,"A1,A2,A3",full,full,True,2026-11-18,0.909566928391583,
+FREI,FREI,Fidelity Real Estate Income Fund,"A1,A2,A3,A4",no_data,partial_started_late,False,,,"first priced after the cutoff, not held"
+FREL,FREL,Fidelity MSCI Real Estate Index ETF,B4,full,full,True,2026-11-18,0.3353406918651465,
+FSCS,FSCS,Mid Cap US Equity Select ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.43217517525246296,
+FSGS,FSGS,Small Cap US Equity Select ETF,"A1,A2,A3,B1,B2,B3,B4",full,full,True,2026-11-18,0.3291041320664214,
+FSMB,FSMB,First Trust Short Duration Managed Municipal ETF,"A1,A2,A3,A4,B1,B2,B3,B4",full,full,True,2026-11-18,0.11544612594719461,
+FSMD,FSMD,Fidelity Small-Mid Factor ETF,"A1,A2,A3,A4",full,full,True,2026-11-18,0.6574316774965585,
+FSTA,FSTA,Fidelity MSCI Consumer Staples Index ETF,"A4,B4",full,full,True,2026-11-18,0.41714954434308393,
+FSZ,FSZ,First Trust Switzerland AlphaDEX Fund,"A1,A2,A3,A4,B1,B2,B3",full,full,True,2026-11-18,0.5858221371081946,
+FTA,FTA,First Trust Large Cap Value AlphaDEX Fund,"A1,A2,A3",full,full,True,2026-11-18,0.6664431225950811,
+FTAG,FTAG,First Trust Indxx Global Agriculture ETF,"A1,A2,A3,A4,B1,B2,B3,B4",full,full,True,2026-11-18,0.06971102055019607,
+FTC,FTC,First Trust Large Cap Growth AlphaDEX Fund,"A1,A2,A3",full,full,True,2026-11-18,0.8052171505870642,
+FTCS,FTCS,First Trust Capital Strength ETF,"A1,A2,A3",full,full,True,2026-11-18,0.44540284009606235,
+FTDS,FTDS,First Trust Total US Market AlphaDEX ETF,"A1,A2,A3,B1,B2,B3,B4",full,full,True,2026-11-18,0.6572949167677988,
+FTEC,FTEC,Fidelity MSCI Information Technology Index ETF,"A1,A2,A3",full,full,True,2026-11-18,1.7634004670475196,
+FTGC,FTGC,First Trust Global Tactical Commodity Strategy Fund,"B1,B2,B3,B4",full,full,True,2026-11-18,0.47619153311801377,
+FTHI,FTHI,First Trust BuyWrite Income ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.6304726024940239,
+FTLS,FTLS,First Trust Long/Short Equity ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.59011444977582,
+FTQI,FTQI,First Trust Hedged BuyWrite Income ETF,"B1,B2,B3,B4",full,full,True,2026-11-18,0.8158004882194383,
+FTRI,FTRI,First Trust Indxx Global Natural Resources Income ETF,"A1,A2,A3,A4,B1,B2,B3,B4",full,full,True,2026-11-18,0.3401977130002434,
+FTSD,FTSD,Franklin Liberty Short Duration U.S. Government ETF,"A1,A2,A3,A4,B1,B2,B3,B4",full,full,True,2026-11-18,0.18263680805528293,
+FTSL,FTSL,First Trust Senior Loan Fund,"A1,A2,A3,A4,B1,B2,B3,B4",full,full,True,2026-11-18,0.31105184514995443,
+FTSM,FTSM,First Trust Enhanced Short Maturity ETF,"A1,A2,A3,B1,B2,B3,B4",full,full,True,2026-11-18,0.19199396953186332,
+FTXG,FTXG,First Trust Nasdaq Food & Beverage ETF,"A1,A2,A3,B1,B2,B3,B4",full,full,True,2026-11-18,-0.03473128950940596,
+FTXH,FTXH,First Trust Nasdaq Pharmaceuticals ETF,"A1,A2,A3,B1,B2,B3,B4",full,full,True,2026-11-18,0.653968136682487,
+FTXL,FTXL,First Trust Nasdaq Semiconductor ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,2.661511655933408,
+FTXN,FTXN,First Trust Nasdaq Oil & Gas ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.4860205537819433,
+FTXO,FTXO,First Trust Nasdaq Bank ETF,"A1,A2,A3,B2,B4",full,full,True,2026-11-18,0.6221111915764905,
+FTXR,FTXR,First Trust Nasdaq Transportation ETF,"A1,A2,A3,B1,B2,B3,B4",full,full,True,2026-11-18,0.796847503273056,
+FUMB,FUMB,First Trust Ultra Short Duration Municipal ETF,"A1,A2,A3,A4,B1,B2,B3,B4",full,full,True,2026-11-18,0.1112560749124718,
+FUTY,FUTY,Fidelity MSCI Utilities Index ETF,"A1,A2,A3",full,full,True,2026-11-18,0.3771938576665168,
+FV,FV,First Trust Dorsey Wright Focus 5 ETF,A3,full,full,True,2026-11-18,0.5093921581744676,
+FVAL,FVAL,Fidelity Value Factor ETF,"A1,A2,A3",full,full,True,2026-11-18,0.9172977225228929,
+FVC,FVC,First Trust Dorsey Wright Dynamic Focus 5 ETF,"A1,B1,B2,B3",full,full,True,2026-11-18,0.20226110819901622,
+FVD,FVD,First Trust Value Line Dividend Index Fund,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.3913710831360828,
+FXD,FXD,First Trust Consumer Discretionary AlphaDEX Fund,"A1,A2,A3",full,full,True,2026-11-18,0.49229377660876517,
+FXG,FXG,First Trust Consumer Staples AlphaDEX Fund,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.07644239324759505,
+FXH,FXH,First Trust Health Care AlphaDEX Fund,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.25089932186975417,
+FXI,FXI,iShares China Large-Cap ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.24139120828576233,
+FXL,FXL,First Trust Technology AlphaDEX Fund,"A1,A2,A3",full,full,True,2026-11-18,1.1698590117539789,
+FXN,FXN,First Trust Energy AlphaDEX Fund,"A1,A2,A3",full,full,True,2026-11-18,0.41144199230055967,
+FXO,FXO,First Trust Financials AlphaDEX Fund,"A1,A2,A3",full,full,True,2026-11-18,0.7180244452775724,
+FXR,FXR,First Trust Industrials/Producer Durables AlphaDEX Fund,"A1,A2,A3,A4",full,full,True,2026-11-18,0.732648422434161,
+FXU,FXU,First Trust Utilities AlphaDEX Fund,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.6007808254570048,
+FXZ,FXZ,First Trust Materials AlphaDEX Fund,"A1,A2,A3,A4,B1,B2,B3",full,full,True,2026-11-18,0.23835686069907314,
+FYC,FYC,First Trust Small Cap Growth AlphaDEX Fund,"A1,A2,A3",full,full,True,2026-11-18,1.0102430834477998,
+FYT,FYT,First Trust Small Cap Value AlphaDEX Fund,"A1,A2,A3,A4,B1,B2,B3",full,full,True,2026-11-18,0.6339064608228959,
+GAL,GAL,SPDR SSGA Global Allocation ETF,"A1,A2,A3,A4,B1,B2,B3",full,full,True,2026-11-18,0.5049974600315845,
+GCOW,GCOW,Pacer Global Cash Cows Dividend ETF,"A1,A2,A3,A4,B1,B2,B3",full,full,True,2026-11-18,0.7407715500155692,
+GDX,GDX,VanEck Vectors Gold Miners ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,1.7041237595946135,
+GDXJ,GDXJ,VanEck Vectors Junior Gold Miners ETF,"A1,A2,A3,A4,B4",full,full,True,2026-11-18,1.6707690087178069,
+GENZ,GENZ,VanEck Vectors Gaming ETF,"A1,A2,A3,A4,B1,B2,B3",full,full,True,2026-11-18,0.00041829562864492686,
+GGME,GGME,Invesco Dynamic Media ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.9622712427486033,
+GHYG,GHYG,iShares US & Intl High Yield Corp Bond ETF,"B1,B2,B3",full,full,True,2026-11-18,0.3052627959235761,
+GII,GII,SPDR(R) S&P GLOBAL INFRASTRUCTURE ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.6362990291013,
+GLIN,GLIN,VanEck Vectors India Small-Cap Index ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.5123156712868957,
+GLOF,GLOF,iShares Edge MSCI Multifactor Global ETF,"A1,A2,A3,B2",full,full,True,2026-11-18,0.9488852379055119,
+GNMA,GNMA,iShares GNMA Bond ETF,"A1,A2,A3,A4,B1,B2,B3,B4",full,full,True,2026-11-18,0.13843812977586145,
+GNR,GNR,SPDR(R) S&P(R) Global Natural Resources ETF,"A1,A2,A3",full,full,True,2026-11-18,0.35835987665591795,
+GOEX,GOEX,Global X Gold Explorers ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,1.8325124070424468,
+GOVT,GOVT,iShares U.S. Treasury Bond ETF,"A1,A2,A3,A4,B1,B2,B3",full,full,True,2026-11-18,0.10233256528929058,
+GQRE,GQRE,FlexShares Global Quality Real Estate Index Fund,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.33880379807095373,
+GREK,GREK,Global X MSCI Greece ETF,"A1,A2,A3,A4,B1,B2,B3,B4",full,full,True,2026-11-18,2.294878564627549,
+GRID,GRID,First Trust NASDAQ Clean Edge Smart Grid Infrastructure Index Fund,"A1,A2,A3,A4,B1,B2,B3",full,full,True,2026-11-18,0.8533428461825137,
+GRNB,GRNB,VanEck Vectors Green Bond ETF,"A1,A2,A3,B1,B2,B3,B4",full,full,True,2026-11-18,0.17434700271173909,
+GRPM,GRPM,Invesco S&P MidCap 400 Equal Weight ETF,"B1,B2,B3",full,full,True,2026-11-18,0.7547447791181185,
+GSY,GSY,Invesco Ultra Short Duration ETF,"A1,A2,A3,B1,B2,B3,B4",full,full,True,2026-11-18,0.21622925880561872,
+GTO,GTO,Invesco Total Return Bond ETF,"A1,A2,A3,A4,B1,B2,B3,B4",full,full,True,2026-11-18,0.15082568578215483,
+GURU,GURU,Global X Guru Index ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.862795110014724,
+GWX,GWX,SPDR(R) S&P(R) International Small Cap ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.5658063732705223,
+HAIL,HAIL,SPDR S&P Kensho Smart Mobility ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.08391217089011493,
+HAP,HAP,VanEck Vectors Natural Resources ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.5242001593777741,
+HAWX,HAWX,iShares Currency Hedged MSCI ACWI ex U.S. ETF,"A1,A2,A3,A4,B1,B2,B3",full,full,True,2026-11-18,0.8763581937324179,
+HDGE,HDGE,AdvisorShares Ranger Equity Bear ETF,"B1,B2,B3",full,full,True,2026-11-18,-0.36504525884076267,
+HDMV,HDMV,First Trust Horizon Managed Volatility Developed International ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.61148773122161,
+HDV,HDV,iShares Core High Dividend ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.6549739048152106,
+HEDJ,HEDJ,WisdomTree Europe Hedged Equity Fund,"B1,B2,B3",full,full,True,2026-11-18,0.7903406006864409,
+HEFA,HEFA,iShares Currency Hedged MSCI EAFE ETF,"A1,A2,A3,A4",full,full,True,2026-11-18,0.9171011864218404,
+HERD,HERD,Pacer Cash Cows Fund of Funds ETF,"A1,A2,A3,A4,B1,B2,B3,B4",full,full,True,2026-11-18,0.7170383288586408,
+HFXI,HFXI,IQ 50 Percent Hedged FTSE International ETF,"B1,B2,B3",full,full,True,2026-11-18,0.8417112450639095,
+HISF,HISF,First Trust Strategic Income ETF,"A1,A2,A3,A4,B1,B2,B3,B4",full,full,True,2026-11-18,0.16119028454110107,
+HMOP,HMOP,Hartford Municipal Opportunities ETF,"A1,A2,A3,A4,B1,B2,B3,B4",full,full,True,2026-11-18,0.1443963814285243,
+HSCZ,HSCZ,iShares Currency Hedged MSCI EAFE Small-Cap ETF,"A1,A2,A3,A4,B1,B2,B3",full,full,True,2026-11-18,0.8251499889474663,
+HTAB,HTAB,Hartford Schroders Tax-Aware Bond ETF,"A1,A2,A3,A4,B1,B2,B3,B4",full,full,True,2026-11-18,0.10523648601998903,
+HTEC,HTEC,ROBO Global Healthcare Technology and Innovation ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.4889347235037822,
+HTRB,HTRB,Hartford Total Return Bond ETF,"A1,A2,A3,A4,B1,B2,B3,B4",full,full,True,2026-11-18,0.15814388577355576,
+HUSV,HUSV,First Trust Horizon Managed Volatility Domestic ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.34152852895356434,
+HWGV,HWGV,Hotchkis and Wiley Global Value Fund,"A1,A2,A3,A4",no_data,partial_started_late,False,,,"first priced after the cutoff, not held"
+HWIV,HWIV,Hotchkis and Wiley International Value Fund,"A1,A2,A3",no_data,partial_started_late,False,,,"first priced after the cutoff, not held"
+HWMV,HWMV,Hotchkis and Wiley Mid-Cap Value Fund,"A1,A2,A3",no_data,partial_started_late,False,,,"first priced after the cutoff, not held"
+HYD,HYD,VanEck Vectors High-Yield Municipal Index ETF,"A1,A2,A3,A4,B1,B2,B3,B4",full,full,True,2026-11-18,0.1387892276106557,
+HYEM,HYEM,VanEck Vectors Emerging Markets High Yield Bond ETF,"A1,A2,A3,B1,B2,B3,B4",full,full,True,2026-11-18,0.34725859059479247,
+HYGH,HYGH,iShares Interest Rate Hedged High Yield Bond ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.37742261125628995,
+HYGV,HYGV,FlexShares High Yield Value - Scored Bond Index Fund,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.30174934965805233,
+HYLS,HYLS,First Trust Tactical High Yield ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.2990561251702124,
+HYMB,HYMB,SPDR(R) Nuveen S&P(R) High Yield Municipal Bond ETF,"A1,A2,A3,B1,B2,B3,B4",full,full,True,2026-11-18,0.1476648086932868,
+HYS,HYS,PIMCO 0-5 Year High Yield Corporate Bond Index Exchange-Traded Fund,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.31100060457185585,
+HYXF,HYXF,iShares iBoxx $ High Yield ex Oil & Gas Corporate Bond ETF,"A1,A2,A3,B1,B2,B3,B4",full,full,True,2026-11-18,0.31113442605022,
+IAGG,IAGG,iShares Core International Aggregate Bond ETF,"A1,A2,A3,B1,B2,B3,B4",full,full,True,2026-11-18,0.18617564821051702,
+IAI,IAI,iShares U.S. Broker-Dealers & Securities Exchanges ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.9217100836655152,
+IAK,IAK,iShares U.S. Insurance ETF,"A1,A2,A3,A4",full,full,True,2026-11-18,0.7646721087536847,
+IAT,IAT,iShares U.S. Regional Banks ETF,"B1,B3",full,full,True,2026-11-18,0.3812139913427506,
+IBB,IBB,iShares Nasdaq Biotechnology ETF,B4,full,full,True,2026-11-18,0.5785412409181134,
+IBDP,IBDP,iShares iBonds Dec 2024 Term Corporate ETF,"A1,A2,A3",no_data,no_data,False,,,no usable prices (no ticker / no Yahoo data)
+IBDQ,IBDQ,iShares iBonds Dec 2025 Term Corporate ETF,"A1,A2,A3",no_data,no_data,False,,,no usable prices (no ticker / no Yahoo data)
+IBDR,IBDR,iShares iBonds Dec 2026 Term Corporate ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.20639219028834765,
+IBDS,IBDS,iShares iBonds Dec 2027 Term Corporate ETF,"A1,A2,A3,B1,B2,B3,B4",full,full,True,2026-11-18,0.21210741274573053,
+IBDT,IBDT,iShares iBonds Dec 2028 Term Corporate ETF,"A1,A2,A3,B1,B2,B3,B4",full,full,True,2026-11-18,0.2179514895526682,
+IBDU,IBDU,iShares iBonds Dec 2029 Term Corporate ETF,"A1,A2,A3,A4,B1,B2,B3,B4",full,full,True,2026-11-18,0.22131395738144,
+IBHD,IBHD,iShares iBonds 2024 Term High Yield and Income ETF,"A1,A2,A3",no_data,no_data,False,,,no usable prices (no ticker / no Yahoo data)
+IBHE,IBHE,iShares iBonds 2025 Term High Yield and Income ETF,"A1,A2,A3",no_data,no_data,False,,,no usable prices (no ticker / no Yahoo data)
+IBMM,IBMM,iShares iBonds Dec 2024 Term Muni Bond ETF,"A1,A2,A3,A4",no_data,no_data,False,,,no usable prices (no ticker / no Yahoo data)
+IBMN,IBMN,iShares iBonds Dec 2025 Term Muni Bond ETF,"A1,A2,A3,A4",no_data,no_data,False,,,no usable prices (no ticker / no Yahoo data)
+IBMO,IBMO,iShares iBonds Dec 2026 Term Muni Bond ETF,"A1,A2,A3,A4,B1,B2,B3,B4",full,full,True,2026-11-18,0.10299790285110078,
+IBMP,IBMP,iShares iBonds Dec 2027 Term Muni Bond ETF,"A1,A2,A3,A4,B1,B2,B3",full,full,True,2026-11-18,0.10199954116205867,
+IBMQ,IBMQ,iShares iBonds Dec 2028 Term Muni Bond ETF,"A1,A2,A3,A4,B1,B2,B3",full,full,True,2026-11-18,0.1024716715856473,
+IBND,IBND,SPDR(R) Bloomberg Barclays International Corporate Bond ETF,"A1,A2,A3,A4,B1,B2,B3,B4",full,full,True,2026-11-18,0.15618932657569928,
+ICF,ICF,iShares Cohen & Steers REIT ETF,A1,full,full,True,2026-11-18,0.3577357273444519,
+ICLN,ICLN,iShares Global Clean Energy ETF,"A1,A2,A3,A4,B1,B2,B3",full,full,True,2026-11-18,-0.21893557507449823,
+ICOW,ICOW,Pacer Developed Markets International Cash Cows 100 ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.7688797374462697,
+ICSH,ICSH,iShares Ultra Short-Term Bond ETF,"A1,A2,A3,A4,B1,B2,B3,B4",full,full,True,2026-11-18,0.20412126867186453,
+ICVT,ICVT,iShares Convertible Bond ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.5513978331074456,
+IDGT,IDGT,iShares North American Tech-Multimedia Networking ETF,"A1,A2,A3,A4,B1,B2,B3",full,full,True,2026-11-18,0.5239952006160813,
+IDHQ,IDHQ,Invesco S&P International Developed Quality ETF,"A1,A2,A3,B1,B2,B3,B4",full,full,True,2026-11-18,0.8869764060005778,
+IDLV,IDLV,Invesco S&P International Developed Low Volatility ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.5435662144929283,
+IDMO,IDMO,Invesco S&P International Developed Momentum ETF,"A1,A2,A3,B1,B2,B3,B4",full,full,True,2026-11-18,0.9072309266828673,
+IDNA,IDNA,iShares Genomics Immunology and Healthcare ETF,"A1,A2,A3,A4,B1,B2,B3",full,full,True,2026-11-18,0.5839662836121564,
+IDRV,IDRV,iShares Self-Driving EV and Tech ETF,"A1,A2,A3,A4,B1,B2,B3",full,full,True,2026-11-18,-0.09029715923608372,
+IDU,IDU,iShares U.S. Utilities ETF,B4,full,full,True,2026-11-18,0.4105425681897068,
+IDV,IDV,iShares International Select Dividend ETF,"A4,B1,B2,B3",full,full,True,2026-11-18,0.9076767609571286,
+IDX,IDX,VanEck Vectors Indonesia Index ETF,"A1,A2,A3,B1,B2,B3,B4",full,full,True,2026-11-18,-0.43018694603176144,
+IEDI,IEDI,iShares Evolved U.S. Discretionary Spending ETF,"A1,A3",no_data,no_data,False,,,no usable prices (no ticker / no Yahoo data)
+IEO,IEO,iShares U.S. Oil & Gas Exploration & Production ETF,B1,full,full,True,2026-11-18,0.5302321375323908,
+IETC,IETC,iShares Evolved U.S. Technology ETF,B1,full,full,True,2026-11-18,1.372608123814767,
+IETFX,IETFX,Morningstar Income and Growth ETF Asset Allocation Portfolio,"A1,A2",full,full,True,2026-11-18,0.3662775560912539,
+IEUS,IEUS,iShares MSCI Europe Small-Cap ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.568883021832101,
+IEZ,IEZ,iShares U.S. Oil Equipment & Services ETF,"A3,A4,B2",full,full,True,2026-11-18,0.2075248194463284,
+IFGL,IFGL,iShares International Developed Real Estate ETF,"B1,B2,B3",full,full,True,2026-11-18,0.13762573711346282,
+IFRA,IFRA,iShares U.S. Infrastructure ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.6867258039718216,
+IFV,IFV,First Trust Dorsey Wright International Focus 5 ETF,"A1,A2,A3,A4,B1,B2,B3",full,full,True,2026-11-18,0.5052143796576629,
+IG,IG,Principal Investment Grade Corporate Active ETF,"A1,A2,A3,A4,B1,B2,B3,B4",full,full,True,2026-11-18,0.1614657308028542,
+IGBH,IGBH,iShares Interest Rate Hedged Long-Term Corporate Bond ETF,"A1,A2,A3,B1,B2,B3,B4",full,full,True,2026-11-18,0.34625471673431085,
+IGE,IGE,iShares North American Natural Resources ETF,B4,full,full,True,2026-11-18,0.6029275384294583,
+IGF,IGF,iShares Global Infrastructure ETF,"B1,B2,B3",full,full,True,2026-11-18,0.6065411703789594,
+IGOV,IGOV,iShares International Treasury Bond ETF,"B1,B2,B3",full,full,True,2026-11-18,0.02857954690579234,
+IGPT,IGPT,Invesco Dynamic Software ETF,"A1,A2,A3",full,full,True,2026-11-18,1.4781176720496103,
+IGRO,IGRO,iShares International Dividend Growth ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.7341423624390935,
+IGV,IGV,iShares Expanded Tech-Software Sector ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.8949669386871533,
+IHDG,IHDG,WisdomTree International Hedged Quality Dividend Growth Fund,"B1,B2,B3",full,full,True,2026-11-18,0.5647601304382437,
+IHE,IHE,iShares U.S. Pharmaceuticals ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.8324726838472676,
+IHF,IHF,iShares U.S. Healthcare Providers ETF,"A1,A2,A3,B1,B2,B3,B4",full,full,True,2026-11-18,0.08137850767327648,
+IHI,IHI,iShares U.S. Medical Devices ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.10132726083635268,
+IHY,IHY,VanEck Vectors International High Yield Bond ETF,"A1,A2,A3,A4,B1,B2,B3,B4",full,full,True,2026-11-18,0.2812700769818044,
+IJJ,IJJ,iShares S&P Mid-Cap 400 Value ETF,"A1,A2,A3",full,full,True,2026-11-18,0.5151675201989336,
+IJK,IJK,iShares S&P Mid-Cap 400 Growth ETF,A2,full,full,True,2026-11-18,0.5971280350044854,
+IJS,IJS,iShares S&P Small-Cap 600 Value ETF,"A2,A3",full,full,True,2026-11-18,0.5171364577385302,
+IJT,IJT,iShares S&P Small-Cap 600 Growth ETF,"A1,A2,A3",full,full,True,2026-11-18,0.5545974486412515,
+ILCG,ILCG,iShares Morningstar Large-Cap Growth ETF,"A1,A2,A3",full,full,True,2026-11-18,1.1859382810270729,
+ILCV,ILCV,iShares Morningstar Large-Cap Value ETF,"A1,A2,A3",full,full,True,2026-11-18,0.8329943217015456,
+ILF,ILF,iShares Latin America 40 ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.5716618538796219,
+IMCB,IMCB,iShares Morningstar Mid-Cap ETF,"A1,A2,A3",full,full,True,2026-11-18,0.715383531698172,
+IMCV,IMCV,iShares Morningstar Mid-Cap Value ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.7018948109936871,
+IMTM,IMTM,iShares Edge MSCI Intl Momentum Factor ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.7265118486248159,
+INCE,INCE,Franklin Liberty U.S. Low Volatility ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.6753121248379137,
+INCO,INCO,Columbia India Consumer ETF,"A1,A2,A3,A4,B1,B2,B3",full,full,True,2026-11-18,0.45800918700214654,
+INDL,INDL,Direxion Daily MSCI India Bull 3X Shares,"A1,A2,A3,A4",full,full,True,2026-11-18,0.10288950129332286,
+INDS,INDS,Pacer Benchmark Industrial Real Estate SCTR ETF,"A1,A2,A3,A4,B1,B2,B3",full,full,True,2026-11-18,0.22008500041382928,
+INDY,INDY,iShares India 50 ETF,"B1,B2,B3",full,full,True,2026-11-18,0.19028820086912246,
+INEQ,INEQ,Columbia Sustainable International Equity Income ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.9082259917506361,
+INKM,INKM,SPDR SSGA Income Allocation ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.35823483086706864,
+INTF,INTF,iShares Edge MSCI Multifactor Intl ETF,"A1,A2,A3",full,full,True,2026-11-18,0.8237142536837263,
+IOO,IOO,iShares Global 100 ETF,"A1,A2,A3",full,full,True,2026-11-18,1.202563424109619,
+IPAC,IPAC,iShares Core MSCI Pacific ETF,"B1,B2,B3",full,full,True,2026-11-18,0.653772384615027,
+IPKW,IPKW,Invesco International BuyBack AchieversTM ETF,"A1,A2,A3,A4,B1,B2,B3",full,full,True,2026-11-18,0.9756809317025554,
+IQDE,IQDE,FlexShares International Quality Dividend Defensive Index Fund,"A1,A2,A3",no_data,no_data,False,,,no usable prices (no ticker / no Yahoo data)
+IQDF,IQDF,FlexShares International Quality Dividend Index Fund,"B1,B2,B3",full,full,True,2026-11-18,0.8938776753730762,
+IQDG,IQDG,WisdomTree International Quality Dividend Growth Fund,"B1,B2,B3",full,full,True,2026-11-18,0.46439359000087244,
+IQDY,IQDY,FlexShares International Quality Dividend Dynamic Index Fund,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.9483204397923048,
+IQLT,IQLT,iShares Edge MSCI Intl Quality Factor ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.6430770372448915,
+ISCF,ISCF,iShares Edge MSCI Multifactor Intl Small-Cap ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.6141927998998393,
+ISCG,ISCG,iShares Morningstar Small-Cap Growth ETF,"A1,A2,A3",full,full,True,2026-11-18,0.6991914446309759,
+ISCV,ISCV,iShares Morningstar Small-Cap Value ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.6059907771924169,
+ISHG,ISHG,iShares 1-3 Year International Treasury Bond ETF,"A4,B1,B2,B3,B4",full,full,True,2026-11-18,0.08598312850632572,
+ISHP,ISHP,First Trust Nasdaq Retail ETF,"A1,A2,A3,A4,B1,B2,B3,B4",full,full,True,2026-11-18,0.5049959166104279,
+ISRA,ISRA,VanEck Vectors Israel ETF,"A1,A2,A3,A4,B1,B2,B3",full,full,True,2026-11-18,0.7441707606590016,
+ISTB,ISTB,iShares Core 1-5 Year USD Bond ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.17859813160509685,
+ISZE,ISZE,iShares Edge MSCI Intl Size Factor ETF,"A1,A2,A3",no_data,no_data,False,,,no usable prices (no ticker / no Yahoo data)
+ITA,ITA,iShares U.S. Aerospace & Defense ETF,"A1,A2,A3",full,full,True,2026-11-18,0.9132762868949071,
+ITB,ITB,iShares U.S. Home Construction ETF,"A1,A2,A3,A4,B1,B2,B3",full,full,True,2026-11-18,0.5901750378096176,
+ITM,ITM,VanEck Vectors AMT-Free Intermediate Municipal Index ETF,"A1,A2,A3,A4,B1,B2,B3",full,full,True,2026-11-18,0.10165088183359972,
+IUSB,IUSB,iShares Core Total USD Bond Market ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.15384361200901764,
+IVLU,IVLU,iShares Edge MSCI Intl Value Factor ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,1.0623058407048562,
+IVOL,IVOL,KraneShares Quadratic Interest Rate Volatility and Inflation Hedge ETF,"A1,A2,A3,A4,B1,B2,B3,B4",full,full,True,2026-11-18,-0.15238746453980057,
+IWC,IWC,iShares Micro-Cap ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.6164523738889607,
+IWF,IWF,iShares Russell 1000 Growth ETF,A3,full,full,True,2026-11-18,1.1099933174396237,
+IWN,IWN,iShares Russell 2000 Value ETF,"A1,A2,A3",full,full,True,2026-11-18,0.6006875522503157,
+IWO,IWO,iShares Russell 2000 Growth ETF,"A1,A2,A3",full,full,True,2026-11-18,0.6266004645704013,
+IWP,IWP,iShares Russell Mid-Cap Growth ETF,"A1,A2,A3",full,full,True,2026-11-18,0.5147608105750421,
+IWS,IWS,iShares Russell Mid-Cap Value ETF,"A1,A2,A3",full,full,True,2026-11-18,0.6876186099433717,
+IXC,IXC,iShares Global Energy ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.6376342300731264,
+IXG,IXG,iShares Global Financials ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.9948692306511497,
+IXJ,IXJ,iShares Global Healthcare ETF,"A1,A2,A3,B1,B3",full,full,True,2026-11-18,0.3737864413189067,
+IXP,IXP,iShares Global Comm Services ETF,"A1,A2,A3,B2",full,full,True,2026-11-18,1.1277059255473598,
+IXUS,IXUS,iShares Core MSCI Total International Stock ETF,A2,full,full,True,2026-11-18,0.7128452998493544,
+IYC,IYC,iShares U.S. Consumer Services ETF,A2,full,full,True,2026-11-18,0.8703666239267713,
+IYG,IYG,iShares U.S. Financial Services ETF,A4,full,full,True,2026-11-18,0.8794819719742679,
+IYJ,IYJ,iShares U.S. Industrials ETF,"A1,A2,A3",full,full,True,2026-11-18,0.6692661298119411,
+IYK,IYK,iShares U.S. Consumer Goods ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.2854649340238027,
+IYLD,IYLD,iShares Morningstar Multi-Asset Income ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.3677363152788031,
+IYM,IYM,iShares U.S. Basic Materials ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.4560835925322957,
+IYT,IYT,iShares Transportation Average ETF,"A1,A2,A3",full,full,True,2026-11-18,0.6208824653434009,
+IYW,IYW,iShares U.S. Technology ETF,"A4,B2,B3",full,full,True,2026-11-18,2.0234941011145233,
+IYZ,IYZ,iShares U.S. Telecommunications ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.8623206226697728,
+JHEM,JHEM,John Hancock Multifactor Emerging Markets ETF,"A1,A2,A3,A4,B1,B2,B3",full,full,True,2026-11-18,0.6559200562174881,
+JHMD,JHMD,John Hancock Multifactor Developed International ETF,"A1,A2,A3,A4,B1,B2,B3",full,full,True,2026-11-18,0.7286995713521196,
+JHSC,JHSC,John Hancock Multifactor Small Cap ETF,"A1,A2,A3",full,full,True,2026-11-18,0.5863627190791807,
+JMBS,JMBS,Janus Henderson Mortgage-Backed Securities ETF,"A1,A2,A3,A4,B1,B2,B3,B4",full,full,True,2026-11-18,0.1447754005761117,
+JMOM,JMOM,JPMorgan U.S. Momentum Factor ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,1.0935359456359013,
+JNK,JNK,SPDR(R) Bloomberg Barclays High Yield Bond ETF,"B1,B2,B3",full,full,True,2026-11-18,0.31701959279284586,
+JNUG,JNUG,Direxion Daily Junior Gold Miners Index Bull 3X Shares,"A1,A2,A3,A4",full,full,True,2026-11-18,1.6186823269240795,
+JPEM,JPEM,JPMorgan Diversified Return Emerging Markets Equity ETF,"A1,A2,A3,B1,B2",full,full,True,2026-11-18,0.4682662128255277,
+JPIN,JPIN,JPMorgan Diversified Return International Equity ETF,"A1,A2,A3",full,full,True,2026-11-18,0.7606755206066902,
+JPME,JPME,JPMorgan Diversified Return U.S. Mid Cap Equity ETF,"A1,A2,A3",full,full,True,2026-11-18,0.5716727579213057,
+JPSE,JPSE,JPMorgan Diversified Return U.S. Small Cap Equity ETF,"A1,A2,A3",full,full,True,2026-11-18,0.5394350026525598,
+JPXN,JPXN,iShares JPX-Nikkei 400 ETF,"B1,B2,B3",full,full,True,2026-11-18,0.7988677368774222,
+JQUA,JQUA,JPMorgan U.S. Quality Factor ETF,"B1,B2,B3",full,full,True,2026-11-18,0.9893534381219493,
+JSMD,JSMD,Janus Henderson Small/Mid Cap Growth Alpha ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.6937856134246561,
+JSML,JSML,Janus Henderson Small Cap Growth Alpha ETF,"A1,A2,A3,A4,B1,B2,B3",full,full,True,2026-11-18,0.9398010961660386,
+JVAL,JVAL,JPMorgan U.S. Value Factor ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.8538954019996747,
+JXI,JXI,iShares Global Utilities ETF,"B1,B2,B3",full,full,True,2026-11-18,0.5309466335434156,
+KARS,KARS,KraneShares Electric Vehicles and Future Mobility Index ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,-0.13731037553459002,
+KCE,KCE,SPDR(R) S&P Capital Markets ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,1.082121658358942,
+KEMQ,KEMQ,KraneShares Emerging Markets Consumer Technology Index ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.5703400315452796,
+KEMX,KEMX,KraneShares MSCI Emerging Markets ex China Index ETF,"A1,A2,A3,B1,B2,B3,B4",full,full,True,2026-11-18,1.000462520558023,
+KGRN,KGRN,KraneShares MSCI China Environment Index ETF,"A1,A2,A3,B1,B2,B3,B4",full,full,True,2026-11-18,-0.20170492262529693,
+KHYB,KHYB,KraneShares CCBS China Corporate High Yield Bond USD Index ETF,"A1,A2,A3,A4,B1,B2,B3,B4",no_data,partial_started_late,False,,,"first priced after the cutoff, not held"
+KIE,KIE,SPDR(R) S&P Insurance ETF,"B1,B2,B3",full,full,True,2026-11-18,0.6770307136747475,
+KNCT,KNCT,Invesco Dynamic Networking ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,1.510784255371239,
+KNGZ,KNGZ,US Equity Dividend Select ETF,"A1,A2,A3,B1,B2,B3,B4",full,full,True,2026-11-18,0.6766802135041841,
+KOMP,KOMP,SPDR S&P Kensho New Economies Composite ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.5428591095868924,
+KORU,KORU,Direxion Daily MSCI South Korea Bull 3X Shares,"A1,A2,A3,A4,B1,B2,B3,B4",full,full,True,2026-11-18,0.9037205968273965,
+KURE,KURE,KraneShares MSCI All China Health Care Index ETF,"A1,A2,A3,A4,B1,B2,B3,B4",full,full,True,2026-11-18,-0.1347001201428859,
+KWEB,KWEB,KraneShares CSI China Internet ETF,A4,full,full,True,2026-11-18,-0.19757335261777398,
+KXI,KXI,iShares Global Consumer Staples ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.33694930936441825,
+LABU,LABU,Direxion Daily S&P Biotech Bull 3X Shares,"A1,A2,A3",full,full,True,2026-11-18,0.38049089538418834,
+LDUR,LDUR,PIMCO Enhanced Low Duration Active Exchange-Traded Fund,"A1,A2,A3,A4,B1,B2,B3,B4",full,full,True,2026-11-18,0.18413672624796007,
+LEGR,LEGR,First Trust Indxx Innovative Transaction & Process ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,1.0226551095106746,
+LEMB,LEMB,iShares J.P. Morgan EM Local Currency Bond ETF,"B1,B2,B3",full,full,True,2026-11-18,0.24230894519774626,
+LFEQ,LFEQ,VanEck Vectors NDR CMG Long/Flat Allocation ETF,"A1,A2,A3,A4,B1,B2,B3",full,full,True,2026-11-18,0.765477430435004,
+LGLV,LGLV,SPDR SSGA US Large Cap Low Volatility Index ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.5189523171267298,
+LGOV,LGOV,First Trust Long Duration Opportunities ETF,"A1,A2,A3,A4,B1,B2,B3",full,full,True,2026-11-18,0.07951187842818053,
+LIT,LIT,Global X Lithium and Battery Tech ETF,"A1,A2,A3,A4,B1,B2,B3,B4",full,full,True,2026-11-18,-0.022722854143116367,
+LKOR,LKOR,FlexShares Credit-Scored US Long Corporate Bond Index Fund,"A1,A2,A3,A4,B1,B2,B3,B4",full,full,True,2026-11-18,0.13045634709884446,
+LMBS,LMBS,First Trust Low Duration Opportunities ETF,"A1,A2,A3,A4,B1,B2,B3,B4",full,full,True,2026-11-18,0.21017534031601248,
+LQDH,LQDH,iShares Interest Rate Hedged Corporate Bond ETF,"A2,A3,A4,B1,B2,B3,B4",full,full,True,2026-11-18,0.3201608236485509,
+LQDI,LQDI,iShares Inflation Hedged Corporate Bond ETF,"A1,B1,B2,B3,B4",full,full,True,2026-11-18,0.17390314397611073,
+LRGF,LRGF,iShares Edge MSCI Multifactor USA ETF,"A1,A2,A3",full,full,True,2026-11-18,1.0071174735599482,
+LTPZ,LTPZ,PIMCO 15+ Year U.S. TIPS Index Exchange-Traded Fund,"A1,A2,A3,B1,B2,B3,B4",full,full,True,2026-11-18,-0.06756867817804424,
+LVHD,LVHD,Legg Mason Low Volatility High Dividend ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.3614810678399474,
+LVHI,LVHI,Legg Mason International Low Volatility High Dividend ETF,"A1,A2,A3,B1,B2,B3,B4",full,full,True,2026-11-18,1.0617304389748372,
+MBSD,MBSD,FlexShares Disciplined Duration MBS Index Fund,"A1,A2,A3,A4,B1,B2,B3,B4",full,full,True,2026-11-18,0.1368048017022374,
+MDIV,MDIV,Multi-Asset Diversified Income Index Fund,"A1,A2,A3,A4,B1,B2,B3",full,full,True,2026-11-18,0.3516009499007653,
+MDYG,MDYG,SPDR(R) S & P 400 Mid Cap Growth ETF,"A1,A3,B3",full,full,True,2026-11-18,0.5978495534525006,
+MEAR,MEAR,iShares Short Maturity Municipal Bond ETF,"A1,A2,A3,A4,B1,B2,B3,B4",full,full,True,2026-11-18,0.13089326236945298,
+MEXX,MEXX,Direxion Daily MSCI Mexico Bull 3X Shares,"A1,A2,A3,A4,B1,B2,B3,B4",full,full,True,2026-11-18,0.6248374260882605,
+MFDX,MFDX,PIMCO RAFI Dynamic Multi-Factor International Equity ETF,"A1,A2,A3",full,full,True,2026-11-18,0.7248800987502713,
+MFEM,MFEM,PIMCO RAFI Dynamic Multi-Factor Emerging Markets Equity ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.6264755965041304,
+MFUS,MFUS,PIMCO RAFI Dynamic Multi-Factor U.S. Equity ETF,"A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.788901911844774,
+MIDU,MIDU,Direxion Daily Mid Cap Bull 3X Shares,"A1,A2,A3",full,full,True,2026-11-18,0.7012189551484327,
+MINT,MINT,PIMCO Enhanced Short Maturity Active Exchange-Traded Fund,"A1,A2,A3,B1,B2,B3,B4",full,full,True,2026-11-18,0.2221724898358084,
+MLN,MLN,VanEck Vectors AMT-Free Long Municipal Index ETF,"A1,A2,A3,A4,B1,B2,B3,B4",full,full,True,2026-11-18,0.0952856311509569,
+MLRG,MLRG,iShares Morningstar Large-Cap ETF,"A1,A2,A3",full,full,True,2026-11-18,1.01657478130138,
+MMIN,MMIN,IQ MacKay Municipal Insured ETF,"A1,A2,A3,A4,B1,B2,B3,B4",full,full,True,2026-11-18,0.12478780177225257,
+MMIT,MMIT,IQ MacKay Municipal Intermediate ETF,"A1,A2,A3,B1,B2,B3,B4",full,full,True,2026-11-18,0.12171177436277825,
+MMTM,MMTM,SPDR S&P 1500 Momentum Tilt ETF,"B1,B2,B3",full,full,True,2026-11-18,0.7520322403976629,
+MNA,MNA,IQ Merger Arbitrage ETF,"A1,A2,A3,A4,B1,B2,B3,B4",full,full,True,2026-11-18,0.17215180216755432,
+MOAT,MOAT,VanEck Vectors Morningstar Wide Moat ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.8224409904591252,
+MOO,MOO,VanEck Vectors Agribusiness ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.030259211783724593,
+MORT,MORT,VanEck Vectors Mortgage REIT Income ETF,"A4,B1,B2,B3,B4",full,full,True,2026-11-18,-0.04133705653928765,
+MOTG,MOTG,VanEck Vectors Morningstar Global Wide Moat ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.570686516966644,
+MOTI,MOTI,VanEck Vectors Morningstar International Moat ETF,"A1,A2,A3,A4,B1,B2,B3",full,full,True,2026-11-18,0.38855289476243415,
+MSML,MSML,iShares Morningstar Small-Cap ETF,"A1,A2,A3",full,full,True,2026-11-18,0.6418237220729945,
+MTUM,MTUM,iShares Edge MSCI USA Momentum Factor ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.853615792419095,
+MUNI,MUNI,PIMCO Intermediate Municipal Bond Active Exchange-Traded Fund,"A1,A2,A3,A4,B1,B2,B3,B4",full,full,True,2026-11-18,0.12354798844314963,
+MUST,MUST,Columbia Multi-Sector Municipal Income ETF,"A1,A2,A3,A4,B1,B2,B3,B4",full,full,True,2026-11-18,0.09822901482670154,
+MXI,MXI,iShares Global Materials ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.3954521948291918,
+NANR,NANR,SPDR S&P North American Natural Resources ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.5606904541034055,
+NEAR,NEAR,iShares Short Maturity Bond ETF,"A1,A2,A3,B1,B2,B3,B4",full,full,True,2026-11-18,0.20918016602233114,
+NFLT,NFLT,Virtus Newfleet Multi-Sector Bond ETF,"A1,A2,A3,A4,B1,B2,B3,B4",full,full,True,2026-11-18,0.2613260406666329,
+NFRA,NFRA,FlexShares STOXX Global Broad Infrastructure Index Fund,"A1,A2,A3,A4,B1,B2,B3",full,full,True,2026-11-18,0.45877122034498097,
+NFTY,NFTY,First Trust India NIFTY 50 Equal Weight ETF,"A1,A2,A3,A4,B1,B2,B3,B4",full,full,True,2026-11-18,0.3245153579707398,
+NGIF,NGIF,Nuveen Global Infrastructure Fund,"A1,A2,A3",no_data,partial_started_late,False,,,"first priced after the cutoff, not held"
+NLR,NLR,VanEck Vectors Uranium+Nuclear Energy ETF,"A1,A2,A3,B1,B2,B3,B4",full,full,True,2026-11-18,0.6330493549496596,
+NORW,NORW,Global X FTSE Nordic Region ETF,"A1,A2,A3,A4,B1,B2,B3,B4",full,full,True,2026-11-18,0.6940375532677394,
+NTSX,NTSX,WisdomTree 90/60 U.S. Balanced Fund,"B1,B2,B3",full,full,True,2026-11-18,0.8309318954545735,
+NUAG,NUAG,Nuveen Enhanced Yield U.S. Aggregate Bond ETF,"A1,A2,A3,A4,B1,B2,B3,B4",full,full,True,2026-11-18,0.16344471305526764,
+NUBD,NUBD,Nuveen ESG U.S. Aggregate Bond ETF,"A1,A2,A3,A4,B1,B2,B3,B4",full,full,True,2026-11-18,0.12699119060744724,
+NUDG,NUDG,Nuveen Santa Barbara Dividend Growth Fund,"A1,A2,A3",no_data,partial_started_late,False,,,"first priced after the cutoff, not held"
+NUDM,NUDM,Nuveen ESG International Developed Markets Equity ETF,"A1,A2,A3,A4,B1,B2,B3",full,full,True,2026-11-18,0.6919974470314536,
+NUEM,NUEM,Nuveen ESG Emerging Markets Equity ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.5458651612486272,
+NUGT,NUGT,Direxion Daily Gold Miners Index Bull 3X Shares,"A1,A2,A3,A4",full,full,True,2026-11-18,2.102381248147945,
+NUHY,NUHY,Nuveen ESG High Yield Corporate Bond ETF,"A1,A2,A3,B1,B2,B3,B4",full,full,True,2026-11-18,0.28675262673111757,
+NULC,NULC,Nuveen ESG Large-Cap ETF,"A1,A2,A3",full,full,True,2026-11-18,0.874150542809067,
+NULG,NULG,Nuveen ESG Large-Cap Growth ETF,"A1,A2,A3",full,full,True,2026-11-18,1.0909726031606017,
+NULV,NULV,Nuveen ESG Large-Cap Value ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.6573085225684163,
+NUMG,NUMG,Nuveen ESG Mid-Cap Growth ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.21104058360359668,
+NUMV,NUMV,Nuveen ESG Mid-Cap Value ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.5898546063761441,
+NURE,NURE,Nuveen Short-Term REIT ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.31957907175441314,
+NUSA,NUSA,Nuveen Enhanced Yield 1-5 Year U.S. Aggregate Bond ETF,"A1,A2,A3,A4,B1,B2,B3,B4",full,full,True,2026-11-18,0.15825454534149785,
+NUSC,NUSC,Nuveen ESG Small-Cap ETF,"A1,A2,A3",full,full,True,2026-11-18,0.4931538129400823,
+NXTG,NXTG,First Trust Indxx NextG ETF,"A1,A2,A3,A4,B1,B2,B3",full,full,True,2026-11-18,1.4096573164034414,
+NZAC,NZAC,SPDR MSCI ACWI Low Carbon Target ETF,"B1,B2,B3",full,full,True,2026-11-18,0.7934606600025176,
+OBOR,OBOR,KraneShares MSCI One Belt One Road Index ETF,"A1,A2,A3,A4,B1,B2,B3,B4",full,full,True,2026-11-18,0.23451873718933203,
+OIH,OIH,VanEck Vectors Oil Services ETF,"A1,A2",full,full,True,2026-11-18,0.21573417811290785,
+ONEO,ONEO,SPDR Russell 1000 Momentum Focus ETF,"A1,A2,A3",full,full,True,2026-11-18,0.7338578054221048,
+ONEV,ONEV,SPDR Russell 1000 Low Volatility Focus ETF,"B1,B2,B3",full,full,True,2026-11-18,0.590141903524771,
+ONEY,ONEY,SPDR Russell 1000 Yield Focus ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.6170330465788618,
+OPPE,OPPE,WisdomTree Europe Hedged SmallCap Equity Fund,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,1.1355998135166256,
+OPPJ,OPPJ,WisdomTree Japan Hedged SmallCap Equity Fund,"B1,B2,B3",full,full,True,2026-11-18,1.6843947579169662,
+PBD,PBD,Invesco Global Clean Energy ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,-0.16977813956789845,
+PBE,PBE,Invesco Dynamic Biotechnology & Genome ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.5455555696883347,
+PBJ,PBJ,Invesco Dynamic Food & Beverage ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.10100166088025242,
+PBP,PBP,Invesco S&P 500 BuyWrite ETF,"B1,B2,B3",full,full,True,2026-11-18,0.5655626025586795,
+PBTP,PBTP,Invesco PureBetaSM 0-5 Yr US TIPS ETF,"B1,B2,B3,B4",full,full,True,2026-11-18,0.1785880219424465,
+PBW,PBW,Invesco WilderHill Clean Energy ETF,"A1,A2,A3,B1,B2,B3,B4",full,full,True,2026-11-18,-0.348456278715617,
+PCY,PCY,Invesco Emerging Markets Sovereign Debt ETF,"A1,A2,A3,A4,B1,B2,B3",full,full,True,2026-11-18,0.3749788674302972,
+PDBC,PDBC,Invesco Optimum Yield Diversified Commodity Strategy No K-1 ETF,"A1,A2,A3,A4,B1,B2,B3",full,full,True,2026-11-18,0.3456452484524577,
+PDN,PDN,Invesco FTSE RAFI Developed Markets ex-U.S. Small-Mid ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.665694638336845,
+PDP,PDP,Invesco DWA Momentum ETF,"A1,A2,A3,A4",full,full,True,2026-11-18,0.77080517135848,
+PEJ,PEJ,Invesco Dynamic Leisure and Entertainment ETF,"A1,A2,A3,A4,B1,B2,B3",full,full,True,2026-11-18,0.8951169277820172,
+PEXL,PEXL,Pacer US Export Leaders ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.8841770758058105,
+PEY,PEY,Invesco High Yield Equity Dividend AchieversTM ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.4164112434306131,
+PEZ,PEZ,Invesco DWA Consumer Cyclicals Momentum ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.5864313600764963,
+PFF,PFF,iShares Preferred and Income Securities ETF,"A1,A2,A3,A4,B1,B2,B3,B4",full,full,True,2026-11-18,0.13976792137454774,
+PFFA,PFFA,Virtus InfraCap U.S. Preferred Stock ETF,"A1,A2,A3,B1,B2,B3,B4",full,full,True,2026-11-18,0.3949921033257675,
+PFFR,PFFR,InfraCap REIT Preferred ETF,"A1,A2,A3,B1,B2,B3,B4",full,full,True,2026-11-18,0.2701124686521019,
+PFI,PFI,Invesco DWA Financial Momentum ETF,"A1,A2,A3,A4,B1,B2,B3,B4",full,full,True,2026-11-18,0.4830716195170879,
+PFM,PFM,Invesco Dividend AchieversTM ETF,"B1,B2,B3",full,full,True,2026-11-18,0.6769136593857936,
+PFXF,PFXF,VanEck Vectors Preferred Securities ex Financials ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.2432574394733389,
+PGF,PGF,Invesco Financial Preferred ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.08295917774439254,
+PGHY,PGHY,Invesco Global Short Term High Yield Bond ETF,"A1,A2,A3,A4,B1,B2,B3,B4",full,full,True,2026-11-18,0.29550972728986613,
+PGJ,PGJ,Invesco Golden Dragon China ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,-0.15836911368550144,
+PHDG,PHDG,Invesco S&P 500 Downside Hedged ETF,"B1,B2,B3,B4",full,full,True,2026-11-18,0.37714795348364816,
+PHO,PHO,Invesco Water Resources ETF,"B1,B2,B3",full,full,True,2026-11-18,0.5104032350337444,
+PICB,PICB,Invesco International Corporate Bond ETF,"A1,A2,A3,A4,B1,B2,B3,B4",full,full,True,2026-11-18,0.16478371147055637,
+PID,PID,Invesco International Dividend AchieversTM ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.5081594637289162,
+PIE,PIE,Invesco DWA Emerging Markets Momentum ETF,"A1,A2,A3,A4,B1,B2,B3",full,full,True,2026-11-18,0.6630641960222039,
+PILL,PILL,Direxion Daily Pharmaceutical & Medical Bull 3X Shares,"A1,A2,A3",full,full,True,2026-11-18,0.6928925454403425,
+PIO,PIO,Invesco Global Water ETF,"B1,B2,B3",full,full,True,2026-11-18,0.4191825089707246,
+PIZ,PIZ,Invesco DWA Developed Markets Momentum ETF,"A1,A2,A3,A4,B1,B2,B3",full,full,True,2026-11-18,0.8385954917310212,
+PJP,PJP,Invesco Dynamic Pharmaceuticals ETF,"A1,A2,A3,A4,B1,B2,B3",full,full,True,2026-11-18,0.6968201888884549,
+PKB,PKB,Invesco Dynamic Building & Construction ETF,"A1,A2,A3,B1,B2,B3,B4",full,full,True,2026-11-18,1.1365247808768246,
+PKW,PKW,Invesco BuyBack AchieversTM ETF,"A1,A2,A3,A4,B1,B2,B3",full,full,True,2026-11-18,0.7651969433557806,
+PNQI,PNQI,Invesco NASDAQ Internet ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,1.1738628888040759,
+PPA,PPA,Invesco Aerospace & Defense ETF,"B1,B2,B3",full,full,True,2026-11-18,1.0034412991521235,
+PPH,PPH,VanEck Vectors Pharmaceutical ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.638608565610284,
+PREF,PREF,Principal Spectrum Preferred Securities Active ETF,"A1,A2,A3,A4,B1,B2,B3,B4",full,full,True,2026-11-18,0.29201028733172874,
+PRFZ,PRFZ,Invesco FTSE RAFI US 1500 Small-Mid ETF,"A1,A2,A3",full,full,True,2026-11-18,0.6966374787003835,
+PRN,PRN,Invesco DWA Industrials Momentum ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,1.2312447266681068,
+PSC,PSC,Principal U.S. Small-Cap Multi-Factor Index ETF,"A1,A2,A3,B1,B2,B3,B4",full,full,True,2026-11-18,0.7502503252777595,
+PSET,PSET,Principal Price Setters Index ETF,"A1,A2,A3",no_data,partial_started_late,False,,,"first priced after the cutoff, not held"
+PSK,PSK,SPDR(R) Wells Fargo Preferred Stock ETF,"B1,B2,B3",full,full,True,2026-11-18,0.0682956505833534,
+PSL,PSL,Invesco DWA Consumer Staples Momentum ETF,"A1,A2,A3,B1,B2,B3,B4",full,full,True,2026-11-18,0.43542286778939543,
+PSP,PSP,Invesco Global Listed Private Equity ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.5291187978559988,
+PSR,PSR,Invesco Active U.S. Real Estate ETF,"B1,B2,B3",full,full,True,2026-11-18,0.3150602890408134,
+PTBD,PTBD,Pacer Trendpilot US Bond ETF,"A1,A2,A3,A4",full,full,True,2026-11-18,0.14947665707929358,
+PTEU,PTEU,Pacer Trendpilot European Index ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.49140081040225203,
+PTF,PTF,Invesco DWA Technology Momentum ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,1.411298173376315,
+PTH,PTH,Invesco DWA Healthcare Momentum ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.38246045875925305,
+PTIN,PTIN,Pacer Trendpilot International ETF,"A1,A2,A3",full,full,True,2026-11-18,0.5087641471386068,
+PTLC,PTLC,Pacer Trendpilot US Large Cap ETF,"B1,B2,B3",full,full,True,2026-11-18,0.5660197725858385,
+PTMC,PTMC,Pacer Trendpilot US Mid Cap ETF,"B1,B2,B3",full,full,True,2026-11-18,0.30867444215402573,
+PTNQ,PTNQ,Pacer Trendpilot 100 ETF,"A1,A2,B1,B2,B3",full,full,True,2026-11-18,0.6846382026685807,
+PUI,PUI,Invesco DWA Utilities Momentum ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.3857222472049706,
+PWB,PWB,Invesco Dynamic Large Cap Growth ETF,"A1,A2,A3",full,full,True,2026-11-18,1.3651578592379412,
+PWS,PWS,Pacer WealthShield ETF,"A1,A2,A3,B1,B2,B3,B4",full,full,True,2026-11-18,0.13725437156159592,
+PWV,PWV,Invesco Dynamic Large Cap Value ETF,"A1,A2,A3",full,full,True,2026-11-18,0.7851418962832437,
+PXE,PXE,Invesco Dynamic Energy Exploration & Production ETF,"A1,A2,A3",full,full,True,2026-11-18,0.4146413155595454,
+PXF,PXF,Invesco FTSE RAFI Developed Markets ex-U.S. ETF,"A1,A3",full,full,True,2026-11-18,1.0224450186910436,
+PXH,PXH,Invesco FTSE RAFI Emerging Markets ETF,"A1,A2,A3",full,full,True,2026-11-18,0.7858739780589139,
+PXI,PXI,Invesco DWA Energy Momentum ETF,"A1,A2,A3",full,full,True,2026-11-18,0.3841487854811563,
+PXJ,PXJ,Invesco Dynamic Oil & Gas Services ETF,"A1,A2,A3,B1,B3",full,full,True,2026-11-18,0.7226305059737672,
+PY,PY,Principal Shareholder Yield Index ETF,"A1,A2,A3,B1,B2,B3,B4",full,full,True,2026-11-18,0.5323612567878631,
+PYZ,PYZ,Invesco DWA Basic Materials Momentum ETF,"A1,A2,A3,B1,B2,B3,B4",full,full,True,2026-11-18,0.3913060989810029,
+QABA,QABA,First Trust NASDAQ ABA Community Bank Index Fund,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.3745217727980734,
+QAI,QAI,IQ Hedge Multi-Strategy Tracker ETF,"B1,B2,B3",full,full,True,2026-11-18,0.3306206786152577,
+QCLN,QCLN,First Trust NASDAQ Clean Edge Green Energy Index Fund,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,-0.11270177835254624,
+QDEF,QDEF,FlexShares Quality Dividend Defensive Index Fund,A1,full,full,True,2026-11-18,0.8240429429516674,
+QDF,QDF,FlexShares Quality Dividend Index Fund,"A2,A3",full,full,True,2026-11-18,0.7829320549678278,
+QEFA,QEFA,SPDR MSCI EAFE StrategicFactors ETF,"A4,B1,B2",full,full,True,2026-11-18,0.699918978841676,
+QEMM,QEMM,SPDR MSCI Emerging Markets StrategicFactors ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.6030897288324844,
+QHY,QHY,WisdomTree U.S. High Yield Corporate Bond Fund,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.280994572550185,
+QIG,QIG,WisdomTree U.S Corporate Bond Fund,"A1,A2,A3,B1,B2,B3,B4",full,full,True,2026-11-18,0.1818800792079207,
+QLC,QLC,FlexShares US Quality Large Cap Index Fund,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,1.1038833192735815,
+QLTA,QLTA,iShares Aaa - A Rated Corporate Bond ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.14775187469063567,
+QLV,QLV,FlexShares US Quality Low Volatility Index Fund,"A1,A2,A3,B1,B2,B3,B4",full,full,True,2026-11-18,0.7029883290182781,
+QLVD,QLVD,FlexShares Developed Markets ex-US Quality Low Volatility Index Fund,"A1,A2,A3,B1,B2,B3,B4",full,full,True,2026-11-18,0.6003573917626039,
+QLVE,QLVE,FlexShares Emerging Markets Quality Low Volatility Index Fund,"A1,A2,A3,B1,B2,B3,B4",full,full,True,2026-11-18,0.5532058995463878,
+QQEW,QQEW,First Trust NASDAQ-100 Equal Weighted Index Fund,"A1,A3",full,full,True,2026-11-18,0.639077180804416,
+QQQE,QQQE,Direxion NASDAQ-100 Equal Weighted Index Shares,A2,full,full,True,2026-11-18,0.803305771419851,
+QQXT,QQXT,First Trust NASDAQ-100 Ex-Technology Sector Index Fund,"B1,B2,B3",full,full,True,2026-11-18,0.36584119406511695,
+QSIG,QSIG,WisdomTree U.S. Short-Term Corporate Bond Fund,"A1,A2,A3,A4,B1,B2,B3,B4",full,full,True,2026-11-18,0.19076919370202594,
+QTEC,QTEC,First Trust NASDAQ-100-Technology Sector Index Fund,"A1,A2,A3",full,full,True,2026-11-18,1.5496294063054505,
+QUAL,QUAL,iShares Edge MSCI USA Quality Factor ETF,"A1,A2,A3",full,full,True,2026-11-18,0.9879758882320309,
+QUS,QUS,SPDR MSCI USA StrategicFactors ETF,"B1,B2,B3",full,full,True,2026-11-18,0.8398397676604856,
+QWLD,QWLD,SPDR MSCI World StrategicFactors ETF,"B1,B2,B3",full,full,True,2026-11-18,0.7621228130545847,
+QYLD,QYLD,Global X NASDAQ 100 Covered Call ETF,"A3,B1,B2,B3",full,full,True,2026-11-18,0.722801212107202,
+RAAX,RAAX,VanEck Vectors Real Asset Allocation ETF,"A1,A2,A3,A4,B1,B2,B3,B4",full,full,True,2026-11-18,0.6069314877991168,
+RAVI,RAVI,FlexShares Ready Access Variable Income Fund,"A1,A2,A3,B1,B2,B3,B4",full,full,True,2026-11-18,0.20736512407232888,
+RBLD,RBLD,First Trust Global Engineering and Construction ETF,"A1,A2,A3,A4,B1,B2,B3",full,full,True,2026-11-18,0.7840223498438958,
+RDVY,RDVY,First Trust Rising Dividend Achievers ETF,"A1,A2,A3",full,full,True,2026-11-18,0.8631210803819109,
+RECS,RECS,Columbia Research Enhanced Core ETF,"B1,B2,B3,B4",full,full,True,2026-11-18,0.9559953438664834,
+REET,REET,iShares Global REIT ETF,"B1,B2,B3",full,full,True,2026-11-18,0.34201255008982745,
+REM,REM,iShares Mortgage Real Estate ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,-0.040420193024646944,
+REMX,REMX,VanEck Vectors Rare Earth/Strategic Metals ETF,"A1,A2,A3,A4,B1,B2,B3,B4",full,full,True,2026-11-18,-0.379147734314495,
+RETL,RETL,Direxion Daily Retail Bull 3X Shares,"A1,A2,A3",full,full,True,2026-11-18,0.35548508782033106,
+REVS,REVS,Columbia Research Enhanced Value ETF,"A1,A2,A3,B1,B2,B3,B4",full,full,True,2026-11-18,0.8467435420622242,
+REZ,REZ,iShares Residential Real Estate ETF,"B1,B2,B3",full,full,True,2026-11-18,0.5050019105465167,
+RFG,RFG,Invesco S&P Midcap 400 Pure Growth ETF,"A1,A2,A3,B1,B2",full,full,True,2026-11-18,0.5329582316616861,
+RFV,RFV,Invesco S&P Midcap 400 Pure Value ETF,"A1,A2,A3,A4,B1,B2,B3",full,full,True,2026-11-18,0.6633441874919208,
+RLY,RLY,SPDR SSGA Multi-Asset Real Return ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.4295423449858342,
+RNEM,RNEM,Emerging Markets Equity Select ETF,"A1,A2,A3,B1,B2,B3,B4",full,full,True,2026-11-18,0.43241406509768043,
+RNRG,RNRG,Global X YieldCo & Renewable Energy Income ETF,"A1,A2,A3,B1,B2,B3,B4",full,full,True,2026-11-18,-0.20184053188540907,
+ROAM,ROAM,Hartford Multifactor Emerging Markets ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.9072834995980485,
+ROBO,ROBO,ROBO Global Robotics and Automation Index ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.49395174353087024,
+ROBT,ROBT,First Trust Nasdaq Artificial Intelligence and Robotics ETF,"A1,A2,A3,A4,B1,B2,B3",full,full,True,2026-11-18,0.4376469893287014,
+RODE,RODE,Hartford Multifactor Low Volatility International Equity ETF,"A1,A2,A3",no_data,no_data,False,,,no usable prices (no ticker / no Yahoo data)
+RODM,RODM,Hartford Multifactor Developed Markets (ex-US) ETF,"A1,A2,A3,B3",full,full,True,2026-11-18,0.8885088467932285,
+ROKT,ROKT,SPDR S&P Kensho Final Frontiers ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,1.5079236886025051,
+ROSC,ROSC,Hartford Multifactor Global Small Cap ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.6495087969187099,
+ROUS,ROUS,Hartford Multifactor US Equity ETF,"A1,A2,A3",full,full,True,2026-11-18,0.8073969743101195,
+RPG,RPG,Invesco S&P 500 Pure Growth ETF,"A1,A2,A3",full,full,True,2026-11-18,0.694239414167817,
+RPV,RPV,Invesco S&P 500 Pure Value ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.6712465350174557,
+RSPC,RSPC,Invesco S&P 500 Equal Weight Communication Services ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.48791153686430366,
+RSPD,RSPD,Invesco S&P 500 Equal Weight Consumer Discretionary ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.5093663424245067,
+RSPF,RSPF,Invesco S&P 500 Equal Weight Financials ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.5679389310759879,
+RSPG,RSPG,Invesco S&P 500 Equal Weight Energy ETF,"B2,B3",full,full,True,2026-11-18,0.6081082016811534,
+RSPM,RSPM,Invesco S&P 500 Equal Weight Materials ETF,"A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.30802608971906875,
+RSPN,RSPN,Invesco S&P 500 Equal Weight Industrials ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.7590795472888872,
+RSPR,RSPR,Invesco S&P 500 Equal Weight Real Estate ETF,"A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.27661443096275073,
+RSPS,RSPS,Invesco S&P 500 Equal Weight Consumer Staples ETF,"B1,B2,B3",full,full,True,2026-11-18,0.05147740179154425,
+RSPT,RSPT,Invesco S&P 500 Equal Weight Technology ETF,"A1,A2,A3",full,full,True,2026-11-18,1.4132421528001151,
+RSX,RSX,VanEck Vectors Russia ETF,"A1,A2,A3,A4",no_data,no_data,False,,,no usable prices (no ticker / no Yahoo data)
+RSXJ,RSXJ,VanEck Vectors Russia Small-Cap ETF,"A1,A2,A3,A4",no_data,no_data,False,,,no usable prices (no ticker / no Yahoo data)
+RTH,RTH,VanEck Vectors Retail ETF,"B1,B2,B3",full,full,True,2026-11-18,0.8334107875944714,
+RWO,RWO,SPDR(R) Dow Jones Global Real Estate ETF,A4,full,full,True,2026-11-18,0.3554735412230632,
+RWR,RWR,SPDR(R) Dow Jones REIT ETF,"A2,A3",full,full,True,2026-11-18,0.46039110966559815,
+RWX,RWX,SPDR(R) Dow Jones International Real Estate ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.1175688812510467,
+RXI,RXI,iShares Global Consumer Discretionary ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.6203717113569513,
+RYLD,RYLD,Global X Russell 2000 Covered Call ETF,"A1,A2,A3,A4,B1,B2,B3",full,full,True,2026-11-18,0.27344788573495027,
+RZG,RZG,Invesco S&P Smallcap 600 Pure Growth ETF,"A1,A2,A3,A4,B1,B2,B3",full,full,True,2026-11-18,0.608276194216524,
+RZV,RZV,Invesco S&P Smallcap 600 Pure Value ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.6821899917608418,
+S000003034,,Invesco DWA NASDAQ Momentum ETF,"A1,A2,A3",no_ticker,no_ticker,False,,,no usable prices (no ticker / no Yahoo data)
+S000003044,,Invesco Dynamic Retail ETF,"A1,A2,A3",no_ticker,no_ticker,False,,,no usable prices (no ticker / no Yahoo data)
+S000003137,,Touchstone Variable Series Trust-Aggressive ETF Fund,A4,no_ticker,no_ticker,False,,,no usable prices (no ticker / no Yahoo data)
+S000003144,,Touchstone Variable Series Trust-Conservative ETF Fund,"A2,A3",no_ticker,no_ticker,False,,,no usable prices (no ticker / no Yahoo data)
+S000003146,,Touchstone Variable Series Trust-Moderate ETF Fund,A1,no_ticker,no_ticker,False,,,no usable prices (no ticker / no Yahoo data)
+S000011112,,SSGA Growth and Income ETF Portfolio,"A2,A3",no_ticker,no_ticker,False,,,no usable prices (no ticker / no Yahoo data)
+S000011113,,SSGA Growth ETF Portfolio,A1,no_ticker,no_ticker,False,,,no usable prices (no ticker / no Yahoo data)
+S000018147,,iShares Europe Developed Real Estate ETF,"A1,A2,A3",no_ticker,no_ticker,False,,,no usable prices (no ticker / no Yahoo data)
+S000020424,,VanEck Vectors Coal ETF,"A1,A2,A3",no_ticker,no_ticker,False,,,no usable prices (no ticker / no Yahoo data)
+S000021747,,Transamerica Managed Risk - Growth ETF VP,"A1,A2,A3",no_ticker,no_ticker,False,,,no usable prices (no ticker / no Yahoo data)
+S000023662,,IQ Hedge Macro Tracker ETF,"A1,A2,A3",no_ticker,no_ticker,False,,,no usable prices (no ticker / no Yahoo data)
+S000023663,,IQ Hedge Long/Short Tracker ETF,"A1,A2,A3",no_ticker,no_ticker,False,,,no usable prices (no ticker / no Yahoo data)
+S000023664,,IQ Hedge Event-Driven Tracker ETF,"A1,A2,A3",no_ticker,no_ticker,False,,,no usable prices (no ticker / no Yahoo data)
+S000023665,,IQ Hedge Market Neutral Tracker ETF,"A1,A2,A3,A4",no_ticker,no_ticker,False,,,no usable prices (no ticker / no Yahoo data)
+S000024936,,VanEck Vectors Egypt Index ETF,"A1,A2,A3,A4",no_ticker,no_ticker,False,,,no usable prices (no ticker / no Yahoo data)
+S000025928,,IQ Real Return ETF,"A1,A2,A3,A4",no_ticker,no_ticker,False,,,no usable prices (no ticker / no Yahoo data)
+S000025932,,IQ Global Resources ETF,"A1,A2,A3",no_ticker,no_ticker,False,,,no usable prices (no ticker / no Yahoo data)
+S000026902,,Transamerica Managed Risk - Conservative ETF VP,"A1,A2,A3",no_ticker,no_ticker,False,,,no usable prices (no ticker / no Yahoo data)
+S000026980,,Global X MSCI Norway ETF,"A1,A2,A3,A4",no_ticker,no_ticker,False,,,no usable prices (no ticker / no Yahoo data)
+S000026981,,Global X MSCI Pakistan ETF,"A1,A2,A3,A4",no_ticker,no_ticker,False,,,no usable prices (no ticker / no Yahoo data)
+S000026984,,Global X MSCI China Energy ETF,"A1,A2,A3,A4",no_ticker,no_ticker,False,,,no usable prices (no ticker / no Yahoo data)
+S000026985,,Global X MSCI China Financials ETF,"A1,A2,A3",no_ticker,no_ticker,False,,,no usable prices (no ticker / no Yahoo data)
+S000026986,,Global X MSCI China Industrials ETF,"A1,A2,A3",no_ticker,no_ticker,False,,,no usable prices (no ticker / no Yahoo data)
+S000026987,,Global X MSCI China Materials ETF,"A1,A2,A3,A4",no_ticker,no_ticker,False,,,no usable prices (no ticker / no Yahoo data)
+S000026988,,Global X MSCI China Communication Services ETF,"A1,A2,A3",no_ticker,no_ticker,False,,,no usable prices (no ticker / no Yahoo data)
+S000027422,,IQ Global Agribusiness Small Cap ETF,"A1,A2,A3,A4",no_ticker,no_ticker,False,,,no usable prices (no ticker / no Yahoo data)
+S000030676,,VanEck Vectors Emerging Markets Aggregate Bond ETF,"A1,A2,A3",no_ticker,no_ticker,False,,,no usable prices (no ticker / no Yahoo data)
+S000031099,,Global X MSCI Next Emerging & Frontier ETF,"A1,A2,A3",no_ticker,no_ticker,False,,,no usable prices (no ticker / no Yahoo data)
+S000031216,,AdvisorShares FolioBeyond Smart Core Bond ETF,"A1,A2,A3",no_ticker,no_ticker,False,,,no usable prices (no ticker / no Yahoo data)
+S000031502,,TOPS Conservative ETF Portfolio,"A1,A2,A3",no_ticker,no_ticker,False,,,no usable prices (no ticker / no Yahoo data)
+S000031505,,TOPS Growth ETF Portfolio,A1,no_ticker,no_ticker,False,,,no usable prices (no ticker / no Yahoo data)
+S000031506,,TOPS Aggressive Growth ETF Portfolio,"A2,A3",no_ticker,no_ticker,False,,,no usable prices (no ticker / no Yahoo data)
+S000031869,,LVIP Vanguard Domestic Equity ETF Fund,"A1,A2,A3,A4",no_ticker,no_ticker,False,,,no usable prices (no ticker / no Yahoo data)
+S000031870,,LVIP Vanguard International Equity ETF Fund,"A1,A2,A3",no_ticker,no_ticker,False,,,no usable prices (no ticker / no Yahoo data)
+S000031906,,iShares International Preferred Stock ETF,"A1,A2,A3,A4",no_ticker,no_ticker,False,,,no usable prices (no ticker / no Yahoo data)
+S000032486,,Global X Fertilizers/Potash ETF,"A1,A2,A3",no_ticker,no_ticker,False,,,no usable prices (no ticker / no Yahoo data)
+S000032652,,IQ U.S. Real Estate Small Cap ETF,"A1,A2,A3",no_ticker,no_ticker,False,,,no usable prices (no ticker / no Yahoo data)
+S000033894,,Global X MSCI Portugal ETF,"A1,A2,A3,A4",no_ticker,no_ticker,False,,,no usable prices (no ticker / no Yahoo data)
+S000033896,,Global X MSCI Nigeria ETF,"A1,A2,A3,A4",no_ticker,no_ticker,False,,,no usable prices (no ticker / no Yahoo data)
+S000034990,,VanEck Vectors Unconventional Oil & Gas ETF,"A1,A2,A3",no_ticker,no_ticker,False,,,no usable prices (no ticker / no Yahoo data)
+S000038223,,ETFMG Prime Junior Silver ETF,"A1,A2,A3",no_ticker,no_ticker,False,,,no usable prices (no ticker / no Yahoo data)
+S000038247,,AdvisorShares Newfleet Multi-Sector Income ETF,"A1,A2,A3,A4",no_ticker,no_ticker,False,,,no usable prices (no ticker / no Yahoo data)
+S000038289,,HIGHLAND/IBOXX SENIOR LOAN ETF,"A1,A2,A3,A4",no_ticker,no_ticker,False,,,no usable prices (no ticker / no Yahoo data)
+S000039662,,iShares iBonds Mar 2020 Term Corporate ex-Financials ETF,"A1,A2,A3",no_ticker,no_ticker,False,,,no usable prices (no ticker / no Yahoo data)
+S000039663,,iShares iBonds Mar 2023 Term Corporate ex-Financials ETF,"A1,A2,A3,A4",no_ticker,no_ticker,False,,,no usable prices (no ticker / no Yahoo data)
+S000039806,,AdvisorShares Sage Core Reserves ETF,"A1,A2,A3,A4",no_ticker,no_ticker,False,,,no usable prices (no ticker / no Yahoo data)
+S000040073,,SPDR MFS Systematic Core Equity ETF,"A1,A2,A3",no_ticker,no_ticker,False,,,no usable prices (no ticker / no Yahoo data)
+S000040075,,SPDR MFS Systematic Value Equity ETF,"A1,A2,A3",no_ticker,no_ticker,False,,,no usable prices (no ticker / no Yahoo data)
+S000040346,,iShares iBonds Mar 2020 Term Corporate ETF,"A1,A2,A3,A4",no_ticker,no_ticker,False,,,no usable prices (no ticker / no Yahoo data)
+S000040347,,iShares iBonds Mar 2023 Term Corporate ETF,"A1,A2,A3",no_ticker,no_ticker,False,,,no usable prices (no ticker / no Yahoo data)
+S000041203,,KraneShares CICC China Leaders 100 Index ETF,"A1,A2,A3,A4",no_ticker,no_ticker,False,,,no usable prices (no ticker / no Yahoo data)
+S000043772,,JPMorgan Diversified Return Global Equity ETF,"A1,A2,A3",no_ticker,no_ticker,False,,,no usable prices (no ticker / no Yahoo data)
+S000044146,,iShares Interest Rate Hedged Emerging Markets Bond ETF,"A1,A2,A3",no_ticker,no_ticker,False,,,no usable prices (no ticker / no Yahoo data)
+S000044301,,iShares iBonds Sep 2020 Term Muni Bond ETF,"A1,A2,A3,A4",no_ticker,no_ticker,False,,,no usable prices (no ticker / no Yahoo data)
+S000044482,,KraneShares E Fund China Commercial Paper ETF,"A1,A2,A3,A4",no_ticker,no_ticker,False,,,no usable prices (no ticker / no Yahoo data)
+S000045088,,iShares Edge MSCI Min Vol Europe ETF,"A1,A2,A3",no_ticker,no_ticker,False,,,no usable prices (no ticker / no Yahoo data)
+S000045089,,iShares Edge MSCI Min Vol Japan ETF,"A1,A2,A3",no_ticker,no_ticker,False,,,no usable prices (no ticker / no Yahoo data)
+S000045356,,BlackRock 60/40 Target Allocation ETF V.I. Fund,"A1,A2,A3",no_ticker,no_ticker,False,,,no usable prices (no ticker / no Yahoo data)
+S000045445,,SPDR EURO STOXX Small Cap ETF,"A1,A2,A3,A4",no_ticker,no_ticker,False,,,no usable prices (no ticker / no Yahoo data)
+S000045601,,SPDR Solactive Japan ETF,"A1,A3",no_ticker,no_ticker,False,,,no usable prices (no ticker / no Yahoo data)
+S000045833,,AdvisorShares Pacific Asset Enhanced Floating Rate ETF,"A1,A2,A3,A4",no_ticker,no_ticker,False,,,no usable prices (no ticker / no Yahoo data)
+S000046307,,PortfolioPlus S&P 500 (R) ETF,"A2,A3",no_ticker,no_ticker,False,,,no usable prices (no ticker / no Yahoo data)
+S000046309,,PortfolioPlus S&P (R) Small Cap ETF,"A1,A2,A3,A4",no_ticker,no_ticker,False,,,no usable prices (no ticker / no Yahoo data)
+S000047423,,iShares iBonds Dec 2020 Term Corporate ETF,"A1,A2,A3",no_ticker,no_ticker,False,,,no usable prices (no ticker / no Yahoo data)
+S000047480,,ETFMG Prime Cyber Security ETF,"A1,A2,A3",no_ticker,no_ticker,False,,,no usable prices (no ticker / no Yahoo data)
+S000047585,,Hartford Multifactor REIT ETF,"A1,A2,A3",no_ticker,no_ticker,False,,,no usable prices (no ticker / no Yahoo data)
+S000048056,,SPDR S&P 500(R) Buyback ETF,"A1,A2,A3",no_ticker,no_ticker,False,,,no usable prices (no ticker / no Yahoo data)
+S000048147,,iShares iBonds Dec 2021 Term Muni Bond ETF,"A1,A2,A3,A4",no_ticker,no_ticker,False,,,no usable prices (no ticker / no Yahoo data)
+S000048148,,iShares iBonds Dec 2019 Term Corporate ETF,"A1,A2,A3",no_ticker,no_ticker,False,,,no usable prices (no ticker / no Yahoo data)
+S000048149,,iShares iBonds Dec 2021 Term Corporate ETF,"A1,A2,A3",no_ticker,no_ticker,False,,,no usable prices (no ticker / no Yahoo data)
+S000048150,,iShares iBonds Dec 2022 Term Corporate ETF,"A1,A2,A3",no_ticker,no_ticker,False,,,no usable prices (no ticker / no Yahoo data)
+S000048151,,iShares iBonds Dec 2023 Term Corporate ETF,"A1,A2,A3",no_ticker,no_ticker,False,,,no usable prices (no ticker / no Yahoo data)
+S000049023,,iShares iBonds Dec 2022 Term Muni Bond ETF,"A1,A2,A3,A4",no_ticker,no_ticker,False,,,no usable prices (no ticker / no Yahoo data)
+S000049484,,Global X Scientific Beta Europe ETF,"A1,A2,A3",no_ticker,no_ticker,False,,,no usable prices (no ticker / no Yahoo data)
+S000049485,,Global X Scientific Beta Japan ETF,"A1,A2,A3",no_ticker,no_ticker,False,,,no usable prices (no ticker / no Yahoo data)
+S000049486,,Global X Scientific Beta Asia ex-Japan ETF,"A1,A2,A3,A4",no_ticker,no_ticker,False,,,no usable prices (no ticker / no Yahoo data)
+S000049906,,VictoryShares Emerging Market Volatility WTD ETF,"A1,A2,A3",no_ticker,no_ticker,False,,,no usable prices (no ticker / no Yahoo data)
+S000049910,,VictoryShares Emerging Market High Div Vol Wtd ETF,"A1,A2,A3,A4",no_ticker,no_ticker,False,,,no usable prices (no ticker / no Yahoo data)
+S000050191,,ETFMG Prime Mobile Payments ETF,"A1,A2,A3,A4",no_ticker,no_ticker,False,,,no usable prices (no ticker / no Yahoo data)
+S000050351,,IQ Leaders GTAA Tracker ETF,"A1,A2,A3",no_ticker,no_ticker,False,,,no usable prices (no ticker / no Yahoo data)
+S000050721,,iShares Currency Hedged JPX-Nikkei 400 ETF,"A1,A2,A3,A4",no_ticker,no_ticker,False,,,no usable prices (no ticker / no Yahoo data)
+S000051158,,Invesco FTSE International Low Beta Equal Weight ETF,"A1,A2,A3",no_ticker,no_ticker,False,,,no usable prices (no ticker / no Yahoo data)
+S000051172,,ETFMG Alternative Harvest ETF,"A1,A2,A3,A4",no_ticker,no_ticker,False,,,no usable prices (no ticker / no Yahoo data)
+S000052474,,John Hancock Multifactor Consumer Staples ETF,"A1,A2,A3",no_ticker,no_ticker,False,,,no usable prices (no ticker / no Yahoo data)
+S000052477,,John Hancock Multifactor Materials ETF,A1,no_ticker,no_ticker,False,,,no usable prices (no ticker / no Yahoo data)
+S000052478,,John Hancock Multifactor Utilities ETF,A4,no_ticker,no_ticker,False,,,no usable prices (no ticker / no Yahoo data)
+S000052735,,First Trust RiverFront Dynamic Asia Pacific ETF,"A1,A2,A3",no_ticker,no_ticker,False,,,no usable prices (no ticker / no Yahoo data)
+S000052985,,JPMorgan Diversified Alternatives ETF,"A1,A2,A3",no_ticker,no_ticker,False,,,no usable prices (no ticker / no Yahoo data)
+S000053021,,ETFMG Drone Economy Strategy ETF,"A1,A2,A3",no_ticker,no_ticker,False,,,no usable prices (no ticker / no Yahoo data)
+S000053022,,ETFMG Video Game Tech ETF,"A1,A2,A3",no_ticker,no_ticker,False,,,no usable prices (no ticker / no Yahoo data)
+S000053038,,SPDR Dorsey Wright Fixed Income Allocation ETF,"A1,A2,A3,A4",no_ticker,no_ticker,False,,,no usable prices (no ticker / no Yahoo data)
+S000053201,,LVIP BlackRock Global Growth ETF Allocation Managed Risk Fund,"A2,A3",no_ticker,no_ticker,False,,,no usable prices (no ticker / no Yahoo data)
+S000053203,,LVIP BlackRock U.S. Growth ETF Allocation Managed Risk Fund,"A1,A4",no_ticker,no_ticker,False,,,no usable prices (no ticker / no Yahoo data)
+S000053430,,AdvisorShares Cornerstone Small Cap ETF,"A1,A2,A3",no_ticker,no_ticker,False,,,no usable prices (no ticker / no Yahoo data)
+S000053510,,IQ Enhanced Core Bond U.S. ETF,A1,no_ticker,no_ticker,False,,,no usable prices (no ticker / no Yahoo data)
+S000053511,,IQ Enhanced Core Plus Bond U.S. ETF,"A2,A3",no_ticker,no_ticker,False,,,no usable prices (no ticker / no Yahoo data)
+S000053776,,Franklin Liberty International Opportunities ETF,"A1,A2,A3,A4",no_ticker,no_ticker,False,,,no usable prices (no ticker / no Yahoo data)
+S000053955,,Natixis Seeyond International Minimum Volatility ETF,"A1,A2,A3",no_ticker,no_ticker,False,,,no usable prices (no ticker / no Yahoo data)
+S000054082,,The Long-Term Care ETF,"A1,A2,A3,A4",no_ticker,no_ticker,False,,,no usable prices (no ticker / no Yahoo data)
+S000054083,,The Obesity ETF,"A1,A2,A3,A4",no_ticker,no_ticker,False,,,no usable prices (no ticker / no Yahoo data)
+S000054084,,The Organics ETF,"A1,A2,A3,A4",no_ticker,no_ticker,False,,,no usable prices (no ticker / no Yahoo data)
+S000054129,,SPDR S&P Technology Hardware ETF,"A1,A2,A3,A4",no_ticker,no_ticker,False,,,no usable prices (no ticker / no Yahoo data)
+S000054538,,JPMorgan Event Driven ETF,"A1,A2,A3",no_ticker,no_ticker,False,,,no usable prices (no ticker / no Yahoo data)
+S000054611,,Principal Healthcare Innovators Index ETF,"A1,A2,A3",no_ticker,no_ticker,False,,,no usable prices (no ticker / no Yahoo data)
+S000054612,,Principal Millennials Index ETF,"A1,A2,A3,A4",no_ticker,no_ticker,False,,,no usable prices (no ticker / no Yahoo data)
+S000054724,,iShares iBonds Dec 2023 Term Muni Bond ETF,"A1,A2,A3,A4",no_ticker,no_ticker,False,,,no usable prices (no ticker / no Yahoo data)
+S000055511,,Legg Mason Emerging Markets Low Volatility High Dividend ETF,"A1,A2,A3",no_ticker,no_ticker,False,,,no usable prices (no ticker / no Yahoo data)
+S000055540,,Invesco S&P International Developed High Dividend Low Volatility ETF,"A1,A2,A3",no_ticker,no_ticker,False,,,no usable prices (no ticker / no Yahoo data)
+S000056030,,IQ S&P High Yield Low Volatility Bond ETF,"A1,A2,A3",no_ticker,no_ticker,False,,,no usable prices (no ticker / no Yahoo data)
+S000056347,,Invesco Conservative Multi-Asset Allocation ETF,"A1,A2,A3",no_ticker,no_ticker,False,,,no usable prices (no ticker / no Yahoo data)
+S000056348,,Invesco Moderately Conservative Multi-Asset Allocation ETF,A4,no_ticker,no_ticker,False,,,no usable prices (no ticker / no Yahoo data)
+S000056350,,Invesco Growth Multi-Asset Allocation ETF,"A1,A2,A3",no_ticker,no_ticker,False,,,no usable prices (no ticker / no Yahoo data)
+S000056813,,Hartford Multifactor Low Volatility US Equity ETF,"A1,A2,A3",no_ticker,no_ticker,False,,,no usable prices (no ticker / no Yahoo data)
+S000057207,,ClearBridge All Cap Growth ETF,"A1,A2,A3",no_ticker,no_ticker,False,,,no usable prices (no ticker / no Yahoo data)
+S000057625,,Principal Active Global Dividend Income ETF,"A1,A2,A3,A4",no_ticker,no_ticker,False,,,no usable prices (no ticker / no Yahoo data)
+S000057680,,IQ Chaikin U.S. Large Cap ETF,"A1,A2,A3",no_ticker,no_ticker,False,,,no usable prices (no ticker / no Yahoo data)
+S000057681,,IQ Chaikin U.S. Small Cap ETF,"A1,A2,A3",no_ticker,no_ticker,False,,,no usable prices (no ticker / no Yahoo data)
+S000057757,,DeltaShares(R) S&P 600 Managed Risk ETF,"A1,A2,A3",no_ticker,no_ticker,False,,,no usable prices (no ticker / no Yahoo data)
+S000057759,,DeltaShares(R) S&P EM 100 & Managed Risk ETF,"A1,A2,A3",no_ticker,no_ticker,False,,,no usable prices (no ticker / no Yahoo data)
+S000058038,,Virtus Glovista Emerging Markets ETF,"A1,A2,A3",no_ticker,no_ticker,False,,,no usable prices (no ticker / no Yahoo data)
+S000058058,,AdvisorShares New Tech and Media ETF,"A1,A2,A3",no_ticker,no_ticker,False,,,no usable prices (no ticker / no Yahoo data)
+S000058144,,Developed International Equity Select ETF,"A1,A2,A3,A4",no_ticker,no_ticker,False,,,no usable prices (no ticker / no Yahoo data)
+S000058302,,iShares Russell 1000 Pure U.S. Revenue ETF,"A1,A2,A3",no_ticker,no_ticker,False,,,no usable prices (no ticker / no Yahoo data)
+S000058493,,JNL/Vanguard Moderate ETF Allocation Fund,"A1,A2,A3",no_ticker,no_ticker,False,,,no usable prices (no ticker / no Yahoo data)
+S000059179,,Principal Contrarian Value Index ETF,"A1,A2,A3",no_ticker,no_ticker,False,,,no usable prices (no ticker / no Yahoo data)
+S000059182,,Principal Sustainable Momentum Index ETF,"A1,A2,A3",no_ticker,no_ticker,False,,,no usable prices (no ticker / no Yahoo data)
+S000059243,,AAM S&P Emerging Markets High Dividend Value ETF,"A1,A2,A3,A4",no_ticker,no_ticker,False,,,no usable prices (no ticker / no Yahoo data)
+S000059311,,JPMorgan U.S. Dividend ETF,"A1,A2,A3",no_ticker,no_ticker,False,,,no usable prices (no ticker / no Yahoo data)
+S000059312,,JPMorgan U.S. Minimum Volatility ETF,"A1,A2,A3",no_ticker,no_ticker,False,,,no usable prices (no ticker / no Yahoo data)
+S000059510,,Franklin FTSE France ETF,"A1,A2,A3",no_ticker,no_ticker,False,,,no usable prices (no ticker / no Yahoo data)
+S000059513,,Franklin FTSE Italy ETF,"A1,A2,A3,A4",no_ticker,no_ticker,False,,,no usable prices (no ticker / no Yahoo data)
+S000060082,,Natixis Loomis Sayles Short Duration Income ETF,"A1,A2,A3,A4",no_ticker,no_ticker,False,,,no usable prices (no ticker / no Yahoo data)
+S000060801,,Invesco BRIC ETF,"A1,A2,A3",no_ticker,no_ticker,False,,,no usable prices (no ticker / no Yahoo data)
+S000060803,,Invesco Insider Sentiment ETF,"A1,A2,A3",no_ticker,no_ticker,False,,,no usable prices (no ticker / no Yahoo data)
+S000060817,,Invesco MSCI Emerging Markets Equal Country Weight ETF,"A1,A2,A3",no_ticker,no_ticker,False,,,no usable prices (no ticker / no Yahoo data)
+S000060823,,Invesco S&P Global Dividend Opportunities Index ETF,"A1,A2,A3,A4",no_ticker,no_ticker,False,,,no usable prices (no ticker / no Yahoo data)
+S000060826,,Invesco China Real Estate ETF,"A1,A2,A3",no_ticker,no_ticker,False,,,no usable prices (no ticker / no Yahoo data)
+S000060827,,Invesco China Small Cap ETF,"A1,A2,A3,A4",no_ticker,no_ticker,False,,,no usable prices (no ticker / no Yahoo data)
+S000060829,,Invesco Frontier Markets ETF,"A1,A2,A3,A4",no_ticker,no_ticker,False,,,no usable prices (no ticker / no Yahoo data)
+S000061124,,PortfolioPlus Emerging Markets ETF,"A1,A2,A3,A4",no_ticker,no_ticker,False,,,no usable prices (no ticker / no Yahoo data)
+S000061125,,PortfolioPlus Developed Markets ETF,"A1,A2,A3,A4",no_ticker,no_ticker,False,,,no usable prices (no ticker / no Yahoo data)
+S000061161,,iShares Gold Strategy ETF,"A1,A2,A3",no_ticker,no_ticker,False,,,no usable prices (no ticker / no Yahoo data)
+S000061164,,KraneShares Emerging Markets Healthcare Index ETF,"A1,A2,A3",no_ticker,no_ticker,False,,,no usable prices (no ticker / no Yahoo data)
+S000061257,,iShares Evolved U.S. Healthcare Staples ETF,"A1,A2,A3",no_ticker,no_ticker,False,,,no usable prices (no ticker / no Yahoo data)
+S000061258,,iShares Evolved U.S. Innovative Healthcare ETF,"A1,A2,A3",no_ticker,no_ticker,False,,,no usable prices (no ticker / no Yahoo data)
+S000061569,,Pacer Benchmark Retail Real Estate SCTR ETF,"A1,A2,A3,A4",no_ticker,no_ticker,False,,,no usable prices (no ticker / no Yahoo data)
+S000061620,,Pacer Military Times Best Employers ETF,"A1,A2,A3",no_ticker,no_ticker,False,,,no usable prices (no ticker / no Yahoo data)
+S000062011,,IQ 500 International ETF,"A1,A3",no_ticker,no_ticker,False,,,no usable prices (no ticker / no Yahoo data)
+S000062083,,AdvisorShares Dorsey Wright Micro-Cap ETF,"A1,A2,A3,A4",no_ticker,no_ticker,False,,,no usable prices (no ticker / no Yahoo data)
+S000062667,,NVIT iShares Global Equity ETF Fund,"A1,A2,A3",no_ticker,no_ticker,False,,,no usable prices (no ticker / no Yahoo data)
+S000062668,,NVIT iShares Fixed Income ETF Fund,"A1,A2,A3",no_ticker,no_ticker,False,,,no usable prices (no ticker / no Yahoo data)
+S000062990,,VanEck Vectors Municipal Allocation ETF,"A1,A2,A3,A4",no_ticker,no_ticker,False,,,no usable prices (no ticker / no Yahoo data)
+S000063033,,Franklin FTSE South Africa ETF,"A1,A2,A3",no_ticker,no_ticker,False,,,no usable prices (no ticker / no Yahoo data)
+S000063481,,AAM S&P Developed Markets High Dividend Value ETF,"A1,A2,A3",no_ticker,no_ticker,False,,,no usable prices (no ticker / no Yahoo data)
+S000063549,,Global X MSCI China Large-Cap 50 ETF,A4,no_ticker,no_ticker,False,,,no usable prices (no ticker / no Yahoo data)
+S000063550,,Global X MSCI China Consumer Staples ETF,"A1,A2,A3,A4",no_ticker,no_ticker,False,,,no usable prices (no ticker / no Yahoo data)
+S000063552,,Global X MSCI China Information Technology ETF,"A1,A2,A3",no_ticker,no_ticker,False,,,no usable prices (no ticker / no Yahoo data)
+S000063553,,Global X MSCI China Real Estate ETF,"A1,A2,A3,A4",no_ticker,no_ticker,False,,,no usable prices (no ticker / no Yahoo data)
+S000063554,,Global X MSCI China Utilities ETF,"A1,A2,A3",no_ticker,no_ticker,False,,,no usable prices (no ticker / no Yahoo data)
+S000063742,,IQ Short Duration Enhanced Core Bond U.S. ETF,"A1,A2,A3,A4",no_ticker,no_ticker,False,,,no usable prices (no ticker / no Yahoo data)
+S000063923,,Direxion Russell 1000(R) Value Over Growth ETF,"A1,A2,A3,A4",no_ticker,no_ticker,False,,,no usable prices (no ticker / no Yahoo data)
+S000063924,,Direxion Russell 1000(R) Growth Over Value ETF,"A1,A2,A3,A4",no_ticker,no_ticker,False,,,no usable prices (no ticker / no Yahoo data)
+S000063925,,Direxion Russell Large Over Small Cap ETF,"A1,A2,A4",no_ticker,no_ticker,False,,,no usable prices (no ticker / no Yahoo data)
+S000063926,,Direxion Russell Small Over Large Cap ETF,"A1,A2,A3",no_ticker,no_ticker,False,,,no usable prices (no ticker / no Yahoo data)
+S000063928,,Direxion MSCI Defensives Over Cyclicals ETF,"A1,A2,A3",no_ticker,no_ticker,False,,,no usable prices (no ticker / no Yahoo data)
+S000063929,,Direxion MSCI Emerging Over Developed Markets ETF,"A1,A2,A3,A4",no_ticker,no_ticker,False,,,no usable prices (no ticker / no Yahoo data)
+S000063930,,Direxion MSCI Developed Over Emerging Markets ETF,"A1,A2,A3,A4",no_ticker,no_ticker,False,,,no usable prices (no ticker / no Yahoo data)
+S000064198,,Direxion FTSE Russell International Over US ETF,"A1,A2,A3,A4",no_ticker,no_ticker,False,,,no usable prices (no ticker / no Yahoo data)
+S000064199,,Direxion FTSE Russell US Over International ETF,A3,no_ticker,no_ticker,False,,,no usable prices (no ticker / no Yahoo data)
+S000064209,,Western Asset Short Duration Income ETF,"A1,A2,A3,A4",no_ticker,no_ticker,False,,,no usable prices (no ticker / no Yahoo data)
+S000064589,,Invesco Emerging Markets Revenue ETF,"A1,A2,A3",no_ticker,no_ticker,False,,,no usable prices (no ticker / no Yahoo data)
+S000064598,,Invesco Emerging Markets Ultra Dividend Revenue ETF,"A1,A2,A3",no_ticker,no_ticker,False,,,no usable prices (no ticker / no Yahoo data)
+S000064601,,Invesco International Revenue ETF,A2,no_ticker,no_ticker,False,,,no usable prices (no ticker / no Yahoo data)
+S000064602,,Invesco International Ultra Dividend Revenue ETF,"A1,A2,A3",no_ticker,no_ticker,False,,,no usable prices (no ticker / no Yahoo data)
+S000065179,,Principal Ultra-Short Active Income ETF,"A1,A2,A3,A4",no_ticker,no_ticker,False,,,no usable prices (no ticker / no Yahoo data)
+S000065337,,iShares iBonds 2021 Term High Yield and Income ETF,"A1,A2,A3",no_ticker,no_ticker,False,,,no usable prices (no ticker / no Yahoo data)
+S000065339,,iShares iBonds 2022 Term High Yield and Income ETF,"A1,A2,A3,A4",no_ticker,no_ticker,False,,,no usable prices (no ticker / no Yahoo data)
+S000065341,,iShares iBonds 2023 Term High Yield and Income ETF,"A1,A2,A3",no_ticker,no_ticker,False,,,no usable prices (no ticker / no Yahoo data)
+S000065416,,iShares Edge MSCI Multifactor USA Mid-Cap ETF,"A1,A2,A3",no_ticker,no_ticker,False,,,no usable prices (no ticker / no Yahoo data)
+S000065596,,KFA Large Cap Quality Dividend Index ETF,"A1,A2,A3",no_ticker,no_ticker,False,,,no usable prices (no ticker / no Yahoo data)
+S000065597,,KFA Small Cap Quality Dividend Index ETF,"A1,A2,A3,A4",no_ticker,no_ticker,False,,,no usable prices (no ticker / no Yahoo data)
+S000065972,,Principal International Multi-Factor Core Index ETF,"A2,A3",no_ticker,no_ticker,False,,,no usable prices (no ticker / no Yahoo data)
+S000065973,,Principal U.S. Large-Cap Multi-Factor Core Index ETF,"A1,A2,A3",no_ticker,no_ticker,False,,,no usable prices (no ticker / no Yahoo data)
+S000065974,,Principal U.S. Small-MidCap Multi-Factor Core Index ETF,"A1,A2,A3",no_ticker,no_ticker,False,,,no usable prices (no ticker / no Yahoo data)
+S000066048,,IQ Ultra Short Duration ETF,"A1,A2,A3,A4",no_ticker,no_ticker,False,,,no usable prices (no ticker / no Yahoo data)
+SCHO,SCHO,Schwab Short-Term U.S. Treasury ETF,"A1,A2,B1,B2,B3",full,full,True,2026-11-18,0.15452356777335718,
+SCHP,SCHP,Schwab U.S. TIPS ETF,A4,full,full,True,2026-11-18,0.119779268702912,
+SCHR,SCHR,Schwab Intermediate-Term U.S. Treasury ETF,"A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.119286157668816,
+SCHZ,SCHZ,Schwab U.S. Aggregate Bond ETF,"B1,B2,B3",full,full,True,2026-11-18,0.13427654149980484,
+SCZ,SCZ,iShares MSCI EAFE Small-Cap ETF,A4,full,full,True,2026-11-18,0.5866428584599694,
+SDEM,SDEM,Global X MSCI SuperDividend Emerging Markets ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.689252462203618,
+SDIV,SDIV,Global X SuperDividend ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.3000133816653643,
+SDVY,SDVY,First Trust SMID Cap Rising Dividend Achievers ETF,"A1,A2,A3,B1,B2,B3,B4",full,full,True,2026-11-18,0.7071852933253076,
+SDY,SDY,SPDR(R) S&P(R) Dividend ETF,"A1,A2,A3",full,full,True,2026-11-18,0.41988616978944626,
+SEIX,SEIX,Virtus Seix Senior Loan ETF,"A1,A2,A3,A4,B1,B2,B3,B4",full,full,True,2026-11-18,0.32968602529208035,
+SFBPX,SFBPX,Great-West SecureFoundation Balanced ETF Fund,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.4824738773438746,
+SHE,SHE,SPDR SSGA Gender Diversity Index ETF,"A1,A2,A3",full,full,True,2026-11-18,0.9645277333174047,
+SHM,SHM,SPDR(R) Nuveen Bloomberg Barclays Short Term Municipal Bond ETF,"A1,A2,A3,A4,B1,B2,B3,B4",full,full,True,2026-11-18,0.09013820893718605,
+SHRY,SHRY,Large Cap US Equity Select ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.6926290139162743,
+SHYD,SHYD,VanEck Vectors Short High-Yield Municipal Index ETF,"A1,A2,A3,A4,B1,B2,B3,B4",full,full,True,2026-11-18,0.14100377159072242,
+SHYG,SHYG,iShares 0-5 Year High Yield Corporate Bond ETF,"A1,B1,B2,B3",full,full,True,2026-11-18,0.3008303972097537,
+SIL,SIL,Global X Silver Miners ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,1.4701956872803268,
+SIMS,SIMS,SPDR S&P Kensho Intelligent Structures ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.37115197270737776,
+SJNK,SJNK,SPDR Bloomberg Barclays Short Term High Yield Bond ETF,"A2,A3,B4",full,full,True,2026-11-18,0.3039616515570094,
+SKOR,SKOR,FlexShares Credit-Scored US Corporate Bond Index Fund,"A1,A2,A3,B1,B2,B3,B4",full,full,True,2026-11-18,0.20656551317529392,
+SKYY,SKYY,First Trust Cloud Computing ETF,"A1,A2,A3",full,full,True,2026-11-18,1.5473007888431,
+SLQD,SLQD,iShares 0-5 Year Investment Grade Corporate Bond ETF,"A1,A2,A3,A4,B1,B2,B3",full,full,True,2026-11-18,0.19771526265991102,
+SLX,SLX,VanEck Vectors Steel ETF,"A1,A2,A3,A4,B1,B2,B3",full,full,True,2026-11-18,0.7281946079966346,
+SLYV,SLYV,SPDR(R) S & P 600 Small Cap Value ETF,A1,full,full,True,2026-11-18,0.5209605778599717,
+SMB,SMB,VanEck Vectors AMT-Free Short Municipal Index ETF,"A1,A2,A3,A4,B1,B2,B3,B4",full,full,True,2026-11-18,0.11154780675639109,
+SMH,SMH,VanEck Vectors Semiconductor ETF,"B1,B2,B3",full,full,True,2026-11-18,3.5905574312132735,
+SMLF,SMLF,iShares Edge MSCI Multifactor USA Small-Cap ETF,"A1,A2,A3",full,full,True,2026-11-18,0.7536414780340073,
+SMLV,SMLV,SPDR SSGA US Small Cap Low Volatility Index ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.5909794658338956,
+SMMD,SMMD,iShares Russell 2500 ETF,"A1,A2,A3,B1,B2",full,full,True,2026-11-18,0.6699566703979467,
+SMMU,SMMU,PIMCO Short Term Municipal Bond Active Exchange-Traded Fund,"A1,A2,A3,A4,B1,B2,B3,B4",full,full,True,2026-11-18,0.13414001815222254,
+SMMV,SMMV,iShares Edge MSCI Min Vol USA Small-Cap ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.44318725327043285,
+SMOG,SMOG,VanEck Vectors Low Carbon Energy ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.17320821317400936,
+SOCL,SOCL,Global X Social Media ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.28482485769660504,
+SPAB,SPAB,SPDR Portfolio Aggregate Bond ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.13444554596413139,
+SPBO,SPBO,SPDR Portfolio Corporate Bond ETF,"A1,A2,A3,B1,B2,B3,B4",full,full,True,2026-11-18,0.1861986216754301,
+SPDV,SPDV,AAM S&P 500 High Dividend Value ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.6229141516690648,
+SPEM,SPEM,SPDR Portfolio Emerging Markets ETF,"A1,A2,A3",full,full,True,2026-11-18,0.5634448028614292,
+SPEU,SPEU,SPDR(R) Portfolio Europe ETF,"B1,B2,B3",full,full,True,2026-11-18,0.7321583699645771,
+SPFF,SPFF,Global X SuperIncome Preferred ETF,"A1,A2,A3,B1,B2,B3,B4",full,full,True,2026-11-18,0.1571410901098793,
+SPGM,SPGM,SPDR(R) Portfolio MSCI Global Stock Market ETF,"A1,A2,A3,B1,B3",full,full,True,2026-11-18,0.8815698080087764,
+SPGP,SPGP,Invesco S&P 500 GARP ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.5672117768379421,
+SPHQ,SPHQ,Invesco S&P 500 Quality ETF,"A1,A2,A3",full,full,True,2026-11-18,0.9429898320988919,
+SPHY,SPHY,SPDR Portfolio High Yield Bond ETF,"A2,A3,B1,B2,B3,B4",full,full,True,2026-11-18,0.332691392806983,
+SPIB,SPIB,SPDR Portfolio Intermediate Term Corporate Bond ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.2021832987252301,
+SPIP,SPIP,SPDR(R) Portfolio TIPS ETF,B1,full,full,True,2026-11-18,0.11216592525480995,
+SPLB,SPLB,SPDR Portfolio Long Term Corporate Bond ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.12225858676234358,
+SPMB,SPMB,SPDR(R) Portfolio Mortgage Backed Bond ETF,"A1,A2,A3,A4,B1,B2,B3,B4",full,full,True,2026-11-18,0.14257680332890454,
+SPSB,SPSB,SPDR Portfolio Short Term Corporate Bond ETF,"A1,A2,A3,B1,B2,B3,B4",full,full,True,2026-11-18,0.19595140471539008,
+SPSM,SPSM,SPDR(R) Portfolio Small Cap ETF,A1,full,full,True,2026-11-18,0.5472169275960468,
+SPTI,SPTI,SPDR(R) Portfolio Intermediate Term Treasury ETF,A1,full,full,True,2026-11-18,0.11959068841579024,
+SPTL,SPTL,SPDR Portfolio Long Term Treasury ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,-0.020234258387255344,
+SPTS,SPTS,SPDR(R) Portfolio Short Term Treasury ETF,"A3,B1,B2,B3",full,full,True,2026-11-18,0.15575352226350225,
+SPUU,SPUU,Direxion Daily S&P 500 Bull 2X Shares,A1,full,full,True,2026-11-18,1.9527209579369273,
+SPVM,SPVM,Invesco S&P 500 Value with Momentum ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.6799414946926645,
+SPYD,SPYD,SPDR Portfolio S&P 500 High Dividend ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.46446922358301257,
+SPYX,SPYX,SPDR S&P 500 Fossil Fuel Reserves Free ETF,A4,full,full,True,2026-11-18,1.0084669504524877,
+SQLV,SQLV,Legg Mason Small-Cap Quality Value ETF,"A1,A2,A3,B1,B2,B3,B4",full,full,True,2026-11-18,0.5675111363091658,
+SRET,SRET,Global X SuperDividend REIT ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.22652298506648338,
+SRLN,SRLN,SPDR Blackstone / GSO Senior Loan ETF,"A1,A2,A3,B1,B2,B3,B4",full,full,True,2026-11-18,0.3314456174045399,
+SRVR,SRVR,Pacer Benchmark Data & Infrastructure Real Estate SCTR ETF,"A1,A2,A3,A4,B1,B2,B3",full,full,True,2026-11-18,0.054500076454625956,
+STIP,STIP,iShares 0-5 Year TIPS Bond ETF,"A1,A2,A3,B1,B2,B3,B4",full,full,True,2026-11-18,0.17985312411811116,
+STOT,STOT,SPDR DoubleLine Short Duration Total Return Tactical ETF,"A1,A2,A3,A4,B1,B2,B3,B4",full,full,True,2026-11-18,0.2011021735707781,
+STPZ,STPZ,PIMCO 1-5 Year U.S. TIPS Index Exchange-Traded Fund,"B1,B2,B3",full,full,True,2026-11-18,0.16521027329492877,
+SURE,SURE,AdvisorShares DoubleLine Value Equity ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.8396619024516303,
+SUSA,SUSA,iShares MSCI USA ESG Select ETF,"A1,A2,A3",full,full,True,2026-11-18,0.9053922549983897,
+SYSB,SYSB,iShares Edge U.S. Fixed Income Balanced Risk ETF,"A1,A2,A3,B1,B2,B3,B4",full,full,True,2026-11-18,0.2227433997274364,
+SZNE,SZNE,Pacer CFRA-Stovall Equal Weight Seasonal Rotation ETF,"A1,A2,A3",no_data,no_data,False,,,no usable prices (no ticker / no Yahoo data)
+TAOZ,TAOZ,Thornburg Value Fund,"A1,A2,A3,A4",no_data,partial_started_late,False,,,"first priced after the cutoff, not held"
+TDIV,TDIV,First Trust NASDAQ Technology Dividend Index Fund,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,1.4106806417861764,
+TDTF,TDTF,FlexShares iBoxx 5-Year Target Duration TIPS Index Fund,"B1,B2,B3",full,full,True,2026-11-18,0.13935953282485292,
+TDTT,TDTT,FlexShares iBoxx 3-Year Target Duration TIPS Index Fund,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.1656774432125696,
+TECL,TECL,Direxion Daily Technology Bull 3X Shares,"A1,A2,A3,A4",full,full,True,2026-11-18,5.127676440617322,
+TFGZ,TFGZ,Thornburg Core Growth Fund,"A1,A2,A3",no_data,partial_started_late,False,,,"first priced after the cutoff, not held"
+TFI,TFI,SPDR(R) Nuveen Bloomberg Barclays Municipal Bond ETF,"A1,A2,A3,A4,B1,B2,B3,B4",full,full,True,2026-11-18,0.07879386110199316,
+TFLO,TFLO,iShares Treasury Floating Rate Bond ETF,"A1,A2,A3,A4,B1,B2,B3,B4",full,full,True,2026-11-18,0.19451547217528464,
+TILT,TILT,FlexShares Morningstar US Market Factor Tilt Index Fund,"A1,A2,A3",full,full,True,2026-11-18,0.9071967056145109,
+TIP,TIP,iShares TIPS Bond ETF,"A1,A2,A3",full,full,True,2026-11-18,0.11367998481123065,
+TIPX,TIPX,SPDR Bloomberg Barclays 1-10 Year TIPS ETF,"B1,B2,B3",full,full,True,2026-11-18,0.1517087063803353,
+TIPZ,TIPZ,PIMCO Broad U.S. TIPS Index Exchange-Traded Fund,"A1,A2,A3,B2,B3",full,full,True,2026-11-18,0.10837761844246496,
+TLTD,TLTD,FlexShares Morningstar Developed Markets ex-US Factor Tilt Index Fund,"A1,A3",full,full,True,2026-11-18,0.8226580101523691,
+TLTE,TLTE,FlexShares Morningstar Emerging Markets Factor Tilt Index Fund,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.6219048198864288,
+TMF,TMF,Direxion Daily 20+ Year Treasury Bull 3X Shares,"A1,A2,A3,A4",full,full,True,2026-11-18,-0.5791817263709543,
+TOK,TOK,iShares MSCI Kokusai ETF,"B1,B2,B3",full,full,True,2026-11-18,0.9286999254091528,
+TOTL,TOTL,SPDR DoubleLine Total Return Tactical ETF,"A1,A2,A3,B1,B2,B3,B4",full,full,True,2026-11-18,0.1466792466483533,
+TPHD,TPHD,Timothy Plan High Dividend Stock ETF,"A1,A2,A3",full,full,True,2026-11-18,0.521957379443613,
+TPLC,TPLC,Timothy Plan US Large Cap Core ETF,"A1,A2,A3",full,full,True,2026-11-18,0.5540739467354201,
+TRND,TRND,Pacer Trendpilot Fund of Funds ETF,"A1,A2,A3,A4,B4",full,full,True,2026-11-18,0.4382765731499809,
+TRPA,TRPA,Hartford Short Duration ETF,"A1,A2,A3,B1,B2,B3,B4",full,full,True,2026-11-18,0.2595144677028358,
+TYD,TYD,Direxion Daily 7-10 Year Treasury Bull 3X Shares,"A1,A2,A3,A4,B1,B2,B3",full,full,True,2026-11-18,-0.21213911773131156,
+UBOT,UBOT,"Direxion Daily Robotics, Artificial Intelligence & Automation Index Bull 3x Shares","A1,A2,A3,A4",full,full,True,2026-11-18,0.3024494840534415,
+UDIV,UDIV,Franklin LibertyQ Global Dividend ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,1.082032769233296,
+UEVM,UEVM,VictoryShares USAA MSCI Emerging Markets Value Momentum Blend Index ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.6174286856030182,
+UITB,UITB,VictoryShares USAA Core Intermediate-Term Bond ETF,"A1,A2,A3,A4,B1,B2,B3",full,full,True,2026-11-18,0.1496752261453167,
+UIVM,UIVM,VictoryShares USAA MSCI International Value Momentum Blend Index ETF,"A1,A2,A3",full,full,True,2026-11-18,1.064022030711214,
+ULST,ULST,SPDR SSGA Ultra Short Term Bond ETF,"A1,A2,A3,B1,B2,B3,B4",full,full,True,2026-11-18,0.19567388596689295,
+ULVM,ULVM,VictoryShares USAA MSCI USA Value Momentum Blend Index ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.775775750219811,
+UPGD,UPGD,Invesco Raymond James SB-1 Equity ETF,"A1,A2,A3,A4,B1,B2,B3",full,full,True,2026-11-18,0.556311326340954,
+URA,URA,Global X Uranium ETF,"A1,A2,A3,A4,B1,B2,B3,B4",full,full,True,2026-11-18,0.6735639753965403,
+USHY,USHY,iShares Broad USD High Yield Corporate Bond ETF,"A1,A4,B1,B2,B3",full,full,True,2026-11-18,0.33280950434850176,
+USMC,USMC,Principal U.S. Mega-Cap Multi-Factor Index ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,1.0910040155182799,
+USMF,USMF,WisdomTree U.S. Multifactor Fund,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.37274925106147405,
+USPX,USPX,Franklin LibertyQ Global Equity ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,1.0117178769060087,
+USTB,USTB,VictoryShares USAA Core Short-Term Bond ETF,"A1,A2,A3,A4,B1,B2,B3,B4",full,full,True,2026-11-18,0.22970138145982122,
+USVM,USVM,VictoryShares USAA MSCI USA Small Cap Value Momentum Blend Index ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.7786212285251675,
+UTES,UTES,Virtus Reaves Utilities ETF,"B1,B2,B3",full,full,True,2026-11-18,0.7385561401308467,
+VBK,VBK,VANGUARD SMALL-CAP GROWTH INDEX FUND,"A1,A2,A3",full,full,True,2026-11-18,0.6164437299685566,
+VBR,VBR,VANGUARD SMALL-CAP VALUE INDEX FUND,"A1,A2,A3",full,full,True,2026-11-18,0.6413754581051256,
+VEGA,VEGA,AdvisorShares STAR Global Buy-Write ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.5319100775425971,
+VICE,VICE,AdvisorShares Vice ETF,"A1,A2,A3",no_data,no_data,False,,,no usable prices (no ticker / no Yahoo data)
+VIG,VIG,VANGUARD DIVIDEND APPRECIATION INDEX FUND,"A1,A2,A3",full,full,True,2026-11-18,0.7212613343462047,
+VIGI,VIGI,VANGUARD INTERNATIONAL DIVIDEND APPRECIATION INDEX FUND,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.4888337421944957,
+VLU,VLU,SPDR S&P 1500 Value Tilt ETF,"B1,B2,B3",full,full,True,2026-11-18,0.8632197894852769,
+VLUE,VLUE,iShares Edge MSCI USA Value Factor ETF,"A1,A2,A3",full,full,True,2026-11-18,1.174374114813912,
+VNLA,VNLA,Janus Henderson Short Duration Income ETF,"A1,A2,A3,B1,B2,B3,B4",full,full,True,2026-11-18,0.22084442030901053,
+VNM,VNM,VanEck Vectors Vietnam ETF,"A1,A2,A3,B1,B2,B3,B4",full,full,True,2026-11-18,0.48974187234831,
+VNQI,VNQI,VANGUARD GLOBAL EX-U.S. REAL ESTATE INDEX FUND,"B1,B2,B3",full,full,True,2026-11-18,0.18761935650023776,
+VOT,VOT,VANGUARD MID-CAP GROWTH INDEX FUND,"A1,A2,A3",full,full,True,2026-11-18,0.5968433493928651,
+VPC,VPC,Virtus Private Credit Strategy ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.03208743061882369,
+VPL,VPL,VANGUARD PACIFIC STOCK INDEX FUND,"A1,A2,A3",full,full,True,2026-11-18,0.7617256720861192,
+VRAI,VRAI,Virtus Real Asset Income ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.41198189114082395,
+VRIG,VRIG,Invesco Variable Rate Investment Grade ETF,"A1,A2,A3,A4,B1,B2,B3,B4",full,full,True,2026-11-18,0.2487436701353516,
+VSDA,VSDA,VictoryShares Dividend Accelerator ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.5181830907644676,
+VSHY,VSHY,Virtus Newfleet Dynamic Credit ETF,"A1,A2,A3,B1,B2,B3,B4",full,full,True,2026-11-18,0.33470088779248486,
+VSMV,VSMV,VictoryShares US Multi-Factor Min Vol Wtd ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.6795159093906691,
+VSS,VSS,VANGUARD FTSE ALL-WORLD EX-US SMALL-CAP INDEX FUND,"A1,A2,A3",full,full,True,2026-11-18,0.5445055255247364,
+VTEB,VTEB,VANGUARD TAX-EXEMPT BOND INDEX FUND,"A1,A2,A3,A4,B1,B2,B3",full,full,True,2026-11-18,0.10417004940002328,
+VTIP,VTIP,VANGUARD SHORT-TERM INFLATION-PROTECTED SECURITIES INDEX FUND,"B1,B2,B3",full,full,True,2026-11-18,0.1794185110760942,
+VTV,VTV,VANGUARD VALUE INDEX FUND,"A1,A2,A3",full,full,True,2026-11-18,0.7182376706791711,
+VWID,VWID,Virtus WMC Global Factor Opportunities ETF,"A1,A2,A3",no_data,no_data,False,,,no usable prices (no ticker / no Yahoo data)
+VWOB,VWOB,VANGUARD EMERGING MARKETS GOVERNMENT BOND INDEX FUND,"B1,B2,B3",full,full,True,2026-11-18,0.2985079586118877,
+VXF,VXF,VANGUARD EXTENDED MARKET INDEX FUND,"A2,A3",full,full,True,2026-11-18,0.7572307445988331,
+VYMI,VYMI,VANGUARD INTERNATIONAL HIGH DIVIDEND YIELD INDEX FUND,"A1,A2,B1,B2,B3",full,full,True,2026-11-18,0.9479827943715626,
+WBND,WBND,Western Asset Total Return ETF,"A1,A2,A3,A4",no_data,no_data,False,,,no usable prices (no ticker / no Yahoo data)
+WCLD,WCLD,WisdomTree Cloud Computing Fund,"A1,A2,A3,B1,B2,B3,B4",full,full,True,2026-11-18,0.6188197207985342,
+WDIV,WDIV,SPDR S&P Global Dividend ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.6515778430903885,
+WIP,WIP,SPDR(R) FTSE International Government Inflation-Protected Bond ETF,"A1,A2,A3,A4,B1,B2,B3,B4",full,full,True,2026-11-18,0.12071022610874049,
+WOOD,WOOD,iShares Global Timber & Forestry ETF,"A1,A2,A3,B1,B2,B3,B4",full,full,True,2026-11-18,-0.057229538058956586,
+WTRE,WTRE,WisdomTree Global ex-U.S. Real Estate Fund,"A1,A2,A3",full,full,True,2026-11-18,0.3905053525210487,
+WTV,WTV,WisdomTree U.S. Quality Shareholder Yield Fund,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.9563214070181425,
+XCEM,XCEM,Columbia EM Core ex-China ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.8340917831613379,
+XHB,XHB,SPDR(R) S&P(R) Homebuilders ETF,"B1,B2,B3",full,full,True,2026-11-18,0.7267274657263236,
+XHE,XHE,SPDR(R) S&P(R) Health Care Equipment ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.03443183038231501,
+XHS,XHS,SPDR(R) S&P(R) Health Care Services ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.6595810715277659,
+XITK,XITK,SPDR FactSet Innovative Technology ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.7482088213264226,
+XLC,XLC,The Communication Services Select Sector SPDR Fund,"B1,B3",full,full,True,2026-11-18,1.2931164989404844,
+XLG,XLG,Invesco S&P 500 Top 50 ETF,A4,full,full,True,2026-11-18,1.2052420612278283,
+XLP,XLP,The Consumer Staples Select Sector SPDR Fund,"B1,B2,B3",full,full,True,2026-11-18,0.3515937835356817,
+XLRE,XLRE,The Real Estate Select Sector SPDR Fund,"B1,B2,B3",full,full,True,2026-11-18,0.34166925092431955,
+XLSR,XLSR,SPDR(R) SSGA U.S. Sector Rotation ETF,"A1,A2,A3",full,full,True,2026-11-18,0.6634841135563923,
+XLU,XLU,The Utilities Select Sector SPDR Fund,"B1,B2,B3",full,full,True,2026-11-18,0.38310487382637226,
+XLV,XLV,The Health Care Select Sector SPDR Fund,B2,full,full,True,2026-11-18,0.41901138175974806,
+XME,XME,SPDR(R) S&P(R) Metals & Mining ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.7980892939855704,
+XMHQ,XMHQ,Invesco S&P MidCap Quality ETF,"A1,A2,A3,A4,B1,B2,B3",full,full,True,2026-11-18,0.816155281941868,
+XMMO,XMMO,Invesco S&P MidCap Momentum ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.7859199690105716,
+XMPT,XMPT,VanEck Vectors CEF Municipal Income ETF,"A1,A2,A3,A4,B1,B2,B3,B4",full,full,True,2026-11-18,0.09291242492987672,
+XMVM,XMVM,Invesco S&P MidCap Value with Momentum ETF,"B1,B2,B3",full,full,True,2026-11-18,0.7495544995614043,
+XNTK,XNTK,SPDR(R) NYSE Technology ETF,"A1,A2,A3",full,full,True,2026-11-18,2.2356369354692367,
+XPH,XPH,SPDR(R) S&P(R) Pharmaceuticals ETF,"B1,B2,B3",full,full,True,2026-11-18,0.6353103280554402,
+XRT,XRT,SPDR(R) S&P(R) Retail ETF,"B1,B2,B3",full,full,True,2026-11-18,0.5651202955106571,
+XSD,XSD,SPDR(R) S&P(R) Semiconductor ETF,"A1,A2,A3",full,full,True,2026-11-18,1.5035319398716012,
+XSMO,XSMO,Invesco S&P SmallCap Momentum ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.7049732235432544,
+XSOE,XSOE,WisdomTree Emerging Markets ex-State-Owned Enterprises Fund,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.6029273968688056,
+XSVM,XSVM,Invesco S&P SmallCap Value with Momentum ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.5492678212025328,
+XSW,XSW,SPDR(R) S&P(R) Software & Services ETF,"A1,A2,A3",full,full,True,2026-11-18,0.8437599185499682,
+XT,XT,iShares Exponential Technologies ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.8489690842839468,
+XTL,XTL,SPDR(R) S&P(R) Telecom ETF,"B1,B2,B3",full,full,True,2026-11-18,1.2787241664878657,
+XTN,XTN,SPDR(R) S&P(R) Transportation ETF,"A1,A2,A3,B1,B2,B3",full,full,True,2026-11-18,0.555285735382711,
+XWEB,XWEB,SPDR S&P Internet ETF,"A1,A2,A3",no_data,no_data,False,,,no usable prices (no ticker / no Yahoo data)
+XYLD,XYLD,Global X S&P 500 Covered Call ETF,"B1,B2,B3",full,full,True,2026-11-18,0.5364611944985775,
+YINN,YINN,Direxion Daily FTSE China Bull 3X Shares,"A1,A2,A3,A4",full,full,True,2026-11-18,-0.5017222455842572,
+YLD,YLD,Principal Active Income ETF,"A1,A2,A3,A4,B1,B2,B3,B4",full,full,True,2026-11-18,0.3223119003508814,
+YOLO,YOLO,AdvisorShares Pure Cannabis ETF,"A1,A2,A3,B1,B2,B3,B4",full,full,True,2026-11-18,-0.32209485775367264,
+ZROZ,ZROZ,PIMCO 25+ Year Zero Coupon U.S. Treasury Index Exchange-Traded Fund,"A1,A2,A3,A4",full,full,True,2026-11-18,-0.2336513913758521,

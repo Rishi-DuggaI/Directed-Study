@@ -1,0 +1,115 @@
+{
+ "command": "python persistence_vs_benchmarks.py",
+ "checks": {
+  "dates": {
+   "eligible_start": "2019-12-30",
+   "cutoff": "2022-12-30",
+   "end": "2026-11-18",
+   "early_daily_returns": 757,
+   "later_daily_returns": 974,
+   "full_daily_returns": 1731,
+   "benchmark_dates_match_etf_dates": true
+  },
+  "verification": {
+   "full == (1+early)(1+later)-1 for every tracked series": true,
+   "monthly and quarterly returns compound to early, later and full totals": true,
+   "later period reproduces backtest_vs_sp500 (prior primary, S&P 500, universe)": true,
+   "fcntx_total_return_reconstructed_from_close_plus_distributions": 1.929516618715378,
+   "fcntx_total_return_from_yahoo_adjusted_close": 1.9307190768293356,
+   "sp500tr_minus_spy_full_period_pp": 1.606819861797515,
+   "interior_missing_etf_prices_early": 0,
+   "interior_missing_etf_prices_later": 1,
+   "universe_priced_at_eligible_start": 962,
+   "universe_priced_at_cutoff": 962,
+   "early_etfs_ending_before_cutoff_in_universe": 0
+  }
+ },
+ "persistence": {
+  "chromosomes_total": 596,
+  "all_candidates": {
+   "candidates": 573,
+   "files": 111,
+   "spearman_sharpe": 0.8844260987226497,
+   "spearman_cagr": 0.2607724302531722,
+   "spearman_max_drawdown": 0.9625475721055999,
+   "spearman_sharpe_file_means": 0.9513074763074764,
+   "spearman_cagr_file_means": 0.44963144963144963,
+   "top_decile_size": 57,
+   "top_decile_early_also_top_decile_later": 49,
+   "alt_start_2019_10_01_top3_by_sharpe": [
+    "sharpe/corr_t0p95_k2_seed42#3",
+    "sharpe/corr_t0p95_k3_seed42#3",
+    "sharpe/corr_t0p95_k3_seed42#2"
+   ],
+   "alt_start_spearman_with_main_early_sharpe": 0.9943040565043922
+  },
+  "A_point_in_time": {
+   "candidates": 191,
+   "files": 54,
+   "spearman_sharpe": 0.9602653340830982,
+   "spearman_cagr": 0.9375984389276066,
+   "spearman_max_drawdown": 0.8257106763125692,
+   "spearman_sharpe_file_means": 0.9621116828663998,
+   "spearman_cagr_file_means": 0.9389365351629503,
+   "top_decile_size": 19,
+   "top_decile_early_also_top_decile_later": 17,
+   "alt_start_2019_10_01_top3_by_sharpe": [
+    "min_degree/overlap_t0p5_k3_seed42#3",
+    "min_degree/overlap_t0p5_k3_seed42#0",
+    "min_degree/overlap_t0p5_k2_seed42#1"
+   ],
+   "alt_start_spearman_with_main_early_sharpe": 0.9984086155213378
+  },
+  "B_retrospective": {
+   "candidates": 382,
+   "files": 57,
+   "spearman_sharpe": 0.7933460783466343,
+   "spearman_cagr": 0.3929454941326188,
+   "spearman_max_drawdown": 0.9869407565698513,
+   "spearman_sharpe_file_means": 0.9239694062743065,
+   "spearman_cagr_file_means": 0.3876717656209489,
+   "top_decile_size": 38,
+   "top_decile_early_also_top_decile_later": 36,
+   "alt_start_2019_10_01_top3_by_sharpe": [
+    "sharpe/corr_t0p95_k2_seed42#3",
+    "sharpe/corr_t0p95_k3_seed42#3",
+    "sharpe/corr_t0p95_k3_seed42#2"
+   ],
+   "alt_start_spearman_with_main_early_sharpe": 0.9949240245151166
+  }
+ },
+ "winners": {
+  "A1 min_degree/overlap_t0p5_k3_seed42#3": [
+   "Sharpe #1",
+   "CAGR leader"
+  ],
+  "A2 min_degree/overlap_t0p5_k2_seed42#1": [
+   "Sharpe #2"
+  ],
+  "A3 min_degree/overlap_t0p5_k3_seed42#0": [
+   "Sharpe #3"
+  ],
+  "A4 max_degree/jaccard_t0p1_k2_seed42#1": [
+   "smallest drawdown"
+  ],
+  "B1 sharpe/corr_t0p95_k2_seed42#3": [
+   "Sharpe #1",
+   "CAGR leader"
+  ],
+  "B2 sharpe/corr_t0p95_k3_seed42#3": [
+   "Sharpe #2"
+  ],
+  "B3 sharpe/corr_t0p95_k2_seed42#1": [
+   "Sharpe #3"
+  ],
+  "B4 max_degree/corr_t0p8_k2_seed42#3": [
+   "smallest drawdown"
+  ]
+ },
+ "inputs_sha256": {
+  "output_all/nodes.csv": "b505db6e4eb5143556b486becc714fcc562a1413debd076683ddeb77ae342e7b",
+  "data/etf_prices_2019_2022.csv": "4d8d7e5b22d131e42960e5f383b683111e86104d50d8058cb05240fb32563214",
+  "data/etf_prices_2022_2026.csv": "c551f75e786e0ffe4a4b87972c5b17bbecb280f02462db6822d722902ed33d25",
+  "data/benchmarks_2019_2026.csv": "80b8ee215364699f17a96d6f1dedd85e2eb39172dc1873393fe0697da407c941"
+ }
+}
